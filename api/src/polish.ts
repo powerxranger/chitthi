@@ -1,0 +1,180 @@
+import type { Config } from './config.js';
+import { draftProblems, maxBodyWords, type ComposedEmail } from './core/emailCompose.js';
+import type { FounderMatch } from './core/matching.js';
+import { escapeRegExp, wordCount } from './core/text.js';
+import type { Founder, Profile, Startup, Tone } from './core/types.js';
+
+export interface PolishRequest {
+  draft: ComposedEmail;
+  profile: Profile;
+  founder: Founder;
+  startup: Startup;
+  match: FounderMatch;
+  tone: Tone;
+  variant: number;
+}
+
+export interface PolishedText {
+  subject: string;
+  body: string;
+}
+
+/** Returns polished text, or null to fall back to the deterministic template. Never throws. */
+export type Polisher = (request: PolishRequest) => Promise<PolishedText | null>;
+
+const POLISH_MIN_WORDS = 55;
+
+function digitsIn(text: string): Set<string> {
+  const out = new Set<string>();
+  for (const match of text.matchAll(/\d+/g)) out.add(match[0]);
+  return out;
+}
+
+/**
+ * Validate an AI-polished draft against the deterministic template's facts.
+ * Rejects anything that drops the right names, changes length limits, adds numbers not present in the
+ * source facts, or uses markdown/placeholders. Exported for unit tests.
+ */
+export function validatePolished(candidate: unknown, request: PolishRequest): PolishedText | null {
+  if (!candidate || typeof candidate !== 'object') return null;
+  const { subject: rawSubject, body: rawBody } = candidate as { subject?: unknown; body?: unknown };
+  if (typeof rawSubject !== 'string' || typeof rawBody !== 'string') return null;
+  if (/[\r\n]/.test(rawSubject)) return null;
+  const subject = rawSubject.replace(/[ \t]+/g, ' ').trim();
+  const body = rawBody.replace(/\r\n?/g, '\n').replace(/[ \t]+\n/g, '\n').replace(/\n{3,}/g, '\n\n').trim();
+  if (!subject || subject.length > 78) return null;
+  if (!body || body.length > 6000) return null;
+  if (/[\[\]{}`]|\*\*|__|^#+\s/m.test(`${subject}\n${body}`)) return null;
+  if (draftProblems({ subject, body }).length > 0) return null;
+
+  const { profile, founder, startup, tone } = request;
+  const firstName = founder.firstName || founder.name.split(/\s+/)[0];
+  const greeting = new RegExp(`^(?:Hi|Hello) ${escapeRegExp(firstName)},`);
+  if (!greeting.test(body)) return null;
+  const lowerBody = body.toLowerCase();
+  for (const required of [profile.fullName, startup.name, founder.firstName]) {
+    if (required && !lowerBody.includes(required.toLowerCase())) return null;
+  }
+
+  const words = wordCount(body);
+  const maxWords = maxBodyWords(tone);
+  if (words < POLISH_MIN_WORDS || words > maxWords) return null;
+
+  // No new numbers: every digit sequence in the polished copy must already exist in the source facts.
+  const sourceText = [
+    request.draft.subject,
+    request.draft.body,
+    profile.fullName,
+    profile.headline || '',
+    ...(profile.skills || []),
+    ...(profile.interests || []),
+    profile.lookingFor || '',
+    profile.answers?.whatSpendTimeOn || '',
+    founder.name,
+    founder.role,
+    founder.bio || '',
+    startup.name,
+    startup.oneLiner,
+    startup.description,
+    startup.city || '',
+  ].join(' ');
+  const knownDigits = digitsIn(sourceText);
+  for (const digits of digitsIn(`${subject} ${body}`)) {
+    if (!knownDigits.has(digits)) return null;
+  }
+
+  // New links are not allowed; keep only links the template already contained.
+  const templateUrls = new Set((request.draft.body.match(/https?:\/\/\S+/g) || []).map((url) => url.replace(/[).,;]+$/, '')));
+  for (const url of body.match(/https?:\/\/[^\s]+/g) || []) {
+    if (!templateUrls.has(url.replace(/[).,;]+$/, ''))) return null;
+  }
+
+  return { subject, body };
+}
+
+function buildAllowedFacts(request: PolishRequest): Record<string, unknown> {
+  const { profile, founder, startup, match, tone } = request;
+  return {
+    tone,
+    profile: {
+      fullName: profile.fullName,
+      headline: profile.headline || null,
+      location: profile.location || null,
+      college: profile.college || null,
+      major: profile.major || null,
+      graduationYear: profile.graduationYear ?? null,
+      skills: profile.skills || [],
+      interests: profile.interests || [],
+      lookingFor: profile.lookingFor || null,
+      answers: profile.answers || {},
+      links: profile.links || {},
+    },
+    founder: { name: founder.name, firstName: founder.firstName, role: founder.role, bio: founder.bio || null },
+    startup: {
+      name: startup.name,
+      oneLiner: startup.oneLiner,
+      sectors: startup.sectors,
+      city: startup.city || null,
+      batch: startup.batch || null,
+      accelerator: startup.accelerator,
+    },
+    matchReasons: match.reasons.map((reason) => ({ label: reason.label, detail: reason.detail, evidence: reason.evidence })),
+    draftToPolish: { subject: request.draft.subject, body: request.draft.body },
+  };
+}
+
+const SYSTEM_PROMPT = `You are an editor polishing a short cold outreach email written by a student or early-career builder to a startup founder in India.
+Rewrite the draft so it reads naturally and warmly, keeping the writer's voice. Hard rules:
+- Use ONLY facts present in the supplied JSON (profile, founder, startup, matchReasons, draftToPolish). Never invent or imply an employer, school, mutual connection, shared interest, metric, number, achievement or link that is not in the JSON.
+- Do not add any new numbers or links.
+- Keep the greeting as "Hi <firstName>," or "Hello <firstName>," on its own line.
+- Keep it plain text: no markdown, no placeholders, no bullet points, no subject line inside the body.
+- Keep the body between 65 and the tone's word budget (concise: 110 words, warm: 135 words).
+- Keep the subject on one line, at most 78 characters, and keep the founder and company names spelled correctly.
+- Return ONLY valid JSON: {"subject": "...", "body": "..."}`;
+
+/** DeepSeek-backed polisher. Returns null (fallback to template) when no key is configured or anything fails. */
+export function createDeepSeekPolisher(config: Config, fetchImpl: typeof fetch = fetch): Polisher {
+  const apiKey = config.deepseekApiKey;
+  if (!apiKey) return async () => null;
+  return async (request) => {
+    try {
+      const payload = buildAllowedFacts(request);
+      const res = await fetchImpl(`${config.deepseekBaseUrl}/chat/completions`, {
+        method: 'POST',
+        headers: { authorization: `Bearer ${apiKey}`, 'content-type': 'application/json' },
+        body: JSON.stringify({
+          model: config.deepseekModel,
+          temperature: 0.5,
+          max_tokens: 800,
+          response_format: { type: 'json_object' },
+          messages: [
+            { role: 'system', content: SYSTEM_PROMPT },
+            { role: 'user', content: JSON.stringify(payload) },
+          ],
+        }),
+        signal: AbortSignal.timeout(15_000),
+      });
+      if (!res.ok) {
+        console.warn(`[polish] DeepSeek HTTP ${res.status}; using template draft.`);
+        return null;
+      }
+      const json = (await res.json()) as { choices?: { message?: { content?: string } }[] };
+      const content = json.choices?.[0]?.message?.content;
+      if (typeof content !== 'string' || !content.trim()) return null;
+      let parsed: unknown;
+      try {
+        parsed = JSON.parse(content);
+      } catch {
+        console.warn('[polish] DeepSeek returned non-JSON; using template draft.');
+        return null;
+      }
+      const valid = validatePolished(parsed, request);
+      if (!valid) console.warn('[polish] DeepSeek draft failed grounding checks; using template draft.');
+      return valid;
+    } catch (err) {
+      console.warn(`[polish] DeepSeek failed (${(err as Error).message}); using template draft.`);
+      return null;
+    }
+  };
+}

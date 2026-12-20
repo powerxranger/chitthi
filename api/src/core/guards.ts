@@ -91,6 +91,24 @@ export function statusTransitionError(from: OutreachStatus, to: OutreachStatus):
   return `Can’t move from "${OUTREACH_STATUS_LABELS[from]}" to "${OUTREACH_STATUS_LABELS[to]}".`;
 }
 
+// Manual edits never move a founder into "test_sent": only actually sending a test copy does that.
+const MANUAL_NEXT: Record<OutreachStatus, OutreachStatus[]> = {
+  draft: [],
+  test_sent: ['replied', 'no_reply'],
+  replied: ['no_reply'],
+  no_reply: ['replied'],
+};
+
+export function canManualStatusChange(from: OutreachStatus, to: OutreachStatus): boolean {
+  return from === to || MANUAL_NEXT[from].includes(to);
+}
+
+export function manualStatusError(from: OutreachStatus, to: OutreachStatus): string | null {
+  if (canManualStatusChange(from, to)) return null;
+  if (to === 'test_sent') return 'Test sent is set automatically when you send a test copy to yourself — it can’t be chosen by hand.';
+  return statusTransitionError(from, to);
+}
+
 /** Daily per-session cap on real test sends (protects the shared Resend quota from abuse). */
 export const DAILY_TEST_SEND_LIMIT = 10;
 
