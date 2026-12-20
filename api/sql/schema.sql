@@ -125,6 +125,7 @@ CREATE TABLE IF NOT EXISTS outreach (
   status               TEXT NOT NULL DEFAULT 'draft' CHECK (status IN ('draft', 'test_sent', 'replied', 'no_reply')),
   sent_to              TEXT,
   sent_at              TIMESTAMPTZ,
+  sent_via             TEXT CHECK (sent_via IN ('resend', 'dry_run')),
   provider_message_id  TEXT,
   note                 TEXT,
   follow_up_at         DATE,
@@ -133,6 +134,7 @@ CREATE TABLE IF NOT EXISTS outreach (
   UNIQUE (session_id, founder_id)
 );
 CREATE INDEX IF NOT EXISTS outreach_session_idx ON outreach(session_id);
+ALTER TABLE outreach ADD COLUMN IF NOT EXISTS sent_via TEXT;
 
 -- Lightweight activity log (useful for smoke tests and debugging; not shown as an analytics product).
 CREATE TABLE IF NOT EXISTS events (
