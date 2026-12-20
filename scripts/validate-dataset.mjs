@@ -22,13 +22,14 @@ const SECTORS = new Set([
 ]);
 
 if (!Array.isArray(startups) || !Array.isArray(founders)) fail('data files must contain arrays');
-if (startups.length < 120) fail(`expected at least 120 startups, got ${startups.length}`);
-if (founders.length < 200) fail(`expected at least 200 founders, got ${founders.length}`);
+if (startups.length < 240) fail(`expected at least 240 startups, got ${startups.length}`);
+if (founders.length < 450) fail(`expected at least 450 founders, got ${founders.length}`);
 
 const isHttpUrl = (value) => typeof value === 'string' && /^https?:\/\/[^\s]+$/i.test(value);
 const isNonEmpty = (value) => typeof value === 'string' && value.trim().length > 0;
 
 const startupIds = new Set();
+const seenSlugs = new Set();
 const domains = new Map();
 for (const s of startups) {
   const label = s.name || s.id || '(unnamed startup)';
@@ -37,6 +38,8 @@ for (const s of startups) {
   startupIds.add(s.id);
   if (!isNonEmpty(s.name)) fail(`startup without name: ${s.id}`);
   if (!isNonEmpty(s.slug)) fail(`${label}: missing slug`);
+  if (seenSlugs.has(s.slug)) fail(`${label}: duplicate slug ${s.slug}`);
+  seenSlugs.add(s.slug);
   if (!isHttpUrl(s.website)) fail(`${label}: invalid website ${s.website}`);
   if (!isHttpUrl(s.source?.url)) fail(`${label}: invalid source url`);
   if (!isNonEmpty(s.oneLiner)) fail(`${label}: missing oneLiner`);
@@ -45,8 +48,8 @@ for (const s of startups) {
   for (const sector of s.sectors || []) if (!SECTORS.has(sector)) fail(`${label}: unknown sector ${sector}`);
   if (s.country !== 'India') fail(`${label}: country is not India`);
   if (s.city !== null && !isNonEmpty(s.city)) fail(`${label}: city must be string or null`);
-  if (s.accelerator !== 'Y Combinator' && s.accelerator !== 'Antler India') fail(`${label}: unexpected accelerator ${s.accelerator}`);
-  if (!['Early', 'Growth'].includes(s.stage)) fail(`${label}: unexpected stage ${s.stage}`);
+  if (!['Y Combinator', 'Antler India', 'Blume Ventures'].includes(s.accelerator)) fail(`${label}: unexpected accelerator ${s.accelerator}`);
+  if (s.stage !== null && !['Early', 'Growth'].includes(s.stage)) fail(`${label}: unexpected stage ${s.stage}`);
   if (s.batchYear !== null && !Number.isInteger(s.batchYear)) fail(`${label}: batchYear not integer`);
   if (s.teamSize !== null && !(Number.isInteger(s.teamSize) && s.teamSize >= 0)) fail(`${label}: invalid teamSize`);
   if (!isNonEmpty(s.locationRaw)) fail(`${label}: missing locationRaw`);

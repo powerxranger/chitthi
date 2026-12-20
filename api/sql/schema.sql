@@ -25,7 +25,7 @@ CREATE TABLE IF NOT EXISTS startups (
   accelerator       TEXT NOT NULL,
   batch             TEXT,
   batch_year        INTEGER,
-  stage             TEXT NOT NULL,
+  stage             TEXT,
   team_size         INTEGER,
   is_hiring         BOOLEAN,
   top_company       BOOLEAN NOT NULL DEFAULT FALSE,
@@ -37,6 +37,8 @@ CREATE TABLE IF NOT EXISTS startups (
   fetched_at        DATE,
   created_at        TIMESTAMPTZ NOT NULL DEFAULT now()
 );
+-- Some sources (Blume) do not publish a funding stage; allow unknown rather than inventing one.
+ALTER TABLE startups ALTER COLUMN stage DROP NOT NULL;
 
 CREATE TABLE IF NOT EXISTS founders (
   id                TEXT PRIMARY KEY,

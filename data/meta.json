@@ -1,53 +1,59 @@
 {
-  "generatedAt": "2026-12-20T12:49:25.044Z",
+  "generatedAt": "2026-12-20T13:24:27.887Z",
   "fetchedDate": "2026-12-20",
   "counts": {
-    "startups": 169,
-    "founders": 318,
+    "startups": 251,
+    "founders": 488,
     "bySource": {
       "Y Combinator public company directory": 156,
+      "Blume Ventures public portfolio": 82,
       "Antler India — portfolio company profiles (public blog)": 13
     },
     "startupsBySector": {
-      "SaaS & B2B": 90,
-      "Consumer & Marketplace": 64,
-      "AI & ML": 61,
-      "Fintech": 55,
-      "Health & Bio": 23,
-      "Hardware & Deep Tech": 22,
-      "Edtech": 21,
-      "Developer Tools": 18,
-      "Logistics & Mobility": 15,
-      "Climate & Energy": 8,
-      "PropTech & Real Estate": 8
+      "SaaS & B2B": 133,
+      "Consumer & Marketplace": 99,
+      "Fintech": 74,
+      "AI & ML": 63,
+      "Hardware & Deep Tech": 33,
+      "Health & Bio": 30,
+      "Edtech": 26,
+      "Logistics & Mobility": 25,
+      "Climate & Energy": 23,
+      "Developer Tools": 22,
+      "PropTech & Real Estate": 9
     },
     "startupsByCity": {
-      "Bengaluru": 97,
+      "Bengaluru": 138,
+      "Mumbai": 23,
+      "Delhi NCR": 21,
       "Gurugram": 17,
-      "Not stated": 15,
+      "Not stated": 16,
       "Hyderabad": 12,
-      "Mumbai": 8,
       "New Delhi": 8,
       "Delhi": 5,
-      "Chennai": 2,
+      "Chennai": 4,
+      "Ahmedabad": 1,
       "Chandigarh": 1,
       "Kolkata": 1,
       "Noida": 1,
       "Raipur": 1,
-      "Surat": 1
+      "Surat": 1,
+      "Vijayawada": 1
     },
     "startupsByStage": {
       "Early": 143,
+      "Not stated": 82,
       "Growth": 26
     },
     "startupsByAccelerator": {
       "Y Combinator": 156,
+      "Blume Ventures": 82,
       "Antler India": 13
     },
     "foundersWithBio": 251,
-    "foundersWithLinkedIn": 289,
+    "foundersWithLinkedIn": 426,
     "startupsHiring": 44,
-    "startupsWithWebsite": 169
+    "startupsWithWebsite": 251
   },
   "sources": [
     {
@@ -61,6 +67,12 @@
       "indexUrl": "https://india.antler.co/blog",
       "config": "scripts/data/antler-india-2026.json",
       "licenseNote": "Publicly accessible blog profiles; founder names/roles parsed from each post, supplementary attributes recorded in config."
+    },
+    {
+      "name": "Blume Ventures — public portfolio",
+      "indexUrl": "https://blume.vc/startups",
+      "companyUrlPattern": "https://blume.vc/{slug}",
+      "licenseNote": "Publicly listed portfolio companies; active India-located companies with founders and website listed on the company page. Website liveness checked before inclusion."
     }
   ],
   "selection": {
@@ -99,6 +111,67 @@
     "antler": {
       "rule": "Recent Antler India portfolio companies profiled on the public Antler India blog, with founders named in the profile or config; used as a recency supplement, not scraped at scale",
       "dropped": []
+    },
+    "blume": {
+      "rule": "Blume Ventures portfolio listing marked Investment Status Active, located in India, with at least one founder and a company website on the blume.vc company page, and a website that responds (2xx-4xx other than 404/410)",
+      "candidates": 93,
+      "dropped": [
+        {
+          "slug": "namma-yatri",
+          "name": "Namma Yatri",
+          "reason": "no founders listed on company page"
+        },
+        {
+          "slug": "intrcity",
+          "name": "IntrCity",
+          "reason": "website is not a company site (https://in.linkedin.com/company/railyatri-in)"
+        },
+        {
+          "slug": "bluecopa",
+          "name": "Bluecopa",
+          "reason": "no company website link"
+        },
+        {
+          "slug": "dpdzero",
+          "name": "DPDzero",
+          "reason": "no company website link"
+        },
+        {
+          "slug": "foxo",
+          "name": "FOXO - Precision longevity systems",
+          "reason": "no company website link"
+        },
+        {
+          "slug": "gostops",
+          "name": "goSTOPS: India’s Leading Backpacker Hostel Chain for Youth Travelers",
+          "reason": "no company website link"
+        },
+        {
+          "slug": "ozi",
+          "name": "OZi",
+          "reason": "website is not a company site (https://play.google.com/store/apps/details?id=com.ozi.user)"
+        },
+        {
+          "slug": "apnaklub",
+          "name": "ApnaKlub",
+          "reason": "website unreachable (525)"
+        },
+        {
+          "slug": "medfin",
+          "name": "Medfin",
+          "reason": "website unreachable (The operation was aborted due to timeout)"
+        },
+        {
+          "slug": "billion-hearts",
+          "name": "Billion Hearts",
+          "reason": "website unreachable (404)"
+        },
+        {
+          "slug": "optimo-loans",
+          "name": "Optimo Loans",
+          "reason": "website unreachable (404)"
+        }
+      ]
     }
   }
 }

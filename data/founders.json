@@ -391,6 +391,2896 @@
     }
   },
   {
+    "id": "blume-1-club--raghav-gupta",
+    "startupId": "blume-1-club",
+    "name": "Raghav Gupta",
+    "firstName": "Raghav",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/raghavgupta01/",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/1-club",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-1-club--sharan-hegde",
+    "startupId": "blume-1-club",
+    "name": "Sharan Hegde",
+    "firstName": "Sharan",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/sharanhegde95/",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/1-club",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-aerem--anand-jain",
+    "startupId": "blume-aerem",
+    "name": "Anand Jain",
+    "firstName": "Anand",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/jainanand/",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/aerem",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-alippo--ayushi-sinha",
+    "startupId": "blume-alippo",
+    "name": "Ayushi Sinha",
+    "firstName": "Ayushi",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": null,
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/alippo",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-alippo--nikhil-bansal",
+    "startupId": "blume-alippo",
+    "name": "Nikhil Bansal",
+    "firstName": "Nikhil",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": null,
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/alippo",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-ati-motors--saurabh-chandra",
+    "startupId": "blume-ati-motors",
+    "name": "Saurabh Chandra",
+    "firstName": "Saurabh",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/saurabhchandra/",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/ati-motors",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-autoverse--mihir-mohan",
+    "startupId": "blume-autoverse",
+    "name": "Mihir Mohan",
+    "firstName": "Mihir",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/mihirmohan/",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/autoverse",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-battery-smart--pulkit-khurana",
+    "startupId": "blume-battery-smart",
+    "name": "Pulkit Khurana",
+    "firstName": "Pulkit",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/pulkitkhurana/",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/battery-smart",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-battery-smart--siddharth-sikka",
+    "startupId": "blume-battery-smart",
+    "name": "Siddharth Sikka",
+    "firstName": "Siddharth",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/sikkasiddharth/",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/battery-smart",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-beato--gautam-chopra",
+    "startupId": "blume-beato",
+    "name": "Gautam Chopra",
+    "firstName": "Gautam",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://in.linkedin.com/in/gautam-chopra-3009a710",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/beato",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-beato--kunal-kinalekar",
+    "startupId": "blume-beato",
+    "name": "Kunal Kinalekar",
+    "firstName": "Kunal",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/kunalkinalekar/?original_referer=https%3A%2F%2Fwww%2Egoogle%2Ecom%2F&originalSubdomain=in",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/beato",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-beato--yash-sehgal",
+    "startupId": "blume-beato",
+    "name": "Yash Sehgal",
+    "firstName": "Yash",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/yash-sehgal-b450051",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/beato",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-bhive--monnappa-bayavanda",
+    "startupId": "blume-bhive",
+    "name": "Monnappa Bayavanda",
+    "firstName": "Monnappa",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/monnappa/",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/bhive",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-bhive--sandeep-gupta",
+    "startupId": "blume-bhive",
+    "name": "Sandeep Gupta",
+    "firstName": "Sandeep",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/sandgupta/",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/bhive",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-bhive--shesh-paplikar",
+    "startupId": "blume-bhive",
+    "name": "Shesh Paplikar",
+    "firstName": "Shesh",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/spaplikar/",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/bhive",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-bidso--aditya-krishnakumar",
+    "startupId": "blume-bidso",
+    "name": "Aditya Krishnakumar",
+    "firstName": "Aditya",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/aditya-krishnakumar-02244531/",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/bidso",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-bidso--rahul-agarwal",
+    "startupId": "blume-bidso",
+    "name": "Rahul Agarwal",
+    "firstName": "Rahul",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/therahulagarwal/",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/bidso",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-bidso--vivek-singhal",
+    "startupId": "blume-bidso",
+    "name": "Vivek Singhal",
+    "firstName": "Vivek",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/viveksinghal87/",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/bidso",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-bureau--ranjan-reddy",
+    "startupId": "blume-bureau",
+    "name": "Ranjan Reddy",
+    "firstName": "Ranjan",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": null,
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/bureau",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-carbon-clean-solutions--aniruddha-sharma",
+    "startupId": "blume-carbon-clean-solutions",
+    "name": "Aniruddha Sharma",
+    "firstName": "Aniruddha",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/aniruddhasharma/",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/carbon-clean-solutions",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-carbon-clean-solutions--prateek-bumb",
+    "startupId": "blume-carbon-clean-solutions",
+    "name": "Prateek Bumb",
+    "firstName": "Prateek",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/prateek-bumb-ab17769/",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/carbon-clean-solutions",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-cashify--amit-sethi",
+    "startupId": "blume-cashify",
+    "name": "Amit Sethi",
+    "firstName": "Amit",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/amit-sethi-2478293/",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/cashify",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-cashify--mandeep-manocha",
+    "startupId": "blume-cashify",
+    "name": "Mandeep Manocha",
+    "firstName": "Mandeep",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/mandeep-manocha-baaaa86/",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/cashify",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-cashify--nakul-kumar",
+    "startupId": "blume-cashify",
+    "name": "Nakul Kumar",
+    "firstName": "Nakul",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/nakulkumar/",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/cashify",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-cent-ai--anshul-khandelwal",
+    "startupId": "blume-cent-ai",
+    "name": "Anshul Khandelwal",
+    "firstName": "Anshul",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/anshulkhandelwal/",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/cent-ai",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-cent-ai--arpit-garg",
+    "startupId": "blume-cent-ai",
+    "name": "Arpit Garg",
+    "firstName": "Arpit",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/arpitgarg047/",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/cent-ai",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-cent-ai--shashank-nd",
+    "startupId": "blume-cent-ai",
+    "name": "Shashank ND",
+    "firstName": "Shashank",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/shashanknd/",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/cent-ai",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-chefkart--aman-gupta",
+    "startupId": "blume-chefkart",
+    "name": "Aman Gupta",
+    "firstName": "Aman",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/aman-gupta1995/",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/chefkart",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-chefkart--arpit-gupta",
+    "startupId": "blume-chefkart",
+    "name": "Arpit Gupta",
+    "firstName": "Arpit",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/arpit-gupta-6191517b/",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/chefkart",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-chefkart--vaibhav-gupta",
+    "startupId": "blume-chefkart",
+    "name": "Vaibhav Gupta",
+    "firstName": "Vaibhav",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/vaibhav-gupta-iitkgp/",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/chefkart",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-classplus--bhaswat-agarwal",
+    "startupId": "blume-classplus",
+    "name": "Bhaswat Agarwal",
+    "firstName": "Bhaswat",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/bhaswat-agarwal-24a03715/",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/classplus",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-classplus--mukul-rustagi",
+    "startupId": "blume-classplus",
+    "name": "Mukul Rustagi",
+    "firstName": "Mukul",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/mukul-rustagi-45462316/",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/classplus",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-clientell--neil-sarkar",
+    "startupId": "blume-clientell",
+    "name": "Neil Sarkar",
+    "firstName": "Neil",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": null,
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/clientell",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-clientell--saahil-dhaka",
+    "startupId": "blume-clientell",
+    "name": "Saahil Dhaka",
+    "firstName": "Saahil",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": null,
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/clientell",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-dataweave--karthik-bettadapura",
+    "startupId": "blume-dataweave",
+    "name": "Karthik Bettadapura",
+    "firstName": "Karthik",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/brkarthik/",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/dataweave",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-dataweave--vikranth-ramanolla",
+    "startupId": "blume-dataweave",
+    "name": "Vikranth Ramanolla",
+    "firstName": "Vikranth",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/vikranthr/",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/dataweave",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-electricpe--avinash-sharma",
+    "startupId": "blume-electricpe",
+    "name": "Avinash Sharma",
+    "firstName": "Avinash",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": null,
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/electricpe",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-electricpe--raghav-rohila",
+    "startupId": "blume-electricpe",
+    "name": "Raghav Rohila",
+    "firstName": "Raghav",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": null,
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/electricpe",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-ethereal-machines--kaushik-mudda",
+    "startupId": "blume-ethereal-machines",
+    "name": "Kaushik Mudda",
+    "firstName": "Kaushik",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/kaushikmudda/",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/ethereal-machines",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-ethereal-machines--navin-jain",
+    "startupId": "blume-ethereal-machines",
+    "name": "Navin Jain",
+    "firstName": "Navin",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/navin-jain-86290a74/",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/ethereal-machines",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-euler-motors--saurav-kumar",
+    "startupId": "blume-euler-motors",
+    "name": "Saurav Kumar",
+    "firstName": "Saurav",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/sauravkumar/",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/euler-motors",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-exotel--sachin-bhatia",
+    "startupId": "blume-exotel",
+    "name": "Sachin Bhatia",
+    "firstName": "Sachin",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": null,
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/exotel",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-exotel--shivkumar-ganesan",
+    "startupId": "blume-exotel",
+    "name": "Shivkumar Ganesan",
+    "firstName": "Shivkumar",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/shivku/",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/exotel",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-fashor--priyanka-kankaria",
+    "startupId": "blume-fashor",
+    "name": "Priyanka Kankaria",
+    "firstName": "Priyanka",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": null,
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/fashor",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-fashor--vikram-kankaria",
+    "startupId": "blume-fashor",
+    "name": "Vikram Kankaria",
+    "firstName": "Vikram",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": null,
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/fashor",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-flash--ranjith-boyanapalli",
+    "startupId": "blume-flash",
+    "name": "Ranjith Boyanapalli",
+    "firstName": "Ranjith",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": null,
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/flash",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-futwork--armaan-vananchal",
+    "startupId": "blume-futwork",
+    "name": "Armaan Vananchal",
+    "firstName": "Armaan",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/armaanvananchal/",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/futwork",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-futwork--niranjan-nakhate",
+    "startupId": "blume-futwork",
+    "name": "Niranjan Nakhate",
+    "firstName": "Niranjan",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/niranjannakhate/",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/futwork",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-healthassure--varun-gera",
+    "startupId": "blume-healthassure",
+    "name": "Varun Gera",
+    "firstName": "Varun",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/varun-gera-1192741/",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/healthassure",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-hunar-ai--krishna-kumar-khandelwal",
+    "startupId": "blume-hunar-ai",
+    "name": "Krishna Kumar Khandelwal",
+    "firstName": "Krishna",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/krishna-khandelwal/",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/hunar-ai",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-hunar-ai--shantanu-shankar-bhattacharyya",
+    "startupId": "blume-hunar-ai",
+    "name": "Shantanu Shankar Bhattacharyya",
+    "firstName": "Shantanu",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/bhattacharyya/",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/hunar-ai",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-idfy--ashok-hariharan",
+    "startupId": "blume-idfy",
+    "name": "Ashok Hariharan",
+    "firstName": "Ashok",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/anh115/",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/idfy",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-ido--ashita-gupta",
+    "startupId": "blume-ido",
+    "name": "Ashita Gupta",
+    "firstName": "Ashita",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/ashita-gupta-52a5bba5/",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/ido",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-ido--shalabh-srivastava",
+    "startupId": "blume-ido",
+    "name": "Shalabh Srivastava",
+    "firstName": "Shalabh",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/shalabh-srivastava-6609747/",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/ido",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-interview-kickstart--ryan-valles",
+    "startupId": "blume-interview-kickstart",
+    "name": "Ryan Valles",
+    "firstName": "Ryan",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/ryanvalles?trk=public_post_feed-actor-name",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/interview-kickstart",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-interview-kickstart--soham-mehta",
+    "startupId": "blume-interview-kickstart",
+    "name": "Soham Mehta",
+    "firstName": "Soham",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/soham",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/interview-kickstart",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-jai-kisan--adriel-maniego",
+    "startupId": "blume-jai-kisan",
+    "name": "Adriel Maniego",
+    "firstName": "Adriel",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/adrielmaniego/",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/jai-kisan",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-jai-kisan--arjun-ahluwalia",
+    "startupId": "blume-jai-kisan",
+    "name": "Arjun Ahluwalia",
+    "firstName": "Arjun",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/arjun-ahluwalia-02baa325",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/jai-kisan",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-kaleidofin--puneet-gupta",
+    "startupId": "blume-kaleidofin",
+    "name": "Puneet Gupta",
+    "firstName": "Puneet",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://in.linkedin.com/in/puneet782",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/kaleidofin",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-kaleidofin--sucharita-mukherjee",
+    "startupId": "blume-kaleidofin",
+    "name": "Sucharita Mukherjee",
+    "firstName": "Sucharita",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://in.linkedin.com/in/sucharita-mukherjee-b230517",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/kaleidofin",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-lambdatest--asad-khan",
+    "startupId": "blume-lambdatest",
+    "name": "Asad Khan",
+    "firstName": "Asad",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/asad0801/",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/lambdatest",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-lambdatest--jay-singh",
+    "startupId": "blume-lambdatest",
+    "name": "Jay Singh",
+    "firstName": "Jay",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/jaysingh01/",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/lambdatest",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-leverage-edu--akshay-chaturvedi",
+    "startupId": "blume-leverage-edu",
+    "name": "Akshay Chaturvedi",
+    "firstName": "Akshay",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/akshaychaturvedi",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/leverage-edu",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-lightfury-games--anurag-banerjee",
+    "startupId": "blume-lightfury-games",
+    "name": "Anurag Banerjee",
+    "firstName": "Anurag",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/anuragbanerjee/",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/lightfury-games",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-lightfury-games--karan-shroff",
+    "startupId": "blume-lightfury-games",
+    "name": "Karan Shroff",
+    "firstName": "Karan",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/karan-shroff-33572564/",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/lightfury-games",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-lightfury-games--tina-balachandran",
+    "startupId": "blume-lightfury-games",
+    "name": "Tina Balachandran",
+    "firstName": "Tina",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": null,
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/lightfury-games",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-lovelocal--akanksha-hazari",
+    "startupId": "blume-lovelocal",
+    "name": "Akanksha Hazari",
+    "firstName": "Akanksha",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/akanksha-hazari-7835963/",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/lovelocal",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-lucira--rupesh-jain",
+    "startupId": "blume-lucira",
+    "name": "Rupesh Jain",
+    "firstName": "Rupesh",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/rupeshjain85",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/lucira",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-lucira--vandana-jain",
+    "startupId": "blume-lucira",
+    "name": "Vandana Jain",
+    "firstName": "Vandana",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/vandana-jain-b7836016",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/lucira",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-lumio--kailash-sankaranarayanan",
+    "startupId": "blume-lumio",
+    "name": "Kailash Sankaranarayanan",
+    "firstName": "Kailash",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/kailazh/",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/lumio",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-lumio--raghu-reddy",
+    "startupId": "blume-lumio",
+    "name": "Raghu Reddy",
+    "firstName": "Raghu",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/raghu-reddy-a04b455/",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/lumio",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-multipl--jags-raghavan",
+    "startupId": "blume-multipl",
+    "name": "Jags Raghavan",
+    "firstName": "Jags",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": null,
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/multipl",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-multipl--paddy-raghavan",
+    "startupId": "blume-multipl",
+    "name": "Paddy Raghavan",
+    "firstName": "Paddy",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": null,
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/multipl",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-multipl--vikas-jain",
+    "startupId": "blume-multipl",
+    "name": "Vikas Jain",
+    "firstName": "Vikas",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": null,
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/multipl",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-mysa--arpita-kapoor",
+    "startupId": "blume-mysa",
+    "name": "Arpita Kapoor",
+    "firstName": "Arpita",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": null,
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/mysa",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-mysa--mohit-rangaraju",
+    "startupId": "blume-mysa",
+    "name": "Mohit Rangaraju",
+    "firstName": "Mohit",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": null,
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/mysa",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-niqo-robotics--jaisimha-rao",
+    "startupId": "blume-niqo-robotics",
+    "name": "Jaisimha Rao",
+    "firstName": "Jaisimha",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/jaisimha-rao-b37a466b/",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/niqo-robotics",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-ollive-ai--mohit-goyal",
+    "startupId": "blume-ollive-ai",
+    "name": "Mohit Goyal",
+    "firstName": "Mohit",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/mohitgoyal18/",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/ollive-ai",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-ollive-ai--purvish-shah",
+    "startupId": "blume-ollive-ai",
+    "name": "Purvish Shah",
+    "firstName": "Purvish",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/meetpurvish/",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/ollive-ai",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-ollive-ai--varsheel-deliwala",
+    "startupId": "blume-ollive-ai",
+    "name": "Varsheel Deliwala",
+    "firstName": "Varsheel",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/varsheel-deliwala/",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/ollive-ai",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-optimized-electrotech--dharin-shah",
+    "startupId": "blume-optimized-electrotech",
+    "name": "Dharin Shah",
+    "firstName": "Dharin",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/shah-dharin-9836558/",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/optimized-electrotech",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-optimized-electrotech--sandeep-shah",
+    "startupId": "blume-optimized-electrotech",
+    "name": "Sandeep Shah",
+    "firstName": "Sandeep",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/sandeepgshah/",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/optimized-electrotech",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-pico-xpress--aniruddha-gangopadhyay",
+    "startupId": "blume-pico-xpress",
+    "name": "Aniruddha Gangopadhyay",
+    "firstName": "Aniruddha",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/aniruddha-g/?originalSubdomain=in",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/pico-xpress",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-pico-xpress--kamal-syal",
+    "startupId": "blume-pico-xpress",
+    "name": "Kamal Syal",
+    "firstName": "Kamal",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/kamalsyal/",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/pico-xpress",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-pixxel--awais-ahmed",
+    "startupId": "blume-pixxel",
+    "name": "Awais Ahmed",
+    "firstName": "Awais",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/awaisahmedna/",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/pixxel",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-pixxel--kshitij-khandelwal",
+    "startupId": "blume-pixxel",
+    "name": "Kshitij Khandelwal",
+    "firstName": "Kshitij",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/khandelwalkshitij/",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/pixxel",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-powerup-money--prateek-jindal",
+    "startupId": "blume-powerup-money",
+    "name": "Prateek Jindal",
+    "firstName": "Prateek",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": null,
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/powerup-money",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-printo--arnab-bhattacharya",
+    "startupId": "blume-printo",
+    "name": "Arnab Bhattacharya",
+    "firstName": "Arnab",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": null,
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/printo",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-printo--manish-sharma",
+    "startupId": "blume-printo",
+    "name": "Manish Sharma",
+    "firstName": "Manish",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/mash57/?originalSubdomain=in",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/printo",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-procol--gaurav-baheti",
+    "startupId": "blume-procol",
+    "name": "Gaurav Baheti",
+    "firstName": "Gaurav",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/gbaheti/",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/procol",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-procol--sumit-mendiratta",
+    "startupId": "blume-procol",
+    "name": "Sumit Mendiratta",
+    "firstName": "Sumit",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/mendirattasumit/",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/procol",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-purplle--manish-taneja",
+    "startupId": "blume-purplle",
+    "name": "Manish Taneja",
+    "firstName": "Manish",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/manish-taneja-64657116/",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/purplle",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-purplle--rahul-dash",
+    "startupId": "blume-purplle",
+    "name": "Rahul Dash",
+    "firstName": "Rahul",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/rahuldash/",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/purplle",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-purplle--suyash-katyayani",
+    "startupId": "blume-purplle",
+    "name": "Suyash Katyayani",
+    "firstName": "Suyash",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": null,
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/purplle",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-qyuki--abhimanyu-radhakrishnan",
+    "startupId": "blume-qyuki",
+    "name": "Abhimanyu Radhakrishnan",
+    "firstName": "Abhimanyu",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": null,
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/qyuki",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-rivet-dating-meanttobe-inc--rajat-sahni",
+    "startupId": "blume-rivet-dating-meanttobe-inc",
+    "name": "Rajat Sahni",
+    "firstName": "Rajat",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/rajatsahni/?originalSubdomain=in",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/rivet-dating-meanttobe-inc",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-rivet-dating-meanttobe-inc--taru-kapoor",
+    "startupId": "blume-rivet-dating-meanttobe-inc",
+    "name": "Taru Kapoor",
+    "firstName": "Taru",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/tarukapoor/",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/rivet-dating-meanttobe-inc",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-rotoris--aakash-anand",
+    "startupId": "blume-rotoris",
+    "name": "Aakash Anand",
+    "firstName": "Aakash",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/aakashanand/",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/rotoris",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-routematic--kavitha-ar",
+    "startupId": "blume-routematic",
+    "name": "Kavitha AR",
+    "firstName": "Kavitha",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": null,
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/routematic",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-routematic--sriram-kannan",
+    "startupId": "blume-routematic",
+    "name": "Sriram Kannan",
+    "firstName": "Sriram",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/sriram-kannan-2445b65/",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/routematic",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-scribble-data--indrayudh-ghoshal",
+    "startupId": "blume-scribble-data",
+    "name": "Indrayudh Ghoshal",
+    "firstName": "Indrayudh",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/indrayudhghoshal/?originalSubdomain=ca",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/scribble-data",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-scribble-data--venkata-pingali",
+    "startupId": "blume-scribble-data",
+    "name": "Venkata Pingali",
+    "firstName": "Venkata",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/pingali/",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/scribble-data",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-servify--sreevathsa-prabhakar",
+    "startupId": "blume-servify",
+    "name": "Sreevathsa Prabhakar",
+    "firstName": "Sreevathsa",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/sreevathsap",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/servify",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-slice--rajan-bajaj",
+    "startupId": "blume-slice",
+    "name": "Rajan Bajaj",
+    "firstName": "Rajan",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/rajanbajaj/",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/slice",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-smallcase--anugrah-shrivastava",
+    "startupId": "blume-smallcase",
+    "name": "Anugrah Shrivastava",
+    "firstName": "Anugrah",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/anugrah-shrivastava-43165014/",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/smallcase",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-smallcase--rohan-gupta",
+    "startupId": "blume-smallcase",
+    "name": "Rohan Gupta",
+    "firstName": "Rohan",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/rohan-gupta-39442018/",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/smallcase",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-smallcase--vasanth-kamath",
+    "startupId": "blume-smallcase",
+    "name": "Vasanth Kamath",
+    "firstName": "Vasanth",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/vasanthskamath/",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/smallcase",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-smartstaff--aravind-reddy",
+    "startupId": "blume-smartstaff",
+    "name": "Aravind Reddy",
+    "firstName": "Aravind",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/aravind1024/",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/smartstaff",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-smartstaff--arpit-dave",
+    "startupId": "blume-smartstaff",
+    "name": "Arpit Dave",
+    "firstName": "Arpit",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/arpitdave2/",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/smartstaff",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-smartstaff--gnanesh-chilukuri",
+    "startupId": "blume-smartstaff",
+    "name": "Gnanesh Chilukuri",
+    "firstName": "Gnanesh",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/gnanesh-chilukuri/",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/smartstaff",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-smartstaff--viral-chhajer",
+    "startupId": "blume-smartstaff",
+    "name": "Viral Chhajer",
+    "firstName": "Viral",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/viral-chhajer-a4ba59a3/#",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/smartstaff",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-snapbizz--prem-kumar",
+    "startupId": "blume-snapbizz",
+    "name": "Prem Kumar",
+    "firstName": "Prem",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/premqmr/",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/snapbizz",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-spinny--mohit-gupta",
+    "startupId": "blume-spinny",
+    "name": "Mohit Gupta",
+    "firstName": "Mohit",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/mohit-gupta-389ba328/",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/spinny",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-spinny--niraj-singh",
+    "startupId": "blume-spinny",
+    "name": "Niraj Singh",
+    "firstName": "Niraj",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/niraj-singh-67159715/",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/spinny",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-sprinto--girish-redekar",
+    "startupId": "blume-sprinto",
+    "name": "Girish Redekar",
+    "firstName": "Girish",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/girishredekar/",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/sprinto",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-sprinto--raghuveer-kancherla",
+    "startupId": "blume-sprinto",
+    "name": "Raghuveer Kancherla",
+    "firstName": "Raghuveer",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/raghuveerkancherla/?originalSubdomain=in",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/sprinto",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-squad--apurv-agrawal",
+    "startupId": "blume-squad",
+    "name": "Apurv Agrawal",
+    "firstName": "Apurv",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/apurvagrawal/",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/squad",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-squad--kanika-jain",
+    "startupId": "blume-squad",
+    "name": "Kanika Jain",
+    "firstName": "Kanika",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/kanika-jain-2121a373/",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/squad",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-squad--rishabh-ladha",
+    "startupId": "blume-squad",
+    "name": "Rishabh Ladha",
+    "firstName": "Rishabh",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/rishabhladha/",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/squad",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-squad--vikas-gulati",
+    "startupId": "blume-squad",
+    "name": "Vikas Gulati",
+    "firstName": "Vikas",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/vikas-gulati/",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/squad",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-stage--parveen-singhal",
+    "startupId": "blume-stage",
+    "name": "Parveen Singhal",
+    "firstName": "Parveen",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/parveenkrsinghal/",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/stage",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-stage--shashank-vaishnav",
+    "startupId": "blume-stage",
+    "name": "Shashank Vaishnav",
+    "firstName": "Shashank",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/shashankvaishnav/",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/stage",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-stage--vinay-singhal",
+    "startupId": "blume-stage",
+    "name": "Vinay Singhal",
+    "firstName": "Vinay",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/vinaykrsinghal/",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/stage",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-stellapps--ramakrishna-adukuri",
+    "startupId": "blume-stellapps",
+    "name": "Ramakrishna Adukuri",
+    "firstName": "Ramakrishna",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/ramakrishna-adukuri-6a21a010",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/stellapps",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-stellapps--ranjith-mukundan",
+    "startupId": "blume-stellapps",
+    "name": "Ranjith Mukundan",
+    "firstName": "Ranjith",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/ranjithmukundan/",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/stellapps",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-stellapps--ravishankar-shiroor",
+    "startupId": "blume-stellapps",
+    "name": "Ravishankar Shiroor",
+    "firstName": "Ravishankar",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/shiroor",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/stellapps",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-superk--anil-thontepu",
+    "startupId": "blume-superk",
+    "name": "Anil Thontepu",
+    "firstName": "Anil",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/anilthontepu/",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/superk",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-superk--neeraj-menta",
+    "startupId": "blume-superk",
+    "name": "Neeraj Menta",
+    "firstName": "Neeraj",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/neerajmenta/",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/superk",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-systemantics--jagannath-raju",
+    "startupId": "blume-systemantics",
+    "name": "Jagannath Raju",
+    "firstName": "Jagannath",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": null,
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/systemantics",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-thb--akanksh-khurana",
+    "startupId": "blume-thb",
+    "name": "Akanksh Khurana",
+    "firstName": "Akanksh",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/akansh-khurana-b339ab4/",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/thb",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-thb--rajesh-pachar",
+    "startupId": "blume-thb",
+    "name": "Rajesh Pachar",
+    "firstName": "Rajesh",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/rajeshpachar/",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/thb",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-thb--rohit-kumar",
+    "startupId": "blume-thb",
+    "name": "Rohit Kumar",
+    "firstName": "Rohit",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": null,
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/thb",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-tookitaki--abhishek-chatterjee",
+    "startupId": "blume-tookitaki",
+    "name": "Abhishek Chatterjee",
+    "firstName": "Abhishek",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/abhishek-chatterjee-80520a2/",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/tookitaki",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-tookitaki--jeeta-bandopadhyay",
+    "startupId": "blume-tookitaki",
+    "name": "Jeeta Bandopadhyay",
+    "firstName": "Jeeta",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/jeeta-bandopadhyay-b383a01a/",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/tookitaki",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-tricog--abhinav-gujjar",
+    "startupId": "blume-tricog",
+    "name": "Abhinav Gujjar",
+    "firstName": "Abhinav",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://in.linkedin.com/in/abhinavgujjar",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/tricog",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-tricog--dr-charit-bhograj",
+    "startupId": "blume-tricog",
+    "name": "Dr. Charit Bhograj",
+    "firstName": "Charit",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://in.linkedin.com/in/charit-bhograj-a13b2a5a",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/tricog",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-tricog--udayan-dasgupta",
+    "startupId": "blume-tricog",
+    "name": "Udayan Dasgupta",
+    "firstName": "Udayan",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://in.linkedin.com/in/dasguptaudayan",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/tricog",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-tricog--zainul-charbiwala",
+    "startupId": "blume-tricog",
+    "name": "Zainul Charbiwala",
+    "firstName": "Zainul",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://in.linkedin.com/in/zainulcharbiwala",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/tricog",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-turtlemint--anand-prabhudesai",
+    "startupId": "blume-turtlemint",
+    "name": "Anand Prabhudesai",
+    "firstName": "Anand",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/anandprabhudesai/",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/turtlemint",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-turtlemint--dhirendra-mahyavanshi",
+    "startupId": "blume-turtlemint",
+    "name": "Dhirendra Mahyavanshi",
+    "firstName": "Dhirendra",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/dhirendra-mahyavanshi-689563a/",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/turtlemint",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-ultrahuman--mohit-kumar",
+    "startupId": "blume-ultrahuman",
+    "name": "Mohit Kumar",
+    "firstName": "Mohit",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/mohit-kumar-1014a326/?originalSubdomain=in",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/ultrahuman",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-ultrahuman--vatsal-singhal",
+    "startupId": "blume-ultrahuman",
+    "name": "Vatsal Singhal",
+    "firstName": "Vatsal",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/singhal-vatsal/?originalSubdomain=in",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/ultrahuman",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-unocoin--abhinand-kaseti",
+    "startupId": "blume-unocoin",
+    "name": "Abhinand Kaseti",
+    "firstName": "Abhinand",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/abhinandkaseti/",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/unocoin",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-unocoin--harish-bv",
+    "startupId": "blume-unocoin",
+    "name": "Harish BV",
+    "firstName": "Harish",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/bvharish/",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/unocoin",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-unocoin--sathvik-vishwanath",
+    "startupId": "blume-unocoin",
+    "name": "Sathvik Vishwanath",
+    "firstName": "Sathvik",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/sathvikv/",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/unocoin",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-unocoin--sunny-ray",
+    "startupId": "blume-unocoin",
+    "name": "Sunny Ray",
+    "firstName": "Sunny",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/sunnyray/",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/unocoin",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-uolo--ankur-pandey",
+    "startupId": "blume-uolo",
+    "name": "Ankur Pandey",
+    "firstName": "Ankur",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/ankurpandey/?originalSubdomain=in",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/uolo",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-uolo--pallav-pandey",
+    "startupId": "blume-uolo",
+    "name": "Pallav Pandey",
+    "firstName": "Pallav",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/pallavpandey/",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/uolo",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-vecmocon--adarshkumar-b",
+    "startupId": "blume-vecmocon",
+    "name": "Adarshkumar B",
+    "firstName": "Adarshkumar",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": null,
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/vecmocon",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-vecmocon--peeyush-asati",
+    "startupId": "blume-vecmocon",
+    "name": "Peeyush Asati",
+    "firstName": "Peeyush",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://in.linkedin.com/in/peeyush-asati-147aaa144",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/vecmocon",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-vecmocon--shivam-wankhede",
+    "startupId": "blume-vecmocon",
+    "name": "Shivam Wankhede",
+    "firstName": "Shivam",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": null,
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/vecmocon",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-vectra-pay--karthikeyan-ramasamy",
+    "startupId": "blume-vectra-pay",
+    "name": "Karthikeyan Ramasamy",
+    "firstName": "Karthikeyan",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/karthikram138/",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/vectra-pay",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-vectra-pay--yash-sheel-srivastava",
+    "startupId": "blume-vectra-pay",
+    "name": "Yash Sheel Srivastava",
+    "firstName": "Yash",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/yash-sheel-srivastava/",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/vectra-pay",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-virohan--archit-jayaswal",
+    "startupId": "blume-virohan",
+    "name": "Archit Jayaswal",
+    "firstName": "Archit",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://in.linkedin.com/in/archit-jayaswal-2a046513b",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/virohan",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-virohan--kunaal-dudeja",
+    "startupId": "blume-virohan",
+    "name": "Kunaal Dudeja",
+    "firstName": "Kunaal",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://in.linkedin.com/in/kunaaldudeja",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/virohan",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-virohan--nalin-saluja",
+    "startupId": "blume-virohan",
+    "name": "Nalin Saluja",
+    "firstName": "Nalin",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://in.linkedin.com/in/nalinsaluja",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/virohan",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-volt14--animesh-kumar-jha",
+    "startupId": "blume-volt14",
+    "name": "Animesh Kumar Jha",
+    "firstName": "Animesh",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/animesh-kumar-jha/",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/volt14",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-vutto--rohit-khurana",
+    "startupId": "blume-vutto",
+    "name": "Rohit Khurana",
+    "firstName": "Rohit",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": null,
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/vutto",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-vutto--sitaram-ankilla",
+    "startupId": "blume-vutto",
+    "name": "Sitaram Ankilla",
+    "firstName": "Sitaram",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": null,
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/vutto",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-webengage--alvesh-singh",
+    "startupId": "blume-webengage",
+    "name": "Alvesh Singh",
+    "firstName": "Alvesh",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/avlesh/",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/webengage",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-webengage--ankit-utreja",
+    "startupId": "blume-webengage",
+    "name": "Ankit Utreja",
+    "firstName": "Ankit",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": null,
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/webengage",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-wizcommerce--divyaanshu-makkar",
+    "startupId": "blume-wizcommerce",
+    "name": "Divyaanshu Makkar",
+    "firstName": "Divyaanshu",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": null,
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/wizcommerce",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-wizcommerce--vikas-garg",
+    "startupId": "blume-wizcommerce",
+    "name": "Vikas Garg",
+    "firstName": "Vikas",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": null,
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/wizcommerce",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-zapscale--bratish-goswami",
+    "startupId": "blume-zapscale",
+    "name": "Bratish Goswami",
+    "firstName": "Bratish",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/bratish/",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/zapscale",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-zapscale--manasij-ganguli",
+    "startupId": "blume-zapscale",
+    "name": "Manasij Ganguli",
+    "firstName": "Manasij",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/mganguli/",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/zapscale",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-zapscale--mausmi-ambastha",
+    "startupId": "blume-zapscale",
+    "name": "Mausmi Ambastha",
+    "firstName": "Mausmi",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/mausmiambastha/",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/zapscale",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-zivy--prashanth-venkata-yadala",
+    "startupId": "blume-zivy",
+    "name": "Prashanth Venkata Yadala",
+    "firstName": "Prashanth",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": null,
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/zivy",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-zivy--vivek-karna",
+    "startupId": "blume-zivy",
+    "name": "Vivek Karna",
+    "firstName": "Vivek",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/vkarna/",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/zivy",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-zopper--mayank-gupta",
+    "startupId": "blume-zopper",
+    "name": "Mayank Gupta",
+    "firstName": "Mayank",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": null,
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/zopper",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-zopper--surjendu-kuila",
+    "startupId": "blume-zopper",
+    "name": "Surjendu Kuila",
+    "firstName": "Surjendu",
+    "role": "Founder",
+    "roleKind": "Founder",
+    "bio": null,
+    "linkedinUrl": "https://www.linkedin.com/in/surjendukuila/",
+    "twitterUrl": null,
+    "isActive": true,
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/zopper",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
     "id": "yc-100x--parth-mudgal",
     "startupId": "yc-100x",
     "name": "Parth Mudgal",

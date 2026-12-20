@@ -1,7 +1,47 @@
 [
   {
+    "id": "blume-1-club",
+    "slug": "blume-1-club",
+    "name": "1% Club",
+    "website": "https://www.onepercentclub.io/",
+    "domain": "onepercentclub.io",
+    "oneLiner": "1% Club is an education-led fintech platform that helps people make smarter decisions with their money.",
+    "description": "1% Club is an education-led fintech platform that helps people make smarter decisions with their money.",
+    "sectors": [
+      "Fintech"
+    ],
+    "tags": [
+      "FinTech",
+      "B2C"
+    ],
+    "industry": "Fintech",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "country": "India",
+    "locationRaw": "India, Mumbai",
+    "remoteFriendly": false,
+    "accelerator": "Blume Ventures",
+    "batch": "Blume Ventures",
+    "batchYear": 2026,
+    "stage": null,
+    "teamSize": null,
+    "isHiring": null,
+    "topCompany": false,
+    "signals": [
+      "Blume Ventures-backed",
+      "Recently funded (2023+)"
+    ],
+    "curationNote": "Blume Ventures · partnered 2026 · Mumbai",
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/1-club",
+      "indexUrl": "https://blume.vc/startups",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
     "id": "yc-100x",
-    "slug": "100x",
+    "slug": "yc-100x",
     "name": "100x",
     "website": "https://100x.bot/?utm_source=inbound&utm_medium=bookface&utm_campaign=yc&utm_id=122",
     "domain": "100x.bot",
@@ -43,7 +83,7 @@
   },
   {
     "id": "yc-acciojob",
-    "slug": "acciojob",
+    "slug": "yc-acciojob",
     "name": "AccioJob",
     "website": "https://acciojob.com/",
     "domain": "acciojob.com",
@@ -84,7 +124,7 @@
   },
   {
     "id": "yc-adalat-ai",
-    "slug": "adalat-ai",
+    "slug": "yc-adalat-ai",
     "name": "Adalat AI",
     "website": "https://adalat.ai/",
     "domain": "adalat.ai",
@@ -129,7 +169,7 @@
   },
   {
     "id": "yc-advantage-club",
-    "slug": "advantage-club",
+    "slug": "yc-advantage-club",
     "name": "Advantage Club",
     "website": "https://www.advantageclub.co/",
     "domain": "advantageclub.co",
@@ -170,8 +210,52 @@
     }
   },
   {
+    "id": "blume-aerem",
+    "slug": "blume-aerem",
+    "name": "Aerem",
+    "website": "https://www.aeremfin.com/",
+    "domain": "aeremfin.com",
+    "oneLiner": "Aerem is India's end-to-end platform making solar adoption simple for MSMEs and homeowners, empowering them to harness the power of sun and reduce…",
+    "description": "Aerem is India's end-to-end platform making solar adoption simple for MSMEs and homeowners, empowering them to harness the power of sun and reduce electricity cost by up to 80%. It operates India's only RBI-licensed solar-focused NBFC and SunStore, a B2B…",
+    "sectors": [
+      "Fintech",
+      "SaaS & B2B",
+      "Climate & Energy"
+    ],
+    "tags": [
+      "FinTech",
+      "ClimateTech",
+      "B2B Commerce & Marketplaces",
+      "B2B",
+      "B2B2C"
+    ],
+    "industry": "Fintech",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "country": "India",
+    "locationRaw": "India, Mumbai",
+    "remoteFriendly": false,
+    "accelerator": "Blume Ventures",
+    "batch": "Blume Ventures",
+    "batchYear": null,
+    "stage": null,
+    "teamSize": null,
+    "isHiring": null,
+    "topCompany": false,
+    "signals": [
+      "Blume Ventures-backed"
+    ],
+    "curationNote": "Blume Ventures · Mumbai",
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/aerem",
+      "indexUrl": "https://blume.vc/startups",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
     "id": "antler-aina",
-    "slug": "aina",
+    "slug": "antler-aina",
     "name": "Aina",
     "website": "https://aina.com/",
     "domain": "aina.com",
@@ -212,7 +296,7 @@
   },
   {
     "id": "yc-algosurg-inc",
-    "slug": "algosurg-inc",
+    "slug": "yc-algosurg-inc",
     "name": "AlgoSurg Inc",
     "website": "http://www.algosurg.ai/",
     "domain": "algosurg.ai",
@@ -257,7 +341,7 @@
   },
   {
     "id": "yc-algotest",
-    "slug": "algotest",
+    "slug": "yc-algotest",
     "name": "AlgoTest",
     "website": "https://algotest.in/",
     "domain": "algotest.in",
@@ -298,7 +382,7 @@
   },
   {
     "id": "yc-algouniversity",
-    "slug": "algouniversity",
+    "slug": "yc-algouniversity",
     "name": "AlgoUniversity",
     "website": "http://algouniversity.com/",
     "domain": "algouniversity.com",
@@ -339,8 +423,50 @@
     }
   },
   {
+    "id": "blume-alippo",
+    "slug": "blume-alippo",
+    "name": "Alippo",
+    "website": "https://alippo.com/",
+    "domain": "alippo.com",
+    "oneLiner": "Alippo is an upskilling platform for women to take courses in categories like baking, cooking, stitching, chocolate making, makeup, hairstyling etc.,…",
+    "description": "Alippo is an upskilling platform for women to take courses in categories like baking, cooking, stitching, chocolate making, makeup, hairstyling etc., acquire skills, and use this to set up their home businesses.",
+    "sectors": [
+      "Edtech",
+      "SaaS & B2B"
+    ],
+    "tags": [
+      "EdTech",
+      "SMB & Vertical SaaS",
+      "B2C",
+      "B2SMB"
+    ],
+    "industry": "Edtech",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "country": "India",
+    "locationRaw": "India, Bengaluru",
+    "remoteFriendly": false,
+    "accelerator": "Blume Ventures",
+    "batch": "Blume Ventures",
+    "batchYear": null,
+    "stage": null,
+    "teamSize": null,
+    "isHiring": null,
+    "topCompany": false,
+    "signals": [
+      "Blume Ventures-backed"
+    ],
+    "curationNote": "Blume Ventures · Bengaluru",
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/alippo",
+      "indexUrl": "https://blume.vc/startups",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
     "id": "yc-anatomic",
-    "slug": "anatomic",
+    "slug": "yc-anatomic",
     "name": "Anatomic",
     "website": "https://askanatomic.com/",
     "domain": "askanatomic.com",
@@ -386,7 +512,7 @@
   },
   {
     "id": "yc-apollo-3",
-    "slug": "apollo-3",
+    "slug": "yc-apollo-3",
     "name": "Apollo",
     "website": "https://www.apollofirst.xyz/",
     "domain": "apollofirst.xyz",
@@ -429,7 +555,7 @@
   },
   {
     "id": "yc-appx",
-    "slug": "appx",
+    "slug": "yc-appx",
     "name": "AppX",
     "website": "https://appx.co.in/",
     "domain": "appx.co.in",
@@ -472,7 +598,7 @@
   },
   {
     "id": "antler-armory",
-    "slug": "armory",
+    "slug": "antler-armory",
     "name": "Armory",
     "website": "https://armory.in/",
     "domain": "armory.in",
@@ -511,7 +637,7 @@
   },
   {
     "id": "antler-aspera-industries",
-    "slug": "aspera-industries",
+    "slug": "antler-aspera-industries",
     "name": "Aspera Industries",
     "website": "https://asperaindustries.com/",
     "domain": "asperaindustries.com",
@@ -549,8 +675,137 @@
     }
   },
   {
+    "id": "blume-ati-motors",
+    "slug": "blume-ati-motors",
+    "name": "Ati Motors",
+    "website": "https://www.atimotors.com/",
+    "domain": "atimotors.com",
+    "oneLiner": "Ati Motors manufactures and sells all-electric driverless or autonomous cargo vehicles for transporting materials in factories and warehouses.",
+    "description": "Ati Motors manufactures and sells all-electric driverless or autonomous cargo vehicles for transporting materials in factories and warehouses.",
+    "sectors": [
+      "Climate & Energy",
+      "Hardware & Deep Tech",
+      "Logistics & Mobility"
+    ],
+    "tags": [
+      "DeepTech",
+      "ClimateTech",
+      "Logistics",
+      "B2B",
+      "B2SMB"
+    ],
+    "industry": "Climate & Energy",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "country": "India",
+    "locationRaw": "India, Bengaluru",
+    "remoteFriendly": false,
+    "accelerator": "Blume Ventures",
+    "batch": "Blume Ventures",
+    "batchYear": null,
+    "stage": null,
+    "teamSize": null,
+    "isHiring": null,
+    "topCompany": false,
+    "signals": [
+      "Blume Ventures-backed"
+    ],
+    "curationNote": "Blume Ventures · Bengaluru",
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/ati-motors",
+      "indexUrl": "https://blume.vc/startups",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-autoverse",
+    "slug": "blume-autoverse",
+    "name": "Autoverse",
+    "website": "https://www.autoversemobility.in/",
+    "domain": "autoversemobility.in",
+    "oneLiner": "Autoverse is a leading auto parts digital distributor, providing on-time deliveries and exceptional service to garage owners and vendors",
+    "description": "Autoverse is a leading auto parts digital distributor, providing on-time deliveries and exceptional service to garage owners and vendors",
+    "sectors": [
+      "Consumer & Marketplace",
+      "Climate & Energy",
+      "Logistics & Mobility"
+    ],
+    "tags": [
+      "EV & Mobility",
+      "ConsumerTech",
+      "B2C"
+    ],
+    "industry": "Consumer & Marketplace",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "country": "India",
+    "locationRaw": "India, Bengaluru",
+    "remoteFriendly": false,
+    "accelerator": "Blume Ventures",
+    "batch": "Blume Ventures",
+    "batchYear": null,
+    "stage": null,
+    "teamSize": null,
+    "isHiring": null,
+    "topCompany": false,
+    "signals": [
+      "Blume Ventures-backed"
+    ],
+    "curationNote": "Blume Ventures · Bengaluru",
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/autoverse",
+      "indexUrl": "https://blume.vc/startups",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-battery-smart",
+    "slug": "blume-battery-smart",
+    "name": "Battery Smart",
+    "website": "https://www.batterysmart.in/",
+    "domain": "batterysmart.in",
+    "oneLiner": "Battery Smart is India’s largest network of battery swapping stations providing drivers of electric three-wheeled rickshaws and two-wheelers a 2-min…",
+    "description": "Battery Smart is India’s largest network of battery swapping stations providing drivers of electric three-wheeled rickshaws and two-wheelers a 2-min battery swap, thereby enabling them to drive more, and earn more. They enable this through an asset-light network of partner…",
+    "sectors": [
+      "SaaS & B2B",
+      "Climate & Energy",
+      "Logistics & Mobility"
+    ],
+    "tags": [
+      "EV & Mobility",
+      "ClimateTech",
+      "B2B Services",
+      "B2B2C"
+    ],
+    "industry": "SaaS & B2B",
+    "city": "Delhi NCR",
+    "state": null,
+    "country": "India",
+    "locationRaw": "India, Delhi NCR",
+    "remoteFriendly": false,
+    "accelerator": "Blume Ventures",
+    "batch": "Blume Ventures",
+    "batchYear": null,
+    "stage": null,
+    "teamSize": null,
+    "isHiring": null,
+    "topCompany": false,
+    "signals": [
+      "Blume Ventures-backed"
+    ],
+    "curationNote": "Blume Ventures · Delhi NCR",
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/battery-smart",
+      "indexUrl": "https://blume.vc/startups",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
     "id": "antler-bazaar-now",
-    "slug": "bazaar-now",
+    "slug": "antler-bazaar-now",
     "name": "Bazaar Now",
     "website": "https://bazaarnow.in/",
     "domain": "bazaarnow.in",
@@ -590,8 +845,49 @@
     }
   },
   {
+    "id": "blume-beato",
+    "slug": "blume-beato",
+    "name": "BeatO",
+    "website": "http://www.beatoapp.com/",
+    "domain": "beatoapp.com",
+    "oneLiner": "BeatO offers a full stack solution comprising products and services specific to diabetes and other chronic care needs.…",
+    "description": "BeatO offers a full stack solution comprising products and services specific to diabetes and other chronic care needs. These products and servvices include glucometers as well as comprehensive care programs to prevent, control & reverse Diabetes and other chronic…",
+    "sectors": [
+      "Health & Bio",
+      "Consumer & Marketplace"
+    ],
+    "tags": [
+      "Healthcare",
+      "ConsumerTech",
+      "B2C"
+    ],
+    "industry": "Health & Bio",
+    "city": "Delhi NCR",
+    "state": null,
+    "country": "India",
+    "locationRaw": "India, Delhi NCR",
+    "remoteFriendly": false,
+    "accelerator": "Blume Ventures",
+    "batch": "Blume Ventures",
+    "batchYear": null,
+    "stage": null,
+    "teamSize": null,
+    "isHiring": null,
+    "topCompany": false,
+    "signals": [
+      "Blume Ventures-backed"
+    ],
+    "curationNote": "Blume Ventures · Delhi NCR",
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/beato",
+      "indexUrl": "https://blume.vc/startups",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
     "id": "yc-better-opinions",
-    "slug": "better-opinions",
+    "slug": "yc-better-opinions",
     "name": "Better Opinions",
     "website": "https://betteropinions.in/",
     "domain": "betteropinions.in",
@@ -634,8 +930,89 @@
     }
   },
   {
+    "id": "blume-bhive",
+    "slug": "blume-bhive",
+    "name": "BHIVE Workspace",
+    "website": "https://bhiveworkspace.com/",
+    "domain": "bhiveworkspace.com",
+    "oneLiner": "BHIVE Workspace helps enterprises access Coworking, Furnished and Bare Shell spaces to house their fast-growing businesses.…",
+    "description": "BHIVE Workspace helps enterprises access Coworking, Furnished and Bare Shell spaces to house their fast-growing businesses. They are a one-stop shop for anything space-related for enterprises.",
+    "sectors": [
+      "SaaS & B2B",
+      "PropTech & Real Estate"
+    ],
+    "tags": [
+      "Real Estate",
+      "B2B Services",
+      "B2B",
+      "B2SMB"
+    ],
+    "industry": "SaaS & B2B",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "country": "India",
+    "locationRaw": "India, Bengaluru",
+    "remoteFriendly": false,
+    "accelerator": "Blume Ventures",
+    "batch": "Blume Ventures",
+    "batchYear": null,
+    "stage": null,
+    "teamSize": null,
+    "isHiring": null,
+    "topCompany": false,
+    "signals": [
+      "Blume Ventures-backed"
+    ],
+    "curationNote": "Blume Ventures · Bengaluru",
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/bhive",
+      "indexUrl": "https://blume.vc/startups",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-bidso",
+    "slug": "blume-bidso",
+    "name": "BIDSO",
+    "website": "https://new.bidso.com/",
+    "domain": "new.bidso.com",
+    "oneLiner": "Bidso is a design-led manufacturing platform helping consumer brands design, develop, and manufacture customised products at scale.Its integrated…",
+    "description": "Bidso is a design-led manufacturing platform helping consumer brands design, develop, and manufacture customised products at scale.Its integrated platform spans product design, engineering, licensing execution, and manufacturing, enabling brands to bring new products…",
+    "sectors": [
+      "Hardware & Deep Tech"
+    ],
+    "tags": [
+      "B2B Manufacturing"
+    ],
+    "industry": "Hardware & Deep Tech",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "country": "India",
+    "locationRaw": "India, Bengaluru",
+    "remoteFriendly": false,
+    "accelerator": "Blume Ventures",
+    "batch": "Blume Ventures",
+    "batchYear": 2026,
+    "stage": null,
+    "teamSize": null,
+    "isHiring": null,
+    "topCompany": false,
+    "signals": [
+      "Blume Ventures-backed",
+      "Recently funded (2023+)"
+    ],
+    "curationNote": "Blume Ventures · partnered 2026 · Bengaluru",
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/bidso",
+      "indexUrl": "https://blume.vc/startups",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
     "id": "yc-bimaplan",
-    "slug": "bimaplan",
+    "slug": "yc-bimaplan",
     "name": "Bimaplan",
     "website": "https://www.bimaplan.co/",
     "domain": "bimaplan.co",
@@ -675,7 +1052,7 @@
   },
   {
     "id": "yc-binks",
-    "slug": "binks",
+    "slug": "yc-binks",
     "name": "Binks",
     "website": "https://getbinks.com/",
     "domain": "getbinks.com",
@@ -720,7 +1097,7 @@
   },
   {
     "id": "yc-bolna-ai",
-    "slug": "bolna-ai",
+    "slug": "yc-bolna-ai",
     "name": "Bolna AI",
     "website": "https://bolna.ai/",
     "domain": "bolna.ai",
@@ -765,7 +1142,7 @@
   },
   {
     "id": "yc-bulk-mro-industrial-supply",
-    "slug": "bulk-mro-industrial-supply",
+    "slug": "yc-bulk-mro-industrial-supply",
     "name": "Bulk MRO Industrial Supply",
     "website": "http://www.bulkmro.com/",
     "domain": "bulkmro.com",
@@ -805,8 +1182,49 @@
     }
   },
   {
+    "id": "blume-bureau",
+    "slug": "blume-bureau",
+    "name": "Bureau",
+    "website": "https://www.bureau.id/",
+    "domain": "bureau.id",
+    "oneLiner": "Bureau secures mobile-first enterprises against new age cyber fraud, enabling growth.…",
+    "description": "Bureau secures mobile-first enterprises against new age cyber fraud, enabling growth. One API onboards and processes fully insured users and transactions. Bureau is ISO 27001:2013 certified.",
+    "sectors": [
+      "Fintech",
+      "SaaS & B2B"
+    ],
+    "tags": [
+      "FinTech",
+      "Horizontal SaaS",
+      "B2B"
+    ],
+    "industry": "Fintech",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "country": "India",
+    "locationRaw": "India, Bengaluru",
+    "remoteFriendly": false,
+    "accelerator": "Blume Ventures",
+    "batch": "Blume Ventures",
+    "batchYear": null,
+    "stage": null,
+    "teamSize": null,
+    "isHiring": null,
+    "topCompany": false,
+    "signals": [
+      "Blume Ventures-backed"
+    ],
+    "curationNote": "Blume Ventures · Bengaluru",
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/bureau",
+      "indexUrl": "https://blume.vc/startups",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
     "id": "yc-businessonbot",
-    "slug": "businessonbot",
+    "slug": "yc-businessonbot",
     "name": "BusinessOnBot",
     "website": "https://www.businessonbot.com/",
     "domain": "businessonbot.com",
@@ -849,8 +1267,47 @@
     }
   },
   {
+    "id": "blume-carbon-clean-solutions",
+    "slug": "blume-carbon-clean-solutions",
+    "name": "Carbon Clean",
+    "website": "https://carboncleansolutions.com/",
+    "domain": "carboncleansolutions.com",
+    "oneLiner": "Carbon Clean Solutions is a leader in carbon capture technology. Their cost-effective, scalable carbon capture solution helps power plants and…",
+    "description": "Carbon Clean Solutions is a leader in carbon capture technology. Their cost-effective, scalable carbon capture solution helps power plants and industrial utilities such as refineries, cement and steel mills capture over 90% of the CO2 they release, thereby reducing operating…",
+    "sectors": [
+      "Climate & Energy"
+    ],
+    "tags": [
+      "ClimateTech",
+      "B2B"
+    ],
+    "industry": "Climate & Energy",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "country": "India",
+    "locationRaw": "India, Mumbai",
+    "remoteFriendly": false,
+    "accelerator": "Blume Ventures",
+    "batch": "Blume Ventures",
+    "batchYear": null,
+    "stage": null,
+    "teamSize": null,
+    "isHiring": null,
+    "topCompany": false,
+    "signals": [
+      "Blume Ventures-backed"
+    ],
+    "curationNote": "Blume Ventures · Mumbai",
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/carbon-clean-solutions",
+      "indexUrl": "https://blume.vc/startups",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
     "id": "yc-cardboard",
-    "slug": "cardboard",
+    "slug": "yc-cardboard",
     "name": "Cardboard",
     "website": "https://cardboard.ai/",
     "domain": "cardboard.ai",
@@ -890,7 +1347,7 @@
   },
   {
     "id": "yc-cashbook",
-    "slug": "cashbook",
+    "slug": "yc-cashbook",
     "name": "CashBook",
     "website": "https://cashbook.in/",
     "domain": "cashbook.in",
@@ -933,7 +1390,7 @@
   },
   {
     "id": "yc-cashfree-payments",
-    "slug": "cashfree-payments",
+    "slug": "yc-cashfree-payments",
     "name": "Cashfree Payments",
     "website": "https://www.cashfree.com/",
     "domain": "cashfree.com",
@@ -972,8 +1429,131 @@
     }
   },
   {
+    "id": "blume-cashify",
+    "slug": "blume-cashify",
+    "name": "Cashify",
+    "website": "https://www.cashify.in/",
+    "domain": "cashify.in",
+    "oneLiner": "Cashify helps customers sell used phones and gadgets, hassle-free, with doorstep service and instant payment.…",
+    "description": "Cashify helps customers sell used phones and gadgets, hassle-free, with doorstep service and instant payment. In addition it sells refurbished phones and also provides mobile phone repair services.",
+    "sectors": [
+      "SaaS & B2B",
+      "Consumer & Marketplace",
+      "Climate & Energy"
+    ],
+    "tags": [
+      "Commerce & Consumer Brands",
+      "ClimateTech",
+      "B2B Commerce & Marketplaces",
+      "B2C",
+      "B2SMB"
+    ],
+    "industry": "SaaS & B2B",
+    "city": "Delhi NCR",
+    "state": null,
+    "country": "India",
+    "locationRaw": "India, Delhi NCR",
+    "remoteFriendly": false,
+    "accelerator": "Blume Ventures",
+    "batch": "Blume Ventures",
+    "batchYear": null,
+    "stage": null,
+    "teamSize": null,
+    "isHiring": null,
+    "topCompany": false,
+    "signals": [
+      "Blume Ventures-backed"
+    ],
+    "curationNote": "Blume Ventures · Delhi NCR",
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/cashify",
+      "indexUrl": "https://blume.vc/startups",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-cent-ai",
+    "slug": "blume-cent-ai",
+    "name": "Cent AI",
+    "website": "https://www.cent.health/",
+    "domain": "cent.health",
+    "oneLiner": "Cent is a preventive health intelligence company focused on closing one of the largest structural gaps in healthcare: late detection.",
+    "description": "Cent is a preventive health intelligence company focused on closing one of the largest structural gaps in healthcare: late detection.",
+    "sectors": [
+      "Health & Bio"
+    ],
+    "tags": [
+      "Healthcare",
+      "B2C"
+    ],
+    "industry": "Health & Bio",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "country": "India",
+    "locationRaw": "India, Bengaluru",
+    "remoteFriendly": false,
+    "accelerator": "Blume Ventures",
+    "batch": "Blume Ventures",
+    "batchYear": 2026,
+    "stage": null,
+    "teamSize": null,
+    "isHiring": null,
+    "topCompany": false,
+    "signals": [
+      "Blume Ventures-backed",
+      "Recently funded (2023+)"
+    ],
+    "curationNote": "Blume Ventures · partnered 2026 · Bengaluru",
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/cent-ai",
+      "indexUrl": "https://blume.vc/startups",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-chefkart",
+    "slug": "blume-chefkart",
+    "name": "Chefkart",
+    "website": "https://thechefkart.com/",
+    "domain": "thechefkart.com",
+    "oneLiner": "ChefKart is an end to end kitchen aide that plans, shops and cooks for you in your home kitchen.…",
+    "description": "ChefKart is an end to end kitchen aide that plans, shops and cooks for you in your home kitchen. ChefKart fills the gap by providing trained and verified home cooks who create perfectly hygienic meals suited best to one’s taste. With a ChefKart subscription, one can get…",
+    "sectors": [
+      "Consumer & Marketplace"
+    ],
+    "tags": [
+      "Foodtech",
+      "B2C"
+    ],
+    "industry": "Consumer & Marketplace",
+    "city": "Delhi NCR",
+    "state": null,
+    "country": "India",
+    "locationRaw": "India, Delhi NCR",
+    "remoteFriendly": false,
+    "accelerator": "Blume Ventures",
+    "batch": "Blume Ventures",
+    "batchYear": null,
+    "stage": null,
+    "teamSize": null,
+    "isHiring": null,
+    "topCompany": false,
+    "signals": [
+      "Blume Ventures-backed"
+    ],
+    "curationNote": "Blume Ventures · Delhi NCR",
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/chefkart",
+      "indexUrl": "https://blume.vc/startups",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
     "id": "yc-cityfurnish",
-    "slug": "cityfurnish",
+    "slug": "yc-cityfurnish",
     "name": "Cityfurnish",
     "website": "https://cityfurnish.com/",
     "domain": "cityfurnish.com",
@@ -1015,8 +1595,51 @@
     }
   },
   {
+    "id": "blume-classplus",
+    "slug": "blume-classplus",
+    "name": "Classplus",
+    "website": "http://www.classplusapp.com/",
+    "domain": "classplusapp.com",
+    "oneLiner": "Classplus helps educators and skill-based content creators monetize their content with their own branded apps, enabling them to offer live classes,…",
+    "description": "Classplus helps educators and skill-based content creators monetize their content with their own branded apps, enabling them to offer live classes, sell content etc.",
+    "sectors": [
+      "Edtech",
+      "SaaS & B2B"
+    ],
+    "tags": [
+      "EdTech",
+      "B2B Commerce & Marketplaces",
+      "SMB & Vertical SaaS",
+      "B2B2C",
+      "B2SMB"
+    ],
+    "industry": "Edtech",
+    "city": "Delhi NCR",
+    "state": null,
+    "country": "India",
+    "locationRaw": "India, Delhi NCR",
+    "remoteFriendly": false,
+    "accelerator": "Blume Ventures",
+    "batch": "Blume Ventures",
+    "batchYear": null,
+    "stage": null,
+    "teamSize": null,
+    "isHiring": null,
+    "topCompany": false,
+    "signals": [
+      "Blume Ventures-backed"
+    ],
+    "curationNote": "Blume Ventures · Delhi NCR",
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/classplus",
+      "indexUrl": "https://blume.vc/startups",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
     "id": "yc-cleartax",
-    "slug": "cleartax",
+    "slug": "yc-cleartax",
     "name": "Clear",
     "website": "https://clear.in/",
     "domain": "clear.in",
@@ -1054,7 +1677,7 @@
   },
   {
     "id": "yc-clickpe",
-    "slug": "clickpe",
+    "slug": "yc-clickpe",
     "name": "ClickPe",
     "website": "https://clickpe.ai/",
     "domain": "clickpe.ai",
@@ -1098,8 +1721,47 @@
     }
   },
   {
+    "id": "blume-clientell",
+    "slug": "blume-clientell",
+    "name": "Clientell",
+    "website": "https://www.getclientell.com/",
+    "domain": "getclientell.com",
+    "oneLiner": "Clientell is building the AI agent for Salesforce administration. Instead of telling you what to do, Clientell's agent executes directly inside your…",
+    "description": "Clientell is building the AI agent for Salesforce administration. Instead of telling you what to do, Clientell's agent executes directly inside your Salesforce org; building flows, cleaning data, managing permissions, and generating documentation from plain English…",
+    "sectors": [
+      "AI & ML"
+    ],
+    "tags": [
+      "Artificial Intelligence",
+      "B2B"
+    ],
+    "industry": "AI & ML",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "country": "India",
+    "locationRaw": "India, Bengaluru",
+    "remoteFriendly": false,
+    "accelerator": "Blume Ventures",
+    "batch": "Blume Ventures",
+    "batchYear": null,
+    "stage": null,
+    "teamSize": null,
+    "isHiring": null,
+    "topCompany": false,
+    "signals": [
+      "Blume Ventures-backed"
+    ],
+    "curationNote": "Blume Ventures · Bengaluru",
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/clientell",
+      "indexUrl": "https://blume.vc/startups",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
     "id": "yc-clinikally",
-    "slug": "clinikally",
+    "slug": "yc-clinikally",
     "name": "Clinikally",
     "website": "https://www.clinikally.com/",
     "domain": "clinikally.com",
@@ -1143,7 +1805,7 @@
   },
   {
     "id": "yc-clueso",
-    "slug": "clueso",
+    "slug": "yc-clueso",
     "name": "Clueso",
     "website": "https://clueso.io/",
     "domain": "clueso.io",
@@ -1187,7 +1849,7 @@
   },
   {
     "id": "yc-codingal",
-    "slug": "codingal",
+    "slug": "yc-codingal",
     "name": "Codingal",
     "website": "https://www.codingal.com/?utm_source=yc",
     "domain": "codingal.com",
@@ -1231,7 +1893,7 @@
   },
   {
     "id": "yc-compup",
-    "slug": "compup",
+    "slug": "yc-compup",
     "name": "CompUp",
     "website": "https://www.compup.io/",
     "domain": "compup.io",
@@ -1273,7 +1935,7 @@
   },
   {
     "id": "yc-cone",
-    "slug": "cone",
+    "slug": "yc-cone",
     "name": "Cone",
     "website": "https://www.getcone.io/",
     "domain": "getcone.io",
@@ -1316,7 +1978,7 @@
   },
   {
     "id": "yc-heysol",
-    "slug": "heysol",
+    "slug": "yc-heysol",
     "name": "CORE",
     "website": "https://getcore.me/",
     "domain": "getcore.me",
@@ -1361,7 +2023,7 @@
   },
   {
     "id": "yc-coulomb-ai",
-    "slug": "coulomb-ai",
+    "slug": "yc-coulomb-ai",
     "name": "Coulomb AI",
     "website": "https://coulomb.ai/",
     "domain": "coulomb.ai",
@@ -1407,7 +2069,7 @@
   },
   {
     "id": "yc-coupl",
-    "slug": "coupl",
+    "slug": "yc-coupl",
     "name": "Coupl",
     "website": "https://coupl.money/",
     "domain": "coupl.money",
@@ -1449,7 +2111,7 @@
   },
   {
     "id": "yc-cradle",
-    "slug": "cradle",
+    "slug": "yc-cradle",
     "name": "Cradle",
     "website": "https://www.cradlefinance.com/",
     "domain": "cradlefinance.com",
@@ -1491,7 +2153,7 @@
   },
   {
     "id": "yc-craze",
-    "slug": "craze",
+    "slug": "yc-craze",
     "name": "Craze",
     "website": "https://www.craze.ai/?utm_source=yc",
     "domain": "craze.ai",
@@ -1533,8 +2195,49 @@
     }
   },
   {
+    "id": "blume-dataweave",
+    "slug": "blume-dataweave",
+    "name": "DataWeave",
+    "website": "http://www.dataweave.com/",
+    "domain": "dataweave.com",
+    "oneLiner": "DataWeave helps retailers and consumer brands get actionable insights from publicly available data.…",
+    "description": "DataWeave helps retailers and consumer brands get actionable insights from publicly available data. This data is unstructured and noisy; Dataweave's propreitary analytics engine parses through this data to provide actionable revenue-generating insights.",
+    "sectors": [
+      "SaaS & B2B",
+      "Consumer & Marketplace"
+    ],
+    "tags": [
+      "Commerce Enabler",
+      "Horizontal SaaS",
+      "B2B"
+    ],
+    "industry": "SaaS & B2B",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "country": "India",
+    "locationRaw": "India, Bengaluru",
+    "remoteFriendly": false,
+    "accelerator": "Blume Ventures",
+    "batch": "Blume Ventures",
+    "batchYear": null,
+    "stage": null,
+    "teamSize": null,
+    "isHiring": null,
+    "topCompany": false,
+    "signals": [
+      "Blume Ventures-backed"
+    ],
+    "curationNote": "Blume Ventures · Bengaluru",
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/dataweave",
+      "indexUrl": "https://blume.vc/startups",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
     "id": "yc-decentro",
-    "slug": "decentro",
+    "slug": "yc-decentro",
     "name": "Decentro",
     "website": "https://decentro.tech/",
     "domain": "decentro.tech",
@@ -1577,7 +2280,7 @@
   },
   {
     "id": "yc-digi-prex",
-    "slug": "digi-prex",
+    "slug": "yc-digi-prex",
     "name": "Digi-Prex",
     "website": "http://www.digi-prex.com/",
     "domain": "digi-prex.com",
@@ -1615,7 +2318,7 @@
   },
   {
     "id": "yc-dockup",
-    "slug": "dockup",
+    "slug": "yc-dockup",
     "name": "Dockup",
     "website": "https://getdockup.com/",
     "domain": "getdockup.com",
@@ -1656,7 +2359,7 @@
   },
   {
     "id": "yc-docvita",
-    "slug": "docvita",
+    "slug": "yc-docvita",
     "name": "DocVita",
     "website": "https://docvita.com/",
     "domain": "docvita.com",
@@ -1699,7 +2402,7 @@
   },
   {
     "id": "antler-dodo-payments",
-    "slug": "dodo-payments",
+    "slug": "antler-dodo-payments",
     "name": "Dodo Payments",
     "website": "https://dodopayments.com/",
     "domain": "dodopayments.com",
@@ -1738,7 +2441,7 @@
   },
   {
     "id": "yc-drdroid",
-    "slug": "drdroid",
+    "slug": "yc-drdroid",
     "name": "DrDroid",
     "website": "https://drdroid.io/",
     "domain": "drdroid.io",
@@ -1781,7 +2484,7 @@
   },
   {
     "id": "yc-drip-capital",
-    "slug": "drip-capital",
+    "slug": "yc-drip-capital",
     "name": "Drip Capital",
     "website": "http://dripcapital.com/",
     "domain": "dripcapital.com",
@@ -1821,7 +2524,7 @@
   },
   {
     "id": "antler-dusq",
-    "slug": "dusq",
+    "slug": "antler-dusq",
     "name": "Dusq",
     "website": "https://dusq.com/",
     "domain": "dusq.com",
@@ -1862,7 +2565,7 @@
   },
   {
     "id": "yc-edurev",
-    "slug": "edurev",
+    "slug": "yc-edurev",
     "name": "EduRev",
     "website": "http://edurev.in/",
     "domain": "edurev.in",
@@ -1903,7 +2606,7 @@
   },
   {
     "id": "yc-edyst",
-    "slug": "edyst",
+    "slug": "yc-edyst",
     "name": "Edyst",
     "website": "https://edyst.com/",
     "domain": "edyst.com",
@@ -1944,7 +2647,7 @@
   },
   {
     "id": "yc-efficient-computation-inc",
-    "slug": "efficient-computation-inc",
+    "slug": "yc-efficient-computation-inc",
     "name": "Efficient Computation Inc.",
     "website": "https://ecomp.so/",
     "domain": "ecomp.so",
@@ -1986,8 +2689,52 @@
     }
   },
   {
+    "id": "blume-electricpe",
+    "slug": "blume-electricpe",
+    "name": "ElectricPe",
+    "website": "https://www.electricpe.com/",
+    "domain": "electricpe.com",
+    "oneLiner": "ElectricPe is building India’s largest Electric Vehicle (EV) Charging Platform, and are doing so by partnering with thousands of independent charge…",
+    "description": "ElectricPe is building India’s largest Electric Vehicle (EV) Charging Platform, and are doing so by partnering with thousands of independent charge point operators so that EV riders do not have to worry about running out of charge or finding a charging point nearby.",
+    "sectors": [
+      "Consumer & Marketplace",
+      "Climate & Energy",
+      "Logistics & Mobility"
+    ],
+    "tags": [
+      "EV & Mobility",
+      "ClimateTech",
+      "Consumer Services",
+      "B2C",
+      "B2SMB"
+    ],
+    "industry": "Consumer & Marketplace",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "country": "India",
+    "locationRaw": "India, Bengaluru",
+    "remoteFriendly": false,
+    "accelerator": "Blume Ventures",
+    "batch": "Blume Ventures",
+    "batchYear": null,
+    "stage": null,
+    "teamSize": null,
+    "isHiring": null,
+    "topCompany": false,
+    "signals": [
+      "Blume Ventures-backed"
+    ],
+    "curationNote": "Blume Ventures · Bengaluru",
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/electricpe",
+      "indexUrl": "https://blume.vc/startups",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
     "id": "yc-enerjazz",
-    "slug": "enerjazz",
+    "slug": "yc-enerjazz",
     "name": "Enerjazz",
     "website": "https://www.enerjazz.tech/",
     "domain": "enerjazz.tech",
@@ -2027,8 +2774,49 @@
     }
   },
   {
+    "id": "blume-ethereal-machines",
+    "slug": "blume-ethereal-machines",
+    "name": "Ethereal Machines",
+    "website": "https://www.etherealmachines.com/",
+    "domain": "etherealmachines.com",
+    "oneLiner": "Ethereal Machines manufactures 5 axis CNC milling and 3D printing machines in one compact desktop-sized machine.…",
+    "description": "Ethereal Machines manufactures 5 axis CNC milling and 3D printing machines in one compact desktop-sized machine. These machines enable its users to machine complex shapes efficiently in a single set up, enabing better better design flexibility and greater part strength.",
+    "sectors": [
+      "SaaS & B2B",
+      "Hardware & Deep Tech"
+    ],
+    "tags": [
+      "DeepTech",
+      "B2B Services",
+      "B2B"
+    ],
+    "industry": "SaaS & B2B",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "country": "India",
+    "locationRaw": "India, Bengaluru",
+    "remoteFriendly": false,
+    "accelerator": "Blume Ventures",
+    "batch": "Blume Ventures",
+    "batchYear": null,
+    "stage": null,
+    "teamSize": null,
+    "isHiring": null,
+    "topCompany": false,
+    "signals": [
+      "Blume Ventures-backed"
+    ],
+    "curationNote": "Blume Ventures · Bengaluru",
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/ethereal-machines",
+      "indexUrl": "https://blume.vc/startups",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
     "id": "yc-ethosx",
-    "slug": "ethosx",
+    "slug": "yc-ethosx",
     "name": "EthosX",
     "website": "https://www.ethosx.finance/",
     "domain": "ethosx.finance",
@@ -2073,8 +2861,50 @@
     }
   },
   {
+    "id": "blume-euler-motors",
+    "slug": "blume-euler-motors",
+    "name": "Euler Motors",
+    "website": "https://www.eulermotors.com/",
+    "domain": "eulermotors.com",
+    "oneLiner": "Euler Motors manufactures fully electric 3-wheelers that can be used for intra-city goods transportation, such as for ecommerce or any last mile…",
+    "description": "Euler Motors manufactures fully electric 3-wheelers that can be used for intra-city goods transportation, such as for ecommerce or any last mile goods delivery. They plan to expand soon into fully-electric 4-wheelers as well, aimed at the commercial market.",
+    "sectors": [
+      "Climate & Energy",
+      "Logistics & Mobility"
+    ],
+    "tags": [
+      "EV & Mobility",
+      "ClimateTech",
+      "B2B",
+      "B2SMB"
+    ],
+    "industry": "Climate & Energy",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "country": "India",
+    "locationRaw": "India, Bengaluru",
+    "remoteFriendly": false,
+    "accelerator": "Blume Ventures",
+    "batch": "Blume Ventures",
+    "batchYear": null,
+    "stage": null,
+    "teamSize": null,
+    "isHiring": null,
+    "topCompany": false,
+    "signals": [
+      "Blume Ventures-backed"
+    ],
+    "curationNote": "Blume Ventures · Bengaluru",
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/euler-motors",
+      "indexUrl": "https://blume.vc/startups",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
     "id": "yc-exly",
-    "slug": "exly",
+    "slug": "yc-exly",
     "name": "Exly",
     "website": "https://exlyapp.com/",
     "domain": "exlyapp.com",
@@ -2117,8 +2947,50 @@
     }
   },
   {
+    "id": "blume-exotel",
+    "slug": "blume-exotel",
+    "name": "Exotel",
+    "website": "http://www.exotel.com/",
+    "domain": "exotel.com",
+    "oneLiner": "Exotel started by providing cloud telephony services such as virtual phone numbers and telephony applications (IVR, missed call management etc) for…",
+    "description": "Exotel started by providing cloud telephony services such as virtual phone numbers and telephony applications (IVR, missed call management etc) for small and medium enterprises in India. Today it has emerged as Asia's largest customer engagement platform streamlining…",
+    "sectors": [
+      "Developer Tools",
+      "SaaS & B2B"
+    ],
+    "tags": [
+      "B2B Services",
+      "Horizontal SaaS",
+      "Infrastructure SaaS & Dev Tools",
+      "B2B"
+    ],
+    "industry": "Developer Tools",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "country": "India",
+    "locationRaw": "India, Bengaluru",
+    "remoteFriendly": false,
+    "accelerator": "Blume Ventures",
+    "batch": "Blume Ventures",
+    "batchYear": null,
+    "stage": null,
+    "teamSize": null,
+    "isHiring": null,
+    "topCompany": false,
+    "signals": [
+      "Blume Ventures-backed"
+    ],
+    "curationNote": "Blume Ventures · Bengaluru",
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/exotel",
+      "indexUrl": "https://blume.vc/startups",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
     "id": "yc-explorex",
-    "slug": "explorex",
+    "slug": "yc-explorex",
     "name": "Explorex",
     "website": "https://explorex.co/",
     "domain": "explorex.co",
@@ -2160,7 +3032,7 @@
   },
   {
     "id": "yc-fampay",
-    "slug": "fampay",
+    "slug": "yc-fampay",
     "name": "FamPay",
     "website": "https://fampay.in/",
     "domain": "fampay.in",
@@ -2201,7 +3073,7 @@
   },
   {
     "id": "yc-farmako-healthcare",
-    "slug": "farmako-healthcare",
+    "slug": "yc-farmako-healthcare",
     "name": "Farmako Healthcare",
     "website": "https://farmako.ai/",
     "domain": "farmako.ai",
@@ -2244,7 +3116,7 @@
   },
   {
     "id": "yc-farmtheory",
-    "slug": "farmtheory",
+    "slug": "yc-farmtheory",
     "name": "farmtheory",
     "website": "http://farmtheory.in/",
     "domain": "farmtheory.in",
@@ -2285,8 +3157,48 @@
     }
   },
   {
+    "id": "blume-fashor",
+    "slug": "blume-fashor",
+    "name": "Fashor",
+    "website": "https://fashor.com/",
+    "domain": "fashor.com",
+    "oneLiner": "Fashor is a proud Made in India brand offering a unique blend of traditional and contemporary fashion, while maintaining a commitment to quality and…",
+    "description": "Fashor is a proud Made in India brand offering a unique blend of traditional and contemporary fashion, while maintaining a commitment to quality and value. They help you redefine your wardrobe with fusion of culture and style.",
+    "sectors": [
+      "Consumer & Marketplace"
+    ],
+    "tags": [
+      "Commerce & Consumer Brands",
+      "B2C"
+    ],
+    "industry": "Consumer & Marketplace",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "locationRaw": "India, Chennai",
+    "remoteFriendly": false,
+    "accelerator": "Blume Ventures",
+    "batch": "Blume Ventures",
+    "batchYear": 2024,
+    "stage": null,
+    "teamSize": null,
+    "isHiring": null,
+    "topCompany": false,
+    "signals": [
+      "Blume Ventures-backed",
+      "Recently funded (2023+)"
+    ],
+    "curationNote": "Blume Ventures · partnered 2024 · Chennai",
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/fashor",
+      "indexUrl": "https://blume.vc/startups",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
     "id": "yc-fieldproxy",
-    "slug": "fieldproxy",
+    "slug": "yc-fieldproxy",
     "name": "Fieldproxy",
     "website": "http://fieldproxy.ai/",
     "domain": "fieldproxy.ai",
@@ -2327,8 +3239,49 @@
     }
   },
   {
+    "id": "blume-flash",
+    "slug": "blume-flash",
+    "name": "Flash",
+    "website": "http://www.flash.co/",
+    "domain": "flash.co",
+    "oneLiner": "Flash is transforming the shopping experience for power shoppers worldwide. The Flash platform offers a comprehensive range of benefits, including a…",
+    "description": "Flash is transforming the shopping experience for power shoppers worldwide. The Flash platform offers a comprehensive range of benefits, including a seamless shopping tracking, insightful spend analytics, and personalised lifestyle rewards tailored to individual shopping…",
+    "sectors": [
+      "Consumer & Marketplace"
+    ],
+    "tags": [
+      "ConsumerTech",
+      "Commerce & Consumer Brands",
+      "B2C"
+    ],
+    "industry": "Consumer & Marketplace",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "country": "India",
+    "locationRaw": "India, Bengaluru",
+    "remoteFriendly": false,
+    "accelerator": "Blume Ventures",
+    "batch": "Blume Ventures",
+    "batchYear": 2023,
+    "stage": null,
+    "teamSize": null,
+    "isHiring": null,
+    "topCompany": false,
+    "signals": [
+      "Blume Ventures-backed",
+      "Recently funded (2023+)"
+    ],
+    "curationNote": "Blume Ventures · partnered 2023 · Bengaluru",
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/flash",
+      "indexUrl": "https://blume.vc/startups",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
     "id": "yc-flatx",
-    "slug": "flatx",
+    "slug": "yc-flatx",
     "name": "FlatX",
     "website": "https://www.flatx.co/",
     "domain": "flatx.co",
@@ -2372,7 +3325,7 @@
   },
   {
     "id": "yc-floworks",
-    "slug": "floworks",
+    "slug": "yc-floworks",
     "name": "Floworks",
     "website": "https://floworks.ai/",
     "domain": "floworks.ai",
@@ -2416,7 +3369,7 @@
   },
   {
     "id": "yc-flux-auto",
-    "slug": "flux-auto",
+    "slug": "yc-flux-auto",
     "name": "Flux Auto",
     "website": "https://fluxauto.ai/",
     "domain": "fluxauto.ai",
@@ -2460,7 +3413,7 @@
   },
   {
     "id": "yc-frekil",
-    "slug": "frekil",
+    "slug": "yc-frekil",
     "name": "Frekil",
     "website": "https://www.frekil.com/",
     "domain": "frekil.com",
@@ -2506,7 +3459,7 @@
   },
   {
     "id": "antler-freshcon",
-    "slug": "freshcon",
+    "slug": "antler-freshcon",
     "name": "Freshcon",
     "website": "https://freshconindia.com/",
     "domain": "freshconindia.com",
@@ -2545,7 +3498,7 @@
   },
   {
     "id": "yc-frontpage",
-    "slug": "frontpage",
+    "slug": "yc-frontpage",
     "name": "FrontPage",
     "website": "https://front.page/",
     "domain": "front.page",
@@ -2586,8 +3539,50 @@
     }
   },
   {
+    "id": "blume-futwork",
+    "slug": "blume-futwork",
+    "name": "Futwork",
+    "website": "https://futwork.com/",
+    "domain": "futwork.com",
+    "oneLiner": "Futwork is an inside sales-as-a-service platform. Companies can leverage Futwork's technology for rapidly deploying remote and on-demand inside sales…",
+    "description": "Futwork is an inside sales-as-a-service platform. Companies can leverage Futwork's technology for rapidly deploying remote and on-demand inside sales teams without worrying about training, QA or infrastructure. Futwork allows companies to scale fast with a zero fixed…",
+    "sectors": [
+      "SaaS & B2B",
+      "Consumer & Marketplace"
+    ],
+    "tags": [
+      "B2B Services",
+      "Commerce Enabler",
+      "B2B",
+      "B2SMB"
+    ],
+    "industry": "SaaS & B2B",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "country": "India",
+    "locationRaw": "India, Mumbai",
+    "remoteFriendly": false,
+    "accelerator": "Blume Ventures",
+    "batch": "Blume Ventures",
+    "batchYear": null,
+    "stage": null,
+    "teamSize": null,
+    "isHiring": null,
+    "topCompany": false,
+    "signals": [
+      "Blume Ventures-backed"
+    ],
+    "curationNote": "Blume Ventures · Mumbai",
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/futwork",
+      "indexUrl": "https://blume.vc/startups",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
     "id": "yc-gimbooks",
-    "slug": "gimbooks",
+    "slug": "yc-gimbooks",
     "name": "GimBooks",
     "website": "https://gimbooks.com/",
     "domain": "gimbooks.com",
@@ -2629,7 +3624,7 @@
   },
   {
     "id": "yc-golorry",
-    "slug": "golorry",
+    "slug": "yc-golorry",
     "name": "GoLorry",
     "website": "http://www.golorry.com/",
     "domain": "golorry.com",
@@ -2672,7 +3667,7 @@
   },
   {
     "id": "yc-gosats",
-    "slug": "gosats",
+    "slug": "yc-gosats",
     "name": "GoSats",
     "website": "https://gosats.io/",
     "domain": "gosats.io",
@@ -2715,7 +3710,7 @@
   },
   {
     "id": "antler-green-aero",
-    "slug": "green-aero",
+    "slug": "antler-green-aero",
     "name": "Green Aero",
     "website": "https://www.greenaero.in/",
     "domain": "greenaero.in",
@@ -2756,7 +3751,7 @@
   },
   {
     "id": "yc-gromo",
-    "slug": "gromo",
+    "slug": "yc-gromo",
     "name": "GroMo",
     "website": "https://www.gromo.in/",
     "domain": "gromo.in",
@@ -2796,7 +3791,7 @@
   },
   {
     "id": "yc-gullak-money",
-    "slug": "gullak-money",
+    "slug": "yc-gullak-money",
     "name": "Gullak Money",
     "website": "https://gullak.money/",
     "domain": "gullak.money",
@@ -2836,8 +3831,51 @@
     }
   },
   {
+    "id": "blume-healthassure",
+    "slug": "blume-healthassure",
+    "name": "HealthAssure",
+    "website": "http://www.healthassure.in/",
+    "domain": "healthassure.in",
+    "oneLiner": "HealthAssure aggregates primary care providers to create a high quality network of ‘first point of care’ for corporates, insurers and individuals in…",
+    "description": "HealthAssure aggregates primary care providers to create a high quality network of ‘first point of care’ for corporates, insurers and individuals in 1,000+ cities across India.",
+    "sectors": [
+      "Health & Bio",
+      "SaaS & B2B"
+    ],
+    "tags": [
+      "Healthcare",
+      "B2B Services",
+      "B2B",
+      "B2C",
+      "B2SMB"
+    ],
+    "industry": "Health & Bio",
+    "city": "Delhi NCR",
+    "state": null,
+    "country": "India",
+    "locationRaw": "India, Delhi NCR",
+    "remoteFriendly": false,
+    "accelerator": "Blume Ventures",
+    "batch": "Blume Ventures",
+    "batchYear": null,
+    "stage": null,
+    "teamSize": null,
+    "isHiring": null,
+    "topCompany": false,
+    "signals": [
+      "Blume Ventures-backed"
+    ],
+    "curationNote": "Blume Ventures · Delhi NCR",
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/healthassure",
+      "indexUrl": "https://blume.vc/startups",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
     "id": "yc-helloverify",
-    "slug": "helloverify",
+    "slug": "yc-helloverify",
     "name": "Helloverify",
     "website": "https://www.helloverify.ae/",
     "domain": "helloverify.ae",
@@ -2877,7 +3915,7 @@
   },
   {
     "id": "yc-hiration",
-    "slug": "hiration",
+    "slug": "yc-hiration",
     "name": "Hiration",
     "website": "https://www.hiration.com/",
     "domain": "hiration.com",
@@ -2919,7 +3957,7 @@
   },
   {
     "id": "antler-houseeazy",
-    "slug": "houseeazy",
+    "slug": "antler-houseeazy",
     "name": "HouseEazy",
     "website": "https://houseeazy.com/",
     "domain": "houseeazy.com",
@@ -2957,8 +3995,126 @@
     }
   },
   {
+    "id": "blume-hunar-ai",
+    "slug": "blume-hunar-ai",
+    "name": "Hunar.ai",
+    "website": "https://hunar.ai/",
+    "domain": "hunar.ai",
+    "oneLiner": "AI-powered workforce management platform using conversational Voice AI to help businesses hire, onboard, engage, train and retain frontline workers…",
+    "description": "AI-powered workforce management platform using conversational Voice AI to help businesses hire, onboard, engage, train and retain frontline workers at scale.",
+    "sectors": [
+      "SaaS & B2B"
+    ],
+    "tags": [
+      "HRTech",
+      "B2B"
+    ],
+    "industry": "SaaS & B2B",
+    "city": "Delhi NCR",
+    "state": null,
+    "country": "India",
+    "locationRaw": "India, Delhi NCR",
+    "remoteFriendly": false,
+    "accelerator": "Blume Ventures",
+    "batch": "Blume Ventures",
+    "batchYear": null,
+    "stage": null,
+    "teamSize": null,
+    "isHiring": null,
+    "topCompany": false,
+    "signals": [
+      "Blume Ventures-backed"
+    ],
+    "curationNote": "Blume Ventures · Delhi NCR",
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/hunar-ai",
+      "indexUrl": "https://blume.vc/startups",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-ido",
+    "slug": "blume-ido",
+    "name": "i.DO",
+    "website": "https://idodevices.com/",
+    "domain": "idodevices.com",
+    "oneLiner": "iDO Devices is an Original Design Manufacturer (ODM) that builds end-to-end consumer electronics products, from concept and chipset selection to…",
+    "description": "iDO Devices is an Original Design Manufacturer (ODM) that builds end-to-end consumer electronics products, from concept and chipset selection to design, software integration, and large-scale manufacturing. They offer ready product designs that brands can customize and launch…",
+    "sectors": [
+      "Consumer & Marketplace",
+      "Hardware & Deep Tech"
+    ],
+    "tags": [],
+    "industry": "Consumer & Marketplace",
+    "city": "Delhi NCR",
+    "state": null,
+    "country": "India",
+    "locationRaw": "India, Delhi NCR",
+    "remoteFriendly": false,
+    "accelerator": "Blume Ventures",
+    "batch": "Blume Ventures",
+    "batchYear": 2025,
+    "stage": null,
+    "teamSize": null,
+    "isHiring": null,
+    "topCompany": false,
+    "signals": [
+      "Blume Ventures-backed",
+      "Recently funded (2023+)"
+    ],
+    "curationNote": "Blume Ventures · partnered 2025 · Delhi NCR",
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/ido",
+      "indexUrl": "https://blume.vc/startups",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-idfy",
+    "slug": "blume-idfy",
+    "name": "IDfy",
+    "website": "https://www.idfy.com/",
+    "domain": "idfy.com",
+    "oneLiner": "IDfy's identity verification products help businesses identify and verify the people they employ, work or transact with.…",
+    "description": "IDfy's identity verification products help businesses identify and verify the people they employ, work or transact with. This helps businesses prevent fraud thereby reducing risk, increasing safety and establishing trust in people-related transactions.",
+    "sectors": [
+      "Fintech",
+      "SaaS & B2B"
+    ],
+    "tags": [
+      "FinTech",
+      "B2B Services",
+      "B2B"
+    ],
+    "industry": "Fintech",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "country": "India",
+    "locationRaw": "India, Mumbai",
+    "remoteFriendly": false,
+    "accelerator": "Blume Ventures",
+    "batch": "Blume Ventures",
+    "batchYear": null,
+    "stage": null,
+    "teamSize": null,
+    "isHiring": null,
+    "topCompany": false,
+    "signals": [
+      "Blume Ventures-backed"
+    ],
+    "curationNote": "Blume Ventures · Mumbai",
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/idfy",
+      "indexUrl": "https://blume.vc/startups",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
     "id": "yc-imt-care",
-    "slug": "imt-care",
+    "slug": "yc-imt-care",
     "name": "IMT Care",
     "website": "https://www.imt.care/",
     "domain": "imt.care",
@@ -3003,7 +4159,7 @@
   },
   {
     "id": "yc-infer",
-    "slug": "infer",
+    "slug": "yc-infer",
     "name": "Infer",
     "website": "https://www.infer.so/",
     "domain": "infer.so",
@@ -3043,7 +4199,7 @@
   },
   {
     "id": "yc-inferedge",
-    "slug": "inferedge",
+    "slug": "yc-inferedge",
     "name": "InferEdge",
     "website": "https://www.inferedge.com/",
     "domain": "inferedge.com",
@@ -3088,7 +4244,7 @@
   },
   {
     "id": "yc-infinity",
-    "slug": "infinity",
+    "slug": "yc-infinity",
     "name": "Infinity",
     "website": "https://www.infinityapp.in/",
     "domain": "infinityapp.in",
@@ -3133,7 +4289,7 @@
   },
   {
     "id": "yc-inito",
-    "slug": "inito",
+    "slug": "yc-inito",
     "name": "Inito",
     "website": "https://www.inito.com/",
     "domain": "inito.com",
@@ -3177,8 +4333,48 @@
     }
   },
   {
+    "id": "blume-interview-kickstart",
+    "slug": "blume-interview-kickstart",
+    "name": "Interview Kickstart",
+    "website": "https://in.interviewkickstart.com/",
+    "domain": "in.interviewkickstart.com",
+    "oneLiner": "Acceler is the go-to platform for US working tech professionals who want to prepare to work at the best tech companies.…",
+    "description": "Acceler is the go-to platform for US working tech professionals who want to prepare to work at the best tech companies. Over 20,000 people have gone through their programs spanning AI, Machine Learning, Data Science, and other advanced engineering and Product areas, making…",
+    "sectors": [
+      "SaaS & B2B"
+    ],
+    "tags": [
+      "HRTech",
+      "B2B"
+    ],
+    "industry": "SaaS & B2B",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "country": "India",
+    "locationRaw": "India, Mumbai",
+    "remoteFriendly": false,
+    "accelerator": "Blume Ventures",
+    "batch": "Blume Ventures",
+    "batchYear": 2024,
+    "stage": null,
+    "teamSize": null,
+    "isHiring": null,
+    "topCompany": false,
+    "signals": [
+      "Blume Ventures-backed",
+      "Recently funded (2023+)"
+    ],
+    "curationNote": "Blume Ventures · partnered 2024 · Mumbai",
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/interview-kickstart",
+      "indexUrl": "https://blume.vc/startups",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
     "id": "yc-ivy-homes",
-    "slug": "ivy-homes",
+    "slug": "yc-ivy-homes",
     "name": "Ivy Homes",
     "website": "https://ivy.homes/",
     "domain": "ivy.homes",
@@ -3216,8 +4412,53 @@
     }
   },
   {
+    "id": "blume-jai-kisan",
+    "slug": "blume-jai-kisan",
+    "name": "Jai Kisan",
+    "website": "http://www.jai-kisan.com/",
+    "domain": "jai-kisan.com",
+    "oneLiner": "Jai Kisan provides farmers with low cost and timely financing for agricultural equipment, dairy equipment and other revenue-generating agricultural…",
+    "description": "Jai Kisan provides farmers with low cost and timely financing for agricultural equipment, dairy equipment and other revenue-generating agricultural and dairy equipment from its partners. The financing, which is more flexible and transparent than any other credit option…",
+    "sectors": [
+      "Fintech",
+      "SaaS & B2B",
+      "Climate & Energy"
+    ],
+    "tags": [
+      "FinTech",
+      "AgriTech",
+      "B2B Commerce & Marketplaces",
+      "B2B",
+      "B2C",
+      "B2SMB"
+    ],
+    "industry": "Fintech",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "country": "India",
+    "locationRaw": "India, Mumbai",
+    "remoteFriendly": false,
+    "accelerator": "Blume Ventures",
+    "batch": "Blume Ventures",
+    "batchYear": null,
+    "stage": null,
+    "teamSize": null,
+    "isHiring": null,
+    "topCompany": false,
+    "signals": [
+      "Blume Ventures-backed"
+    ],
+    "curationNote": "Blume Ventures · Mumbai",
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/jai-kisan",
+      "indexUrl": "https://blume.vc/startups",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
     "id": "yc-kaagaz",
-    "slug": "kaagaz",
+    "slug": "yc-kaagaz",
     "name": "Kaagaz",
     "website": "https://kaagaz.app/",
     "domain": "kaagaz.app",
@@ -3258,7 +4499,7 @@
   },
   {
     "id": "yc-kailash-labs",
-    "slug": "kailash-labs",
+    "slug": "yc-kailash-labs",
     "name": "Kailash Labs",
     "website": "https://www.kailashlabs.com/",
     "domain": "kailashlabs.com",
@@ -3301,8 +4542,50 @@
     }
   },
   {
+    "id": "blume-kaleidofin",
+    "slug": "blume-kaleidofin",
+    "name": "Kaleidofin",
+    "website": "http://www.kaleidofin.com/",
+    "domain": "kaleidofin.com",
+    "oneLiner": "Kaleidofin nudges underbanked and underserved Indians, typically those at the bottom of the pyramid, towards their financial goals by providing…",
+    "description": "Kaleidofin nudges underbanked and underserved Indians, typically those at the bottom of the pyramid, towards their financial goals by providing tailored savings & investment, insurance and credit products.",
+    "sectors": [
+      "Fintech",
+      "SaaS & B2B"
+    ],
+    "tags": [
+      "FinTech",
+      "B2B Services",
+      "B2C",
+      "B2SMB"
+    ],
+    "industry": "Fintech",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "locationRaw": "India, Chennai",
+    "remoteFriendly": false,
+    "accelerator": "Blume Ventures",
+    "batch": "Blume Ventures",
+    "batchYear": null,
+    "stage": null,
+    "teamSize": null,
+    "isHiring": null,
+    "topCompany": false,
+    "signals": [
+      "Blume Ventures-backed"
+    ],
+    "curationNote": "Blume Ventures · Chennai",
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/kaleidofin",
+      "indexUrl": "https://blume.vc/startups",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
     "id": "yc-karbon-card",
-    "slug": "karbon-card",
+    "slug": "yc-karbon-card",
     "name": "Karbon Card",
     "website": "https://www.karboncard.com/",
     "domain": "karboncard.com",
@@ -3342,7 +4625,7 @@
   },
   {
     "id": "yc-khatabook",
-    "slug": "khatabook",
+    "slug": "yc-khatabook",
     "name": "Khatabook",
     "website": "https://khatabook.com/",
     "domain": "khatabook.com",
@@ -3380,7 +4663,7 @@
   },
   {
     "id": "yc-kodo",
-    "slug": "kodo",
+    "slug": "yc-kodo",
     "name": "Kodo",
     "website": "https://www.kodo.com/",
     "domain": "kodo.com",
@@ -3420,7 +4703,7 @@
   },
   {
     "id": "yc-kosh",
-    "slug": "kosh",
+    "slug": "yc-kosh",
     "name": "Kosh",
     "website": "https://getkosh.com/",
     "domain": "getkosh.com",
@@ -3464,7 +4747,7 @@
   },
   {
     "id": "yc-koshex",
-    "slug": "koshex",
+    "slug": "yc-koshex",
     "name": "Koshex",
     "website": "https://www.koshex.com/",
     "domain": "koshex.com",
@@ -3503,7 +4786,7 @@
   },
   {
     "id": "yc-landeed",
-    "slug": "landeed",
+    "slug": "yc-landeed",
     "name": "Landeed",
     "website": "https://www.landeed.com/",
     "domain": "landeed.com",
@@ -3550,7 +4833,7 @@
   },
   {
     "id": "yc-leena-ai",
-    "slug": "leena-ai",
+    "slug": "yc-leena-ai",
     "name": "Leena AI",
     "website": "https://www.leena.ai/",
     "domain": "leena.ai",
@@ -3593,8 +4876,92 @@
     }
   },
   {
+    "id": "blume-leverage-edu",
+    "slug": "blume-leverage-edu",
+    "name": "Leverage Edu",
+    "website": "http://www.leverageedu.com/",
+    "domain": "leverageedu.com",
+    "oneLiner": "Leverage Edu is an AI-native global talent mobility & upskilling platform, operating across 40 countries.…",
+    "description": "Leverage Edu is an AI-native global talent mobility & upskilling platform, operating across 40 countries. It has helped 175,000+ individuals in the last 9 years, channeled $1Bn worth forex, aggregated $500Mn of education loans, ensured 12,000 beds, & now hosts…",
+    "sectors": [
+      "Edtech",
+      "SaaS & B2B",
+      "Consumer & Marketplace"
+    ],
+    "tags": [
+      "EdTech",
+      "Consumer Services",
+      "B2B Services",
+      "B2B",
+      "B2C"
+    ],
+    "industry": "Edtech",
+    "city": "Delhi NCR",
+    "state": null,
+    "country": "India",
+    "locationRaw": "India, Delhi NCR",
+    "remoteFriendly": false,
+    "accelerator": "Blume Ventures",
+    "batch": "Blume Ventures",
+    "batchYear": null,
+    "stage": null,
+    "teamSize": null,
+    "isHiring": null,
+    "topCompany": false,
+    "signals": [
+      "Blume Ventures-backed"
+    ],
+    "curationNote": "Blume Ventures · Delhi NCR",
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/leverage-edu",
+      "indexUrl": "https://blume.vc/startups",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-lightfury-games",
+    "slug": "blume-lightfury-games",
+    "name": "LightFury Games",
+    "website": "https://lightfurygames.com/",
+    "domain": "lightfurygames.com",
+    "oneLiner": "Light Fury is a gaming platform/ app, where they are building AAA games out of India.",
+    "description": "Light Fury is a gaming platform/ app, where they are building AAA games out of India.",
+    "sectors": [
+      "Consumer & Marketplace"
+    ],
+    "tags": [
+      "Media, Entertainment & Gaming",
+      "B2C"
+    ],
+    "industry": "Consumer & Marketplace",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "country": "India",
+    "locationRaw": "India, Bengaluru",
+    "remoteFriendly": false,
+    "accelerator": "Blume Ventures",
+    "batch": "Blume Ventures",
+    "batchYear": 2024,
+    "stage": null,
+    "teamSize": null,
+    "isHiring": null,
+    "topCompany": false,
+    "signals": [
+      "Blume Ventures-backed",
+      "Recently funded (2023+)"
+    ],
+    "curationNote": "Blume Ventures · partnered 2024 · Bengaluru",
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/lightfury-games",
+      "indexUrl": "https://blume.vc/startups",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
     "id": "yc-lokal",
-    "slug": "lokal",
+    "slug": "yc-lokal",
     "name": "Lokal",
     "website": "https://www.getlokalapp.com/",
     "domain": "getlokalapp.com",
@@ -3632,7 +4999,7 @@
   },
   {
     "id": "yc-loop-health",
-    "slug": "loop-health",
+    "slug": "yc-loop-health",
     "name": "Loop Health",
     "website": "http://www.loophealth.com/",
     "domain": "loophealth.com",
@@ -3672,8 +5039,131 @@
     }
   },
   {
+    "id": "blume-lovelocal",
+    "slug": "blume-lovelocal",
+    "name": "LoveLocal",
+    "website": "https://lovelocal.in/",
+    "domain": "lovelocal.in",
+    "oneLiner": "LoveLocal helps local shops go online, digitise their consumer relationships, access business data and insights, and manage their business operations…",
+    "description": "LoveLocal helps local shops go online, digitise their consumer relationships, access business data and insights, and manage their business operations more effectively. In turn, consumers can use the platform to discover local retailers, deals and offers in their area, order…",
+    "sectors": [
+      "SaaS & B2B",
+      "Consumer & Marketplace"
+    ],
+    "tags": [
+      "Commerce Enabler",
+      "SMB & Vertical SaaS",
+      "Consumer Services",
+      "B2B2C",
+      "B2SMB"
+    ],
+    "industry": "SaaS & B2B",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "country": "India",
+    "locationRaw": "India, Mumbai",
+    "remoteFriendly": false,
+    "accelerator": "Blume Ventures",
+    "batch": "Blume Ventures",
+    "batchYear": null,
+    "stage": null,
+    "teamSize": null,
+    "isHiring": null,
+    "topCompany": false,
+    "signals": [
+      "Blume Ventures-backed"
+    ],
+    "curationNote": "Blume Ventures · Mumbai",
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/lovelocal",
+      "indexUrl": "https://blume.vc/startups",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-lucira",
+    "slug": "blume-lucira",
+    "name": "Lucira",
+    "website": "https://www.lucirajewelry.com/",
+    "domain": "lucirajewelry.com",
+    "oneLiner": "Lucira focuses on design-led fine jewelry made with lab-grown diamonds and recycled gold.…",
+    "description": "Lucira focuses on design-led fine jewelry made with lab-grown diamonds and recycled gold. With a catalogue of nearly 1,000 products, the company is making sustainable and affordable diamond jewelry accessible to the modern Indian consumer.",
+    "sectors": [
+      "Consumer & Marketplace"
+    ],
+    "tags": [
+      "Commerce & Consumer Brands",
+      "B2C"
+    ],
+    "industry": "Consumer & Marketplace",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "country": "India",
+    "locationRaw": "India, Mumbai",
+    "remoteFriendly": false,
+    "accelerator": "Blume Ventures",
+    "batch": "Blume Ventures",
+    "batchYear": 2025,
+    "stage": null,
+    "teamSize": null,
+    "isHiring": null,
+    "topCompany": false,
+    "signals": [
+      "Blume Ventures-backed",
+      "Recently funded (2023+)"
+    ],
+    "curationNote": "Blume Ventures · partnered 2025 · Mumbai",
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/lucira",
+      "indexUrl": "https://blume.vc/startups",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-lumio",
+    "slug": "blume-lumio",
+    "name": "Lumio",
+    "website": "https://lumio.co.in/",
+    "domain": "lumio.co.in",
+    "oneLiner": "Lumio is a consumer technology brand building smart TVs and home entertainment products, including Google TV-powered televisions and projectors.",
+    "description": "Lumio is a consumer technology brand building smart TVs and home entertainment products, including Google TV-powered televisions and projectors.",
+    "sectors": [
+      "Consumer & Marketplace"
+    ],
+    "tags": [
+      "Commerce & Consumer Brands",
+      "B2C"
+    ],
+    "industry": "Consumer & Marketplace",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "country": "India",
+    "locationRaw": "India, Bengaluru",
+    "remoteFriendly": false,
+    "accelerator": "Blume Ventures",
+    "batch": "Blume Ventures",
+    "batchYear": 2026,
+    "stage": null,
+    "teamSize": null,
+    "isHiring": null,
+    "topCompany": false,
+    "signals": [
+      "Blume Ventures-backed",
+      "Recently funded (2023+)"
+    ],
+    "curationNote": "Blume Ventures · partnered 2026 · Bengaluru",
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/lumio",
+      "indexUrl": "https://blume.vc/startups",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
     "id": "antler-mandrake-bio",
-    "slug": "mandrake-bio",
+    "slug": "antler-mandrake-bio",
     "name": "Mandrake Bio",
     "website": "https://mandrake.bio/",
     "domain": "mandrake.bio",
@@ -3714,7 +5204,7 @@
   },
   {
     "id": "yc-marketfeed",
-    "slug": "marketfeed",
+    "slug": "yc-marketfeed",
     "name": "marketfeed",
     "website": "https://marketfeed.com/",
     "domain": "marketfeed.com",
@@ -3756,7 +5246,7 @@
   },
   {
     "id": "yc-material-depot",
-    "slug": "material-depot",
+    "slug": "yc-material-depot",
     "name": "Material Depot",
     "website": "https://materialdepot.com/",
     "domain": "materialdepot.com",
@@ -3799,7 +5289,7 @@
   },
   {
     "id": "yc-maya-labs",
-    "slug": "maya-labs",
+    "slug": "yc-maya-labs",
     "name": "Maya Labs",
     "website": "https://mayalabs.io/",
     "domain": "mayalabs.io",
@@ -3844,7 +5334,7 @@
   },
   {
     "id": "yc-medpiper-technologies-inc",
-    "slug": "medpiper-technologies-inc",
+    "slug": "yc-medpiper-technologies-inc",
     "name": "MedPiper Technologies, Inc",
     "website": "https://www.medpiper.com/",
     "domain": "medpiper.com",
@@ -3890,7 +5380,7 @@
   },
   {
     "id": "yc-morphle-labs",
-    "slug": "morphle-labs",
+    "slug": "yc-morphle-labs",
     "name": "Morphle Labs",
     "website": "https://morphlelabs.com/",
     "domain": "morphlelabs.com",
@@ -3935,7 +5425,7 @@
   },
   {
     "id": "yc-mudrex",
-    "slug": "mudrex",
+    "slug": "yc-mudrex",
     "name": "Mudrex",
     "website": "https://mudrex.com/",
     "domain": "mudrex.com",
@@ -3973,8 +5463,88 @@
     }
   },
   {
+    "id": "blume-multipl",
+    "slug": "blume-multipl",
+    "name": "Multipl",
+    "website": "https://multipl.xyz/",
+    "domain": "multipl.xyz",
+    "oneLiner": "Multipl is India's higher-yield spending account - replacing idle bank savings with liquid mutual funds that earn market-linked returns until the…",
+    "description": "Multipl is India's higher-yield spending account - replacing idle bank savings with liquid mutual funds that earn market-linked returns until the moment you spend. Pay via UPI or 100+ brand partners at 2–20% discounts. No behaviour change required.",
+    "sectors": [
+      "Fintech",
+      "Consumer & Marketplace"
+    ],
+    "tags": [
+      "FinTech",
+      "Consumer Services",
+      "B2C"
+    ],
+    "industry": "Fintech",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "country": "India",
+    "locationRaw": "India, Bengaluru",
+    "remoteFriendly": false,
+    "accelerator": "Blume Ventures",
+    "batch": "Blume Ventures",
+    "batchYear": null,
+    "stage": null,
+    "teamSize": null,
+    "isHiring": null,
+    "topCompany": false,
+    "signals": [
+      "Blume Ventures-backed"
+    ],
+    "curationNote": "Blume Ventures · Bengaluru",
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/multipl",
+      "indexUrl": "https://blume.vc/startups",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-mysa",
+    "slug": "blume-mysa",
+    "name": "Mysa",
+    "website": "https://www.mysa.io/",
+    "domain": "mysa.io",
+    "oneLiner": "Mysa is a unified finance & banking platform for mid-sized businesses.",
+    "description": "Mysa is a unified finance & banking platform for mid-sized businesses.",
+    "sectors": [
+      "Fintech"
+    ],
+    "tags": [
+      "FinTech",
+      "B2B"
+    ],
+    "industry": "Fintech",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "country": "India",
+    "locationRaw": "India, Bengaluru",
+    "remoteFriendly": false,
+    "accelerator": "Blume Ventures",
+    "batch": "Blume Ventures",
+    "batchYear": null,
+    "stage": null,
+    "teamSize": null,
+    "isHiring": null,
+    "topCompany": false,
+    "signals": [
+      "Blume Ventures-backed"
+    ],
+    "curationNote": "Blume Ventures · Bengaluru",
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/mysa",
+      "indexUrl": "https://blume.vc/startups",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
     "id": "yc-mysivi",
-    "slug": "mysivi",
+    "slug": "yc-mysivi",
     "name": "MySivi",
     "website": "https://www.mysivi.ai/",
     "domain": "mysivi.ai",
@@ -4019,7 +5589,7 @@
   },
   {
     "id": "yc-national-finance-olympiad",
-    "slug": "national-finance-olympiad",
+    "slug": "yc-national-finance-olympiad",
     "name": "National Finance Olympiad",
     "website": "https://www.nationalfinanceolympiad.com/",
     "domain": "nationalfinanceolympiad.com",
@@ -4064,7 +5634,7 @@
   },
   {
     "id": "antler-navana-ai",
-    "slug": "navana-ai",
+    "slug": "antler-navana-ai",
     "name": "Navana.ai",
     "website": "https://navana.ai/",
     "domain": "navana.ai",
@@ -4105,7 +5675,7 @@
   },
   {
     "id": "antler-navo",
-    "slug": "navo",
+    "slug": "antler-navo",
     "name": "Navo",
     "website": "https://navofashion.in/",
     "domain": "navofashion.in",
@@ -4148,7 +5718,7 @@
   },
   {
     "id": "yc-neodocs",
-    "slug": "neodocs",
+    "slug": "yc-neodocs",
     "name": "Neodocs",
     "website": "https://www.neodocs.in/",
     "domain": "neodocs.in",
@@ -4191,8 +5761,52 @@
     }
   },
   {
+    "id": "blume-niqo-robotics",
+    "slug": "blume-niqo-robotics",
+    "name": "Niqo Robotics",
+    "website": "https://niqorobotics.com/",
+    "domain": "niqorobotics.com",
+    "oneLiner": "Niqo Robotics (formerly known as TartanSense) is a robotics solutions pioneer that is poised to lead a sustainable Agricultural Revolution in India…",
+    "description": "Niqo Robotics (formerly known as TartanSense) is a robotics solutions pioneer that is poised to lead a sustainable Agricultural Revolution in India through AI powered agricultural robots.",
+    "sectors": [
+      "SaaS & B2B",
+      "Climate & Energy",
+      "Hardware & Deep Tech"
+    ],
+    "tags": [
+      "DeepTech",
+      "AgriTech",
+      "B2B Services",
+      "B2B",
+      "B2SMB"
+    ],
+    "industry": "SaaS & B2B",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "country": "India",
+    "locationRaw": "India, Bengaluru",
+    "remoteFriendly": false,
+    "accelerator": "Blume Ventures",
+    "batch": "Blume Ventures",
+    "batchYear": null,
+    "stage": null,
+    "teamSize": null,
+    "isHiring": null,
+    "topCompany": false,
+    "signals": [
+      "Blume Ventures-backed"
+    ],
+    "curationNote": "Blume Ventures · Bengaluru",
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/niqo-robotics",
+      "indexUrl": "https://blume.vc/startups",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
     "id": "yc-novatr",
-    "slug": "novatr",
+    "slug": "yc-novatr",
     "name": "Novatr",
     "website": "https://www.novatr.com/",
     "domain": "novatr.com",
@@ -4231,7 +5845,7 @@
   },
   {
     "id": "yc-odwen",
-    "slug": "odwen",
+    "slug": "yc-odwen",
     "name": "ODWEN",
     "website": "https://www.odwen.co.in/",
     "domain": "odwen.co.in",
@@ -4274,7 +5888,7 @@
   },
   {
     "id": "yc-okcredit",
-    "slug": "okcredit",
+    "slug": "yc-okcredit",
     "name": "OkCredit",
     "website": "https://www.okcredit.in/",
     "domain": "okcredit.in",
@@ -4316,8 +5930,48 @@
     }
   },
   {
+    "id": "blume-ollive-ai",
+    "slug": "blume-ollive-ai",
+    "name": "Ollive.ai",
+    "website": "https://ollive.ai/",
+    "domain": "ollive.ai",
+    "oneLiner": "AI risk and liability platform that monitors AI agents in production, detects legal, regulatory and contractual risks, and is building AI liability…",
+    "description": "AI risk and liability platform that monitors AI agents in production, detects legal, regulatory and contractual risks, and is building AI liability insurance around those risks.",
+    "sectors": [
+      "AI & ML"
+    ],
+    "tags": [
+      "AI/ ML",
+      "B2B"
+    ],
+    "industry": "AI & ML",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "country": "India",
+    "locationRaw": "India, Bengaluru",
+    "remoteFriendly": false,
+    "accelerator": "Blume Ventures",
+    "batch": "Blume Ventures",
+    "batchYear": 2026,
+    "stage": null,
+    "teamSize": null,
+    "isHiring": null,
+    "topCompany": false,
+    "signals": [
+      "Blume Ventures-backed",
+      "Recently funded (2023+)"
+    ],
+    "curationNote": "Blume Ventures · partnered 2026 · Bengaluru",
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/ollive-ai",
+      "indexUrl": "https://blume.vc/startups",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
     "id": "yc-onefin",
-    "slug": "onefin",
+    "slug": "yc-onefin",
     "name": "OneFin",
     "website": "https://www.onefin.in/",
     "domain": "onefin.in",
@@ -4361,7 +6015,7 @@
   },
   {
     "id": "yc-optifye-ai",
-    "slug": "optifye-ai",
+    "slug": "yc-optifye-ai",
     "name": "Optifye.ai",
     "website": "https://www.optifye.ai/",
     "domain": "optifye.ai",
@@ -4405,8 +6059,46 @@
     }
   },
   {
+    "id": "blume-optimized-electrotech",
+    "slug": "blume-optimized-electrotech",
+    "name": "Optimized Electrotech: AI-Driven Surveillance Solutions for Defense and Space",
+    "website": "https://optimizedelectrotech.com/",
+    "domain": "optimizedelectrotech.com",
+    "oneLiner": "Optimized Electrotech develops advanced, AI-powered electro-optic surveillance systems for defense, aerospace, border security, and space…",
+    "description": "Optimized Electrotech develops advanced, AI-powered electro-optic surveillance systems for defense, aerospace, border security, and space applications. Their indigenously designed solutions provide real-time intelligence and situational awareness, helping governments…",
+    "sectors": [
+      "Hardware & Deep Tech"
+    ],
+    "tags": [
+      "DeepTech"
+    ],
+    "industry": "Hardware & Deep Tech",
+    "city": "Ahmedabad",
+    "state": "Gujarat",
+    "country": "India",
+    "locationRaw": "India, Ahmedabad",
+    "remoteFriendly": false,
+    "accelerator": "Blume Ventures",
+    "batch": "Blume Ventures",
+    "batchYear": null,
+    "stage": null,
+    "teamSize": null,
+    "isHiring": null,
+    "topCompany": false,
+    "signals": [
+      "Blume Ventures-backed"
+    ],
+    "curationNote": "Blume Ventures · Ahmedabad",
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/optimized-electrotech",
+      "indexUrl": "https://blume.vc/startups",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
     "id": "yc-orange-health-labs",
-    "slug": "orange-health-labs",
+    "slug": "yc-orange-health-labs",
     "name": "Orange Health Labs",
     "website": "http://www.orangehealth.in/",
     "domain": "orangehealth.in",
@@ -4449,7 +6141,7 @@
   },
   {
     "id": "yc-paasa",
-    "slug": "paasa",
+    "slug": "yc-paasa",
     "name": "Paasa",
     "website": "https://paasa.com/",
     "domain": "paasa.com",
@@ -4492,7 +6184,7 @@
   },
   {
     "id": "yc-paycrunch",
-    "slug": "paycrunch",
+    "slug": "yc-paycrunch",
     "name": "PayCrunch",
     "website": "https://paycrunch.in/",
     "domain": "paycrunch.in",
@@ -4535,7 +6227,7 @@
   },
   {
     "id": "yc-peoplebox",
-    "slug": "peoplebox",
+    "slug": "yc-peoplebox",
     "name": "Peoplebox.ai",
     "website": "https://www.peoplebox.ai/",
     "domain": "peoplebox.ai",
@@ -4578,8 +6270,129 @@
     }
   },
   {
+    "id": "blume-pico-xpress",
+    "slug": "blume-pico-xpress",
+    "name": "Pico Xpress",
+    "website": "https://picoxpress.com/",
+    "domain": "picoxpress.com",
+    "oneLiner": "Pico Xpress is a full stack end-to-end logistics service provider catering to technology powered supply chain solutions.…",
+    "description": "Pico Xpress is a full stack end-to-end logistics service provider catering to technology powered supply chain solutions. It aims to provide truly express delivery service with complete reliability at competitive cost.",
+    "sectors": [
+      "Logistics & Mobility"
+    ],
+    "tags": [
+      "Logistics",
+      "B2B"
+    ],
+    "industry": "Logistics & Mobility",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "country": "India",
+    "locationRaw": "India, Bengaluru",
+    "remoteFriendly": false,
+    "accelerator": "Blume Ventures",
+    "batch": "Blume Ventures",
+    "batchYear": 2023,
+    "stage": null,
+    "teamSize": null,
+    "isHiring": null,
+    "topCompany": false,
+    "signals": [
+      "Blume Ventures-backed",
+      "Recently funded (2023+)"
+    ],
+    "curationNote": "Blume Ventures · partnered 2023 · Bengaluru",
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/pico-xpress",
+      "indexUrl": "https://blume.vc/startups",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-pixxel",
+    "slug": "blume-pixxel",
+    "name": "Pixxel",
+    "website": "https://pixxel.space/",
+    "domain": "pixxel.space",
+    "oneLiner": "Pixxel is a space data company, building a constellation of hyperspectral earth imaging satellites and the analytical tools to mine insights from…",
+    "description": "Pixxel is a space data company, building a constellation of hyperspectral earth imaging satellites and the analytical tools to mine insights from that data. The images gathered by Pixxel's satellites will provide up-to-date information relevant to climate monitoring,…",
+    "sectors": [
+      "SaaS & B2B",
+      "Hardware & Deep Tech"
+    ],
+    "tags": [
+      "DeepTech",
+      "Horizontal SaaS",
+      "B2B"
+    ],
+    "industry": "SaaS & B2B",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "country": "India",
+    "locationRaw": "India, Bengaluru",
+    "remoteFriendly": false,
+    "accelerator": "Blume Ventures",
+    "batch": "Blume Ventures",
+    "batchYear": null,
+    "stage": null,
+    "teamSize": null,
+    "isHiring": null,
+    "topCompany": false,
+    "signals": [
+      "Blume Ventures-backed"
+    ],
+    "curationNote": "Blume Ventures · Bengaluru",
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/pixxel",
+      "indexUrl": "https://blume.vc/startups",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-powerup-money",
+    "slug": "blume-powerup-money",
+    "name": "PowerUp Money",
+    "website": "https://www.powerup.money/",
+    "domain": "powerup.money",
+    "oneLiner": "Powerup Money is a Bangalore-based fintech startup that delivers AI-driven, commission-free investment advisory and wealth management for Indians.…",
+    "description": "Powerup Money is a Bangalore-based fintech startup that delivers AI-driven, commission-free investment advisory and wealth management for Indians. It offers free and premium portfolio reviews, planning tools, and personalized guidance for mutual fund…",
+    "sectors": [
+      "Fintech"
+    ],
+    "tags": [
+      "FinTech",
+      "B2C"
+    ],
+    "industry": "Fintech",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "country": "India",
+    "locationRaw": "India, Bengaluru",
+    "remoteFriendly": false,
+    "accelerator": "Blume Ventures",
+    "batch": "Blume Ventures",
+    "batchYear": 2025,
+    "stage": null,
+    "teamSize": null,
+    "isHiring": null,
+    "topCompany": false,
+    "signals": [
+      "Blume Ventures-backed",
+      "Recently funded (2023+)"
+    ],
+    "curationNote": "Blume Ventures · partnered 2025 · Bengaluru",
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/powerup-money",
+      "indexUrl": "https://blume.vc/startups",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
     "id": "yc-pragmatic-leaders-ankai-inc",
-    "slug": "pragmatic-leaders-ankai-inc",
+    "slug": "yc-pragmatic-leaders-ankai-inc",
     "name": "Pragmatic Leaders (Ankai Inc)",
     "website": "https://pragmaticleaders.io/",
     "domain": "pragmaticleaders.io",
@@ -4624,7 +6437,7 @@
   },
   {
     "id": "yc-primevault",
-    "slug": "primevault",
+    "slug": "yc-primevault",
     "name": "PrimeVault",
     "website": "https://www.primevault.com/",
     "domain": "primevault.com",
@@ -4669,8 +6482,92 @@
     }
   },
   {
+    "id": "blume-printo",
+    "slug": "blume-printo",
+    "name": "Printo",
+    "website": "http://www.printo.in/",
+    "domain": "printo.in",
+    "oneLiner": "Printo is India's largest print-on-demand platform from small businesses to enterprises.…",
+    "description": "Printo is India's largest print-on-demand platform from small businesses to enterprises. Apart from high quality document printing, Printo also supports in providing gifting and merchandising solutions.",
+    "sectors": [
+      "SaaS & B2B",
+      "Consumer & Marketplace"
+    ],
+    "tags": [
+      "Consumer Services",
+      "B2B Services",
+      "B2B",
+      "B2C",
+      "B2SMB"
+    ],
+    "industry": "SaaS & B2B",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "country": "India",
+    "locationRaw": "India, Bengaluru",
+    "remoteFriendly": false,
+    "accelerator": "Blume Ventures",
+    "batch": "Blume Ventures",
+    "batchYear": null,
+    "stage": null,
+    "teamSize": null,
+    "isHiring": null,
+    "topCompany": false,
+    "signals": [
+      "Blume Ventures-backed"
+    ],
+    "curationNote": "Blume Ventures · Bengaluru",
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/printo",
+      "indexUrl": "https://blume.vc/startups",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-procol",
+    "slug": "blume-procol",
+    "name": "Procol",
+    "website": "https://www.procol.io/",
+    "domain": "procol.io",
+    "oneLiner": "Procol helps procurement teams reduce costs, digitize procurements, improve compliance by replacing emails and excel workflows with the world's most…",
+    "description": "Procol helps procurement teams reduce costs, digitize procurements, improve compliance by replacing emails and excel workflows with the world's most easy-to-use and secure e-sourcing platform. Its live auctions feature enables transparency, expands vendor base and…",
+    "sectors": [
+      "SaaS & B2B"
+    ],
+    "tags": [
+      "B2B Commerce & Marketplaces",
+      "SMB & Vertical SaaS",
+      "B2B",
+      "B2SMB"
+    ],
+    "industry": "SaaS & B2B",
+    "city": "Delhi NCR",
+    "state": null,
+    "country": "India",
+    "locationRaw": "India, Delhi NCR",
+    "remoteFriendly": false,
+    "accelerator": "Blume Ventures",
+    "batch": "Blume Ventures",
+    "batchYear": null,
+    "stage": null,
+    "teamSize": null,
+    "isHiring": null,
+    "topCompany": false,
+    "signals": [
+      "Blume Ventures-backed"
+    ],
+    "curationNote": "Blume Ventures · Delhi NCR",
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/procol",
+      "indexUrl": "https://blume.vc/startups",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
     "id": "yc-pulse-active-stations-network",
-    "slug": "pulse-active-stations-network",
+    "slug": "yc-pulse-active-stations-network",
     "name": "Pulse Active Stations Network",
     "website": "http://www.getpulse.in/",
     "domain": "getpulse.in",
@@ -4712,8 +6609,89 @@
     }
   },
   {
+    "id": "blume-purplle",
+    "slug": "blume-purplle",
+    "name": "Purplle",
+    "website": "http://www.purplle.com/",
+    "domain": "purplle.com",
+    "oneLiner": "Purplle is a leading online and offline beauty products retailer.",
+    "description": "Purplle is a leading online and offline beauty products retailer.",
+    "sectors": [
+      "Consumer & Marketplace"
+    ],
+    "tags": [
+      "Commerce & Consumer Brands",
+      "B2C"
+    ],
+    "industry": "Consumer & Marketplace",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "country": "India",
+    "locationRaw": "India, Mumbai",
+    "remoteFriendly": false,
+    "accelerator": "Blume Ventures",
+    "batch": "Blume Ventures",
+    "batchYear": null,
+    "stage": null,
+    "teamSize": null,
+    "isHiring": null,
+    "topCompany": false,
+    "signals": [
+      "Blume Ventures-backed"
+    ],
+    "curationNote": "Blume Ventures · Mumbai",
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/purplle",
+      "indexUrl": "https://blume.vc/startups",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-qyuki",
+    "slug": "blume-qyuki",
+    "name": "Qyuki",
+    "website": "http://www.qyuki.com/",
+    "domain": "qyuki.com",
+    "oneLiner": "Qyuki helps creators in film and music create and monetize content, via channels on Facebook & Youtube, supported by a branded content solutions…",
+    "description": "Qyuki helps creators in film and music create and monetize content, via channels on Facebook & Youtube, supported by a branded content solutions unit, helping them grow their fan following and increase earnings multifold.",
+    "sectors": [
+      "SaaS & B2B",
+      "Consumer & Marketplace"
+    ],
+    "tags": [
+      "Media, Entertainment & Gaming",
+      "B2B Services",
+      "B2B2C",
+      "B2SMB"
+    ],
+    "industry": "SaaS & B2B",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "country": "India",
+    "locationRaw": "India, Mumbai",
+    "remoteFriendly": false,
+    "accelerator": "Blume Ventures",
+    "batch": "Blume Ventures",
+    "batchYear": null,
+    "stage": null,
+    "teamSize": null,
+    "isHiring": null,
+    "topCompany": false,
+    "signals": [
+      "Blume Ventures-backed"
+    ],
+    "curationNote": "Blume Ventures · Mumbai",
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/qyuki",
+      "indexUrl": "https://blume.vc/startups",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
     "id": "yc-ramain",
-    "slug": "ramain",
+    "slug": "yc-ramain",
     "name": "RamAIn",
     "website": "https://ramain.ai/",
     "domain": "ramain.ai",
@@ -4758,7 +6736,7 @@
   },
   {
     "id": "yc-raven",
-    "slug": "raven",
+    "slug": "yc-raven",
     "name": "Raven",
     "website": "https://startraven.com/",
     "domain": "startraven.com",
@@ -4804,7 +6782,7 @@
   },
   {
     "id": "yc-razorpay",
-    "slug": "razorpay",
+    "slug": "yc-razorpay",
     "name": "Razorpay",
     "website": "https://razorpay.com/",
     "domain": "razorpay.com",
@@ -4847,7 +6825,7 @@
   },
   {
     "id": "yc-rdash",
-    "slug": "rdash",
+    "slug": "yc-rdash",
     "name": "RDash",
     "website": "https://www.rdash.io/",
     "domain": "rdash.io",
@@ -4892,7 +6870,7 @@
   },
   {
     "id": "yc-reclaim-protocol",
-    "slug": "reclaim-protocol",
+    "slug": "yc-reclaim-protocol",
     "name": "Reclaim Protocol",
     "website": "https://reclaimprotocol.org/",
     "domain": "reclaimprotocol.org",
@@ -4934,7 +6912,7 @@
   },
   {
     "id": "yc-recordbook",
-    "slug": "recordbook",
+    "slug": "yc-recordbook",
     "name": "RecordBook",
     "website": "https://play.google.com/store/apps/details?id=com.foodmonk.rekordapp",
     "domain": "play.google.com",
@@ -4971,7 +6949,7 @@
   },
   {
     "id": "yc-redapto",
-    "slug": "redapto",
+    "slug": "yc-redapto",
     "name": "Redapto",
     "website": "https://www.redapto.com/",
     "domain": "redapto.com",
@@ -5013,7 +6991,7 @@
   },
   {
     "id": "yc-redbrick-ai",
-    "slug": "redbrick-ai",
+    "slug": "yc-redbrick-ai",
     "name": "RedBrick AI",
     "website": "https://redbrickai.com/",
     "domain": "redbrickai.com",
@@ -5057,7 +7035,7 @@
   },
   {
     "id": "yc-redcarpetup",
-    "slug": "redcarpetup",
+    "slug": "yc-redcarpetup",
     "name": "RedCarpetUp",
     "website": "http://redcarpetup.com/",
     "domain": "redcarpetup.com",
@@ -5097,7 +7075,7 @@
   },
   {
     "id": "yc-redcliffe-lifetech",
-    "slug": "redcliffe-lifetech",
+    "slug": "yc-redcliffe-lifetech",
     "name": "Redcliffe Lifetech",
     "website": "http://redcliffelabs.com/",
     "domain": "redcliffelabs.com",
@@ -5140,7 +7118,7 @@
   },
   {
     "id": "yc-ressl-ai",
-    "slug": "ressl-ai",
+    "slug": "yc-ressl-ai",
     "name": "Ressl AI",
     "website": "https://ressl.ai/",
     "domain": "ressl.ai",
@@ -5184,7 +7162,7 @@
   },
   {
     "id": "yc-result",
-    "slug": "result",
+    "slug": "yc-result",
     "name": "Result",
     "website": "https://result.dev/",
     "domain": "result.dev",
@@ -5222,7 +7200,7 @@
   },
   {
     "id": "yc-retape",
-    "slug": "retape",
+    "slug": "yc-retape",
     "name": "Retape",
     "website": "https://www.retape.ai/",
     "domain": "retape.ai",
@@ -5265,8 +7243,47 @@
     }
   },
   {
+    "id": "blume-rivet-dating-meanttobe-inc",
+    "slug": "blume-rivet-dating-meanttobe-inc",
+    "name": "Rivet Dating (MeantToBe Inc)",
+    "website": "https://www.rivetdating.com/",
+    "domain": "rivetdating.com",
+    "oneLiner": "Rivet is a dating network built on Social Matching where real people help each other find love & meaningful connections.",
+    "description": "Rivet is a dating network built on Social Matching where real people help each other find love & meaningful connections.",
+    "sectors": [
+      "Consumer & Marketplace"
+    ],
+    "tags": [
+      "ConsumerTech",
+      "B2C"
+    ],
+    "industry": "Consumer & Marketplace",
+    "city": "Delhi NCR",
+    "state": null,
+    "country": "India",
+    "locationRaw": "India, Delhi NCR",
+    "remoteFriendly": false,
+    "accelerator": "Blume Ventures",
+    "batch": "Blume Ventures",
+    "batchYear": null,
+    "stage": null,
+    "teamSize": null,
+    "isHiring": null,
+    "topCompany": false,
+    "signals": [
+      "Blume Ventures-backed"
+    ],
+    "curationNote": "Blume Ventures · Delhi NCR",
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/rivet-dating-meanttobe-inc",
+      "indexUrl": "https://blume.vc/startups",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
     "id": "yc-rivia-ai",
-    "slug": "rivia-ai",
+    "slug": "yc-rivia-ai",
     "name": "Rivia.AI",
     "website": "https://rivia.ai/",
     "domain": "rivia.ai",
@@ -5309,7 +7326,7 @@
   },
   {
     "id": "yc-rocketsdr",
-    "slug": "rocketsdr",
+    "slug": "yc-rocketsdr",
     "name": "RocketSDR",
     "website": "https://rocketsdr.ai/",
     "domain": "rocketsdr.ai",
@@ -5350,8 +7367,93 @@
     }
   },
   {
+    "id": "blume-rotoris",
+    "slug": "blume-rotoris",
+    "name": "Rotoris",
+    "website": "https://www.rotoris.com/",
+    "domain": "rotoris.com",
+    "oneLiner": "Rotoris is an global watch brand creating limited-edition, design-led mechanical timepieces, combining contemporary Indian design with Swiss and…",
+    "description": "Rotoris is an global watch brand creating limited-edition, design-led mechanical timepieces, combining contemporary Indian design with Swiss and Japanese watchmaking.",
+    "sectors": [
+      "Consumer & Marketplace"
+    ],
+    "tags": [
+      "Commerce & Consumer Brands",
+      "B2C"
+    ],
+    "industry": "Consumer & Marketplace",
+    "city": "Delhi NCR",
+    "state": null,
+    "country": "India",
+    "locationRaw": "India, Delhi NCR",
+    "remoteFriendly": false,
+    "accelerator": "Blume Ventures",
+    "batch": "Blume Ventures",
+    "batchYear": 2026,
+    "stage": null,
+    "teamSize": null,
+    "isHiring": null,
+    "topCompany": false,
+    "signals": [
+      "Blume Ventures-backed",
+      "Recently funded (2023+)"
+    ],
+    "curationNote": "Blume Ventures · partnered 2026 · Delhi NCR",
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/rotoris",
+      "indexUrl": "https://blume.vc/startups",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-routematic",
+    "slug": "blume-routematic",
+    "name": "Routematic",
+    "website": "http://www.routematic.com/",
+    "domain": "routematic.com",
+    "oneLiner": "Routematic helps corporates provide effective and safe transportation solution to their employees.",
+    "description": "Routematic helps corporates provide effective and safe transportation solution to their employees.",
+    "sectors": [
+      "SaaS & B2B",
+      "Consumer & Marketplace",
+      "Climate & Energy",
+      "Logistics & Mobility"
+    ],
+    "tags": [
+      "EV & Mobility",
+      "B2B Services",
+      "Consumer Services",
+      "B2B",
+      "B2C"
+    ],
+    "industry": "SaaS & B2B",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "country": "India",
+    "locationRaw": "India, Bengaluru",
+    "remoteFriendly": false,
+    "accelerator": "Blume Ventures",
+    "batch": "Blume Ventures",
+    "batchYear": null,
+    "stage": null,
+    "teamSize": null,
+    "isHiring": null,
+    "topCompany": false,
+    "signals": [
+      "Blume Ventures-backed"
+    ],
+    "curationNote": "Blume Ventures · Bengaluru",
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/routematic",
+      "indexUrl": "https://blume.vc/startups",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
     "id": "yc-rowboat-labs",
-    "slug": "rowboat-labs",
+    "slug": "yc-rowboat-labs",
     "name": "Rowboat Labs",
     "website": "https://www.rowboatlabs.com/",
     "domain": "rowboatlabs.com",
@@ -5396,7 +7498,7 @@
   },
   {
     "id": "yc-salarybook",
-    "slug": "salarybook",
+    "slug": "yc-salarybook",
     "name": "SalaryBook",
     "website": "https://salarybook.co.in/",
     "domain": "salarybook.co.in",
@@ -5439,7 +7541,7 @@
   },
   {
     "id": "yc-salarybox",
-    "slug": "salarybox",
+    "slug": "yc-salarybox",
     "name": "SalaryBox",
     "website": "https://salarybox.in/",
     "domain": "salarybox.in",
@@ -5481,7 +7583,7 @@
   },
   {
     "id": "yc-salt",
-    "slug": "salt",
+    "slug": "yc-salt",
     "name": "SALT",
     "website": "https://salt.pe/",
     "domain": "salt.pe",
@@ -5523,7 +7625,7 @@
   },
   {
     "id": "yc-savein",
-    "slug": "savein",
+    "slug": "yc-savein",
     "name": "SaveIN",
     "website": "https://www.savein.money/",
     "domain": "savein.money",
@@ -5564,8 +7666,91 @@
     }
   },
   {
+    "id": "blume-scribble-data",
+    "slug": "blume-scribble-data",
+    "name": "Scribble Data",
+    "website": "https://www.scribbledata.io/",
+    "domain": "scribbledata.io",
+    "oneLiner": "Scribble Data is an MLOps product company, which provides foundational blocks on which enterprises build their ML models and analysis.…",
+    "description": "Scribble Data is an MLOps product company, which provides foundational blocks on which enterprises build their ML models and analysis. Their modular feature store, Enrich, comprises a number of pre-built feature engineering apps to help data teams cut time-to-market for each…",
+    "sectors": [
+      "Developer Tools",
+      "SaaS & B2B"
+    ],
+    "tags": [
+      "Infrastructure SaaS & Dev Tools",
+      "Horizontal SaaS",
+      "B2B"
+    ],
+    "industry": "Developer Tools",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "country": "India",
+    "locationRaw": "India, Bengaluru",
+    "remoteFriendly": false,
+    "accelerator": "Blume Ventures",
+    "batch": "Blume Ventures",
+    "batchYear": null,
+    "stage": null,
+    "teamSize": null,
+    "isHiring": null,
+    "topCompany": false,
+    "signals": [
+      "Blume Ventures-backed"
+    ],
+    "curationNote": "Blume Ventures · Bengaluru",
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/scribble-data",
+      "indexUrl": "https://blume.vc/startups",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-servify",
+    "slug": "blume-servify",
+    "name": "Servify",
+    "website": "http://www.servify.in/",
+    "domain": "servify.in",
+    "oneLiner": "Servify helps leading device brands manage the after-sales service experience, It provides a fully digital, end-to-end tech stack to manage global…",
+    "description": "Servify helps leading device brands manage the after-sales service experience, It provides a fully digital, end-to-end tech stack to manage global warranty programs for smart devices. Servify's solutions ensures customer delight post-purchase, which is critical to…",
+    "sectors": [
+      "Fintech",
+      "SaaS & B2B"
+    ],
+    "tags": [
+      "Horizontal SaaS",
+      "FinTech",
+      "B2B",
+      "B2B2C"
+    ],
+    "industry": "Fintech",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "country": "India",
+    "locationRaw": "India, Mumbai",
+    "remoteFriendly": false,
+    "accelerator": "Blume Ventures",
+    "batch": "Blume Ventures",
+    "batchYear": null,
+    "stage": null,
+    "teamSize": null,
+    "isHiring": null,
+    "topCompany": false,
+    "signals": [
+      "Blume Ventures-backed"
+    ],
+    "curationNote": "Blume Ventures · Mumbai",
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/servify",
+      "indexUrl": "https://blume.vc/startups",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
     "id": "yc-shortloop",
-    "slug": "shortloop",
+    "slug": "yc-shortloop",
     "name": "ShortLoop",
     "website": "https://shortloop.dev/",
     "domain": "shortloop.dev",
@@ -5610,7 +7795,7 @@
   },
   {
     "id": "yc-skill-lync",
-    "slug": "skill-lync",
+    "slug": "yc-skill-lync",
     "name": "Skill-lync",
     "website": "http://skill-lync.com/",
     "domain": "skill-lync.com",
@@ -5650,8 +7835,49 @@
     }
   },
   {
+    "id": "blume-slice",
+    "slug": "blume-slice",
+    "name": "slice",
+    "website": "http://www.slicepay.in/",
+    "domain": "slicepay.in",
+    "oneLiner": "slice is India’s leading consumer payments and credit company focused on providing financial services to Indians.…",
+    "description": "slice is India’s leading consumer payments and credit company focused on providing financial services to Indians. Trusted by 15 million Indians, slice is a market leader in this rapidly growing segment. The company aims to build a smart, innovative, and transparent financial…",
+    "sectors": [
+      "Fintech",
+      "Consumer & Marketplace"
+    ],
+    "tags": [
+      "FinTech",
+      "Consumer Services",
+      "B2C"
+    ],
+    "industry": "Fintech",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "country": "India",
+    "locationRaw": "India, Bengaluru",
+    "remoteFriendly": false,
+    "accelerator": "Blume Ventures",
+    "batch": "Blume Ventures",
+    "batchYear": null,
+    "stage": null,
+    "teamSize": null,
+    "isHiring": null,
+    "topCompany": false,
+    "signals": [
+      "Blume Ventures-backed"
+    ],
+    "curationNote": "Blume Ventures · Bengaluru",
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/slice",
+      "indexUrl": "https://blume.vc/startups",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
     "id": "yc-slidely-ai",
-    "slug": "slidely-ai",
+    "slug": "yc-slidely-ai",
     "name": "Slidely AI",
     "website": "https://slidely.ai/",
     "domain": "slidely.ai",
@@ -5689,8 +7915,133 @@
     }
   },
   {
+    "id": "blume-smallcase",
+    "slug": "blume-smallcase",
+    "name": "smallcase",
+    "website": "http://www.smallcase.com/",
+    "domain": "smallcase.com",
+    "oneLiner": "Smallcase makes it easy to invest in Indian equities. Each smallcase is a curated basket of stocks/ETFs to reflect an idea such as rising rural…",
+    "description": "Smallcase makes it easy to invest in Indian equities. Each smallcase is a curated basket of stocks/ETFs to reflect an idea such as rising rural demand, electric mobility etc. Users can pick and choose any such smallcase(s) and invest in it.",
+    "sectors": [
+      "Fintech",
+      "Consumer & Marketplace"
+    ],
+    "tags": [
+      "FinTech",
+      "Consumer Services",
+      "B2C",
+      "B2B2C"
+    ],
+    "industry": "Fintech",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "country": "India",
+    "locationRaw": "India, Bengaluru",
+    "remoteFriendly": false,
+    "accelerator": "Blume Ventures",
+    "batch": "Blume Ventures",
+    "batchYear": null,
+    "stage": null,
+    "teamSize": null,
+    "isHiring": null,
+    "topCompany": false,
+    "signals": [
+      "Blume Ventures-backed"
+    ],
+    "curationNote": "Blume Ventures · Bengaluru",
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/smallcase",
+      "indexUrl": "https://blume.vc/startups",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-smartstaff",
+    "slug": "blume-smartstaff",
+    "name": "Smartstaff",
+    "website": "http://www.smartstaff.co.in/",
+    "domain": "smartstaff.co.in",
+    "oneLiner": "Smartstaff helps manufacturing companies digitise and automate their workforce management tasks starting with attendance capturing(Facial recognition…",
+    "description": "Smartstaff helps manufacturing companies digitise and automate their workforce management tasks starting with attendance capturing(Facial recognition based), timesheet generation, shift rostering, payrolling and more. In addition, Smartstaff helps these manufacturing…",
+    "sectors": [
+      "SaaS & B2B"
+    ],
+    "tags": [
+      "HRTech",
+      "B2B Services",
+      "B2B",
+      "B2SMB"
+    ],
+    "industry": "SaaS & B2B",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "country": "India",
+    "locationRaw": "India, Bengaluru",
+    "remoteFriendly": false,
+    "accelerator": "Blume Ventures",
+    "batch": "Blume Ventures",
+    "batchYear": null,
+    "stage": null,
+    "teamSize": null,
+    "isHiring": null,
+    "topCompany": false,
+    "signals": [
+      "Blume Ventures-backed"
+    ],
+    "curationNote": "Blume Ventures · Bengaluru",
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/smartstaff",
+      "indexUrl": "https://blume.vc/startups",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-snapbizz",
+    "slug": "blume-snapbizz",
+    "name": "Snapbizz",
+    "website": "http://www.snapbizz.com/",
+    "domain": "snapbizz.com",
+    "oneLiner": "Snapbizz POS solution transforms the kirana stores into virtual supermarkets and enables them to leverage their core strengths and gain competitive…",
+    "description": "Snapbizz POS solution transforms the kirana stores into virtual supermarkets and enables them to leverage their core strengths and gain competitive edge in the market.",
+    "sectors": [
+      "SaaS & B2B",
+      "Consumer & Marketplace"
+    ],
+    "tags": [
+      "Commerce Enabler",
+      "SMB & Vertical SaaS",
+      "B2B",
+      "B2SMB"
+    ],
+    "industry": "SaaS & B2B",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "country": "India",
+    "locationRaw": "India, Bengaluru",
+    "remoteFriendly": false,
+    "accelerator": "Blume Ventures",
+    "batch": "Blume Ventures",
+    "batchYear": null,
+    "stage": null,
+    "teamSize": null,
+    "isHiring": null,
+    "topCompany": false,
+    "signals": [
+      "Blume Ventures-backed"
+    ],
+    "curationNote": "Blume Ventures · Bengaluru",
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/snapbizz",
+      "indexUrl": "https://blume.vc/startups",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
     "id": "yc-solari-ai",
-    "slug": "solari-ai",
+    "slug": "yc-solari-ai",
     "name": "Solari AI",
     "website": "https://www.usesolari.ai/",
     "domain": "usesolari.ai",
@@ -5736,7 +8087,7 @@
   },
   {
     "id": "yc-spadeworks",
-    "slug": "spadeworks",
+    "slug": "yc-spadeworks",
     "name": "SpadeWorks",
     "website": "https://www.spadeworks.co/",
     "domain": "spadeworks.co",
@@ -5777,7 +8128,7 @@
   },
   {
     "id": "yc-spark-studio",
-    "slug": "spark-studio",
+    "slug": "yc-spark-studio",
     "name": "Spark Studio",
     "website": "https://sparkstudio.co/",
     "domain": "sparkstudio.co",
@@ -5822,7 +8173,7 @@
   },
   {
     "id": "yc-spenny",
-    "slug": "spenny",
+    "slug": "yc-spenny",
     "name": "Spenny",
     "website": "http://spennyapp.com/",
     "domain": "spennyapp.com",
@@ -5864,8 +8215,176 @@
     }
   },
   {
+    "id": "blume-spinny",
+    "slug": "blume-spinny",
+    "name": "Spinny",
+    "website": "https://www.spinny.com/",
+    "domain": "spinny.com",
+    "oneLiner": "Spinny is an online-cum-offline platform for used car purchases. It sources high quality cars through a meticulously designed screening process and…",
+    "description": "Spinny is an online-cum-offline platform for used car purchases. It sources high quality cars through a meticulously designed screening process and makes it available both offline and online channels for purchase.",
+    "sectors": [
+      "SaaS & B2B",
+      "Consumer & Marketplace",
+      "Climate & Energy",
+      "Logistics & Mobility"
+    ],
+    "tags": [
+      "EV & Mobility",
+      "ClimateTech",
+      "Commerce & Consumer Brands",
+      "B2B Commerce & Marketplaces",
+      "B2C",
+      "B2SMB"
+    ],
+    "industry": "SaaS & B2B",
+    "city": "Delhi NCR",
+    "state": null,
+    "country": "India",
+    "locationRaw": "India, Delhi NCR",
+    "remoteFriendly": false,
+    "accelerator": "Blume Ventures",
+    "batch": "Blume Ventures",
+    "batchYear": null,
+    "stage": null,
+    "teamSize": null,
+    "isHiring": null,
+    "topCompany": false,
+    "signals": [
+      "Blume Ventures-backed"
+    ],
+    "curationNote": "Blume Ventures · Delhi NCR",
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/spinny",
+      "indexUrl": "https://blume.vc/startups",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-sprinto",
+    "slug": "blume-sprinto",
+    "name": "Sprinto",
+    "website": "https://www.sprinto.com/",
+    "domain": "sprinto.com",
+    "oneLiner": "SaaS vendors need SOC 2 Infosec compliance certification to close high-ticket deals.…",
+    "description": "SaaS vendors need SOC 2 Infosec compliance certification to close high-ticket deals. Obtaining SOC 2 reports typically takes 60-100 days for the first time, and ~200 hours of work each year to maintain. Sprinto makes this 10x faster by productizing compliance and abstracting…",
+    "sectors": [
+      "Developer Tools",
+      "SaaS & B2B"
+    ],
+    "tags": [
+      "Infrastructure SaaS & Dev Tools",
+      "Horizontal SaaS",
+      "B2B"
+    ],
+    "industry": "Developer Tools",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "country": "India",
+    "locationRaw": "India, Bengaluru",
+    "remoteFriendly": false,
+    "accelerator": "Blume Ventures",
+    "batch": "Blume Ventures",
+    "batchYear": null,
+    "stage": null,
+    "teamSize": null,
+    "isHiring": null,
+    "topCompany": false,
+    "signals": [
+      "Blume Ventures-backed"
+    ],
+    "curationNote": "Blume Ventures · Bengaluru",
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/sprinto",
+      "indexUrl": "https://blume.vc/startups",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-squad",
+    "slug": "blume-squad",
+    "name": "SquadStack",
+    "website": "http://www.squadrun.co/",
+    "domain": "squadrun.co",
+    "oneLiner": "SquadStack helps businesses in high-ticket consumer sales (insurance, loans, real estate, education etc.) optimize their sales funnel and…",
+    "description": "SquadStack helps businesses in high-ticket consumer sales (insurance, loans, real estate, education etc.) optimize their sales funnel and dramatically improve conversion rates through leveraging data science, customizing messaging as well as optimizing the delivery of the…",
+    "sectors": [
+      "SaaS & B2B",
+      "Consumer & Marketplace"
+    ],
+    "tags": [
+      "B2B Services",
+      "Commerce Enabler",
+      "B2B"
+    ],
+    "industry": "SaaS & B2B",
+    "city": "Delhi NCR",
+    "state": null,
+    "country": "India",
+    "locationRaw": "India, Delhi NCR",
+    "remoteFriendly": false,
+    "accelerator": "Blume Ventures",
+    "batch": "Blume Ventures",
+    "batchYear": null,
+    "stage": null,
+    "teamSize": null,
+    "isHiring": null,
+    "topCompany": false,
+    "signals": [
+      "Blume Ventures-backed"
+    ],
+    "curationNote": "Blume Ventures · Delhi NCR",
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/squad",
+      "indexUrl": "https://blume.vc/startups",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-stage",
+    "slug": "blume-stage",
+    "name": "STAGE",
+    "website": "https://www.stage.in/",
+    "domain": "stage.in",
+    "oneLiner": "STAGE is a dialect based, hyperlocal video entertainment platform (OTT) for the next billion users in India (Bharat).…",
+    "description": "STAGE is a dialect based, hyperlocal video entertainment platform (OTT) for the next billion users in India (Bharat). Think of it as Netflix for Bharat.",
+    "sectors": [
+      "Consumer & Marketplace"
+    ],
+    "tags": [
+      "Media, Entertainment & Gaming",
+      "ConsumerTech",
+      "B2C"
+    ],
+    "industry": "Consumer & Marketplace",
+    "city": "Delhi NCR",
+    "state": null,
+    "country": "India",
+    "locationRaw": "India, Delhi NCR",
+    "remoteFriendly": false,
+    "accelerator": "Blume Ventures",
+    "batch": "Blume Ventures",
+    "batchYear": null,
+    "stage": null,
+    "teamSize": null,
+    "isHiring": null,
+    "topCompany": false,
+    "signals": [
+      "Blume Ventures-backed"
+    ],
+    "curationNote": "Blume Ventures · Delhi NCR",
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/stage",
+      "indexUrl": "https://blume.vc/startups",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
     "id": "yc-statiq",
-    "slug": "statiq",
+    "slug": "yc-statiq",
     "name": "Statiq.",
     "website": "https://statiq.in/",
     "domain": "statiq.in",
@@ -5906,7 +8425,7 @@
   },
   {
     "id": "yc-stayqrious",
-    "slug": "stayqrious",
+    "slug": "yc-stayqrious",
     "name": "StayQrious",
     "website": "https://stayqrious.com/",
     "domain": "stayqrious.com",
@@ -5947,8 +8466,52 @@
     }
   },
   {
+    "id": "blume-stellapps",
+    "slug": "blume-stellapps",
+    "name": "Stellapps",
+    "website": "http://www.stellapps.com/",
+    "domain": "stellapps.com",
+    "oneLiner": "Stellapps is an end-to-end dairy technology solutions company helping dairy farmers and cooperatives digitise & optimise milk production, milk…",
+    "description": "Stellapps is an end-to-end dairy technology solutions company helping dairy farmers and cooperatives digitise & optimise milk production, milk procurement & coldchain management so as to maximize profits while minimizing effort.",
+    "sectors": [
+      "Fintech",
+      "SaaS & B2B",
+      "Climate & Energy"
+    ],
+    "tags": [
+      "AgriTech",
+      "FinTech",
+      "B2B Commerce & Marketplaces",
+      "B2B",
+      "B2SMB"
+    ],
+    "industry": "Fintech",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "country": "India",
+    "locationRaw": "India, Bengaluru",
+    "remoteFriendly": false,
+    "accelerator": "Blume Ventures",
+    "batch": "Blume Ventures",
+    "batchYear": null,
+    "stage": null,
+    "teamSize": null,
+    "isHiring": null,
+    "topCompany": false,
+    "signals": [
+      "Blume Ventures-backed"
+    ],
+    "curationNote": "Blume Ventures · Bengaluru",
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/stellapps",
+      "indexUrl": "https://blume.vc/startups",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
     "id": "yc-stownest",
-    "slug": "stownest",
+    "slug": "yc-stownest",
     "name": "Stownest",
     "website": "https://stownest.com/",
     "domain": "stownest.com",
@@ -5991,7 +8554,7 @@
   },
   {
     "id": "yc-superapi",
-    "slug": "superapi",
+    "slug": "yc-superapi",
     "name": "SuperAPI",
     "website": "https://trysuperapi.com/",
     "domain": "trysuperapi.com",
@@ -6032,8 +8595,47 @@
     }
   },
   {
+    "id": "blume-superk",
+    "slug": "blume-superk",
+    "name": "SuperK",
+    "website": "https://www.superk.in/",
+    "domain": "superk.in",
+    "oneLiner": "SuperK is a branded retail chain for the small (Tier 3, 4, 5) towns of the country, currently operating in 80+ towns of 5 districts in Andhra…",
+    "description": "SuperK is a branded retail chain for the small (Tier 3, 4, 5) towns of the country, currently operating in 80+ towns of 5 districts in Andhra Pradesh. Stores are operated in a franchise (FOFO) model where SuperK manages complete supply and customer experience through its…",
+    "sectors": [
+      "Consumer & Marketplace"
+    ],
+    "tags": [
+      "Commerce & Consumer Brands"
+    ],
+    "industry": "Consumer & Marketplace",
+    "city": "Vijayawada",
+    "state": "Andhra Pradesh",
+    "country": "India",
+    "locationRaw": "India, Vijayawada",
+    "remoteFriendly": false,
+    "accelerator": "Blume Ventures",
+    "batch": "Blume Ventures",
+    "batchYear": 2024,
+    "stage": null,
+    "teamSize": null,
+    "isHiring": null,
+    "topCompany": false,
+    "signals": [
+      "Blume Ventures-backed",
+      "Recently funded (2023+)"
+    ],
+    "curationNote": "Blume Ventures · partnered 2024 · Vijayawada",
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/superk",
+      "indexUrl": "https://blume.vc/startups",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
     "id": "yc-superkalam",
-    "slug": "superkalam",
+    "slug": "yc-superkalam",
     "name": "SuperKalam",
     "website": "https://superkalam.com/",
     "domain": "superkalam.com",
@@ -6077,7 +8679,7 @@
   },
   {
     "id": "yc-surebright",
-    "slug": "surebright",
+    "slug": "yc-surebright",
     "name": "SureBright",
     "website": "https://surebright.com/",
     "domain": "surebright.com",
@@ -6123,7 +8725,7 @@
   },
   {
     "id": "yc-swadesi-way",
-    "slug": "swadesi-way",
+    "slug": "yc-swadesi-way",
     "name": "Swadesi Way",
     "website": "https://swadesiway.com/",
     "domain": "swadesiway.com",
@@ -6168,7 +8770,7 @@
   },
   {
     "id": "yc-swipe-2",
-    "slug": "swipe-2",
+    "slug": "yc-swipe-2",
     "name": "Swipe",
     "website": "https://getswipe.in/",
     "domain": "getswipe.in",
@@ -6212,8 +8814,47 @@
     }
   },
   {
+    "id": "blume-systemantics",
+    "slug": "blume-systemantics",
+    "name": "Systemantics",
+    "website": "http://www.systemantics.com/",
+    "domain": "systemantics.com",
+    "oneLiner": "Systemantics provides affordable, reliable, industrial robots thereby spurring adoption of flexible automation in industry.",
+    "description": "Systemantics provides affordable, reliable, industrial robots thereby spurring adoption of flexible automation in industry.",
+    "sectors": [
+      "Hardware & Deep Tech"
+    ],
+    "tags": [
+      "DeepTech",
+      "B2B"
+    ],
+    "industry": "Hardware & Deep Tech",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "country": "India",
+    "locationRaw": "India, Bengaluru",
+    "remoteFriendly": false,
+    "accelerator": "Blume Ventures",
+    "batch": "Blume Ventures",
+    "batchYear": null,
+    "stage": null,
+    "teamSize": null,
+    "isHiring": null,
+    "topCompany": false,
+    "signals": [
+      "Blume Ventures-backed"
+    ],
+    "curationNote": "Blume Ventures · Bengaluru",
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/systemantics",
+      "indexUrl": "https://blume.vc/startups",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
     "id": "yc-taali-inc",
-    "slug": "taali-inc",
+    "slug": "yc-taali-inc",
     "name": "Taali Inc",
     "website": "https://www.taalifoods.com/",
     "domain": "taalifoods.com",
@@ -6254,7 +8895,7 @@
   },
   {
     "id": "yc-tagmango",
-    "slug": "tagmango",
+    "slug": "yc-tagmango",
     "name": "TagMango",
     "website": "https://www.tagmango.com/",
     "domain": "tagmango.com",
@@ -6294,8 +8935,91 @@
     }
   },
   {
+    "id": "blume-lambdatest",
+    "slug": "blume-lambdatest",
+    "name": "TestMu AI",
+    "website": "https://www.testmu.ai/",
+    "domain": "testmu.ai",
+    "oneLiner": "Testμ (TestMu) AI is an intelligent testing platform that helps teams deliver high-quality software faster.…",
+    "description": "Testμ (TestMu) AI is an intelligent testing platform that helps teams deliver high-quality software faster. Powered by advanced AI, it enables developers and testers to create, execute, and optimize automated tests with ease. Testμ AI accelerates the testing lifecycle,…",
+    "sectors": [
+      "Developer Tools",
+      "SaaS & B2B"
+    ],
+    "tags": [
+      "Infrastructure SaaS & Dev Tools",
+      "Horizontal SaaS",
+      "B2B"
+    ],
+    "industry": "Developer Tools",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "country": "India",
+    "locationRaw": "India, Bengaluru",
+    "remoteFriendly": false,
+    "accelerator": "Blume Ventures",
+    "batch": "Blume Ventures",
+    "batchYear": null,
+    "stage": null,
+    "teamSize": null,
+    "isHiring": null,
+    "topCompany": false,
+    "signals": [
+      "Blume Ventures-backed"
+    ],
+    "curationNote": "Blume Ventures · Bengaluru",
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/lambdatest",
+      "indexUrl": "https://blume.vc/startups",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-thb",
+    "slug": "blume-thb",
+    "name": "THB",
+    "website": "https://www.thb.co.in/",
+    "domain": "thb.co.in",
+    "oneLiner": "THB stands for Technology | Healthcare | Big Data Analytics, and is amongst India’s leading clinical intelligence companies.…",
+    "description": "THB stands for Technology | Healthcare | Big Data Analytics, and is amongst India’s leading clinical intelligence companies. THB leverages real world evidence with state-of-the-art clinical and business modules to improve patient outcomes, thereby aiming to move the…",
+    "sectors": [
+      "Health & Bio",
+      "SaaS & B2B"
+    ],
+    "tags": [
+      "Healthcare",
+      "SMB & Vertical SaaS",
+      "B2B Services",
+      "B2B"
+    ],
+    "industry": "Health & Bio",
+    "city": "Delhi NCR",
+    "state": null,
+    "country": "India",
+    "locationRaw": "India, Delhi NCR",
+    "remoteFriendly": false,
+    "accelerator": "Blume Ventures",
+    "batch": "Blume Ventures",
+    "batchYear": null,
+    "stage": null,
+    "teamSize": null,
+    "isHiring": null,
+    "topCompany": false,
+    "signals": [
+      "Blume Ventures-backed"
+    ],
+    "curationNote": "Blume Ventures · Delhi NCR",
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/thb",
+      "indexUrl": "https://blume.vc/startups",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
     "id": "yc-tilt-2",
-    "slug": "tilt-2",
+    "slug": "yc-tilt-2",
     "name": "Tilt",
     "website": "https://tilt.bike/",
     "domain": "tilt.bike",
@@ -6340,8 +9064,179 @@
     }
   },
   {
+    "id": "blume-tookitaki",
+    "slug": "blume-tookitaki",
+    "name": "Tookitaki",
+    "website": "https://www.tookitaki.ai/",
+    "domain": "tookitaki.ai",
+    "oneLiner": "Tookitaki helps financial services companies and banks detect and prevent financial crime and fraud.…",
+    "description": "Tookitaki helps financial services companies and banks detect and prevent financial crime and fraud. It does through its propreitary predictive data science modelling software.",
+    "sectors": [
+      "Fintech",
+      "SaaS & B2B",
+      "Hardware & Deep Tech"
+    ],
+    "tags": [
+      "FinTech",
+      "DeepTech",
+      "SMB & Vertical SaaS",
+      "B2B"
+    ],
+    "industry": "Fintech",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "country": "India",
+    "locationRaw": "India, Bengaluru",
+    "remoteFriendly": false,
+    "accelerator": "Blume Ventures",
+    "batch": "Blume Ventures",
+    "batchYear": null,
+    "stage": null,
+    "teamSize": null,
+    "isHiring": null,
+    "topCompany": false,
+    "signals": [
+      "Blume Ventures-backed"
+    ],
+    "curationNote": "Blume Ventures · Bengaluru",
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/tookitaki",
+      "indexUrl": "https://blume.vc/startups",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-tricog",
+    "slug": "blume-tricog",
+    "name": "Tricog",
+    "website": "http://www.tricog.com/",
+    "domain": "tricog.com",
+    "oneLiner": "Tricog’s cloud-connected InstaECG devices, located at local clinics help detect heart complications within minutes of a patient’s arrival.…",
+    "description": "Tricog’s cloud-connected InstaECG devices, located at local clinics help detect heart complications within minutes of a patient’s arrival. Once detected, Tricog facilitates care coordination between the remote location and a tertiary centre that would treat the patient so…",
+    "sectors": [
+      "Health & Bio",
+      "SaaS & B2B",
+      "Hardware & Deep Tech"
+    ],
+    "tags": [
+      "Healthcare",
+      "DeepTech",
+      "B2B Services",
+      "B2B",
+      "B2SMB"
+    ],
+    "industry": "Health & Bio",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "country": "India",
+    "locationRaw": "India, Bengaluru",
+    "remoteFriendly": false,
+    "accelerator": "Blume Ventures",
+    "batch": "Blume Ventures",
+    "batchYear": null,
+    "stage": null,
+    "teamSize": null,
+    "isHiring": null,
+    "topCompany": false,
+    "signals": [
+      "Blume Ventures-backed"
+    ],
+    "curationNote": "Blume Ventures · Bengaluru",
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/tricog",
+      "indexUrl": "https://blume.vc/startups",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-turtlemint",
+    "slug": "blume-turtlemint",
+    "name": "Turtlemint",
+    "website": "https://www.turtlemint.com/",
+    "domain": "turtlemint.com",
+    "oneLiner": "Turtlemint helps customers buy bike, car, health, life insurance using a mix of technology and hyper-local network of advisors.…",
+    "description": "Turtlemint helps customers buy bike, car, health, life insurance using a mix of technology and hyper-local network of advisors. In addition, it also offers a technology platform, Mintpro, used by agents and large companies to distribute financial products.",
+    "sectors": [
+      "Fintech",
+      "SaaS & B2B"
+    ],
+    "tags": [
+      "FinTech",
+      "SMB & Vertical SaaS",
+      "B2B",
+      "B2SMB"
+    ],
+    "industry": "Fintech",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "country": "India",
+    "locationRaw": "India, Mumbai",
+    "remoteFriendly": false,
+    "accelerator": "Blume Ventures",
+    "batch": "Blume Ventures",
+    "batchYear": null,
+    "stage": null,
+    "teamSize": null,
+    "isHiring": null,
+    "topCompany": false,
+    "signals": [
+      "Blume Ventures-backed"
+    ],
+    "curationNote": "Blume Ventures · Mumbai",
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/turtlemint",
+      "indexUrl": "https://blume.vc/startups",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-ultrahuman",
+    "slug": "blume-ultrahuman",
+    "name": "Ultrahuman",
+    "website": "https://ultrahuman.com/",
+    "domain": "ultrahuman.com",
+    "oneLiner": "Ultrahuman helps the health-conscious track and enhance their metabolic fitness through devices (continuous glucose monitoring patch, the ring) as…",
+    "description": "Ultrahuman helps the health-conscious track and enhance their metabolic fitness through devices (continuous glucose monitoring patch, the ring) as well as an app that has diet and regimen recommendations.",
+    "sectors": [
+      "Health & Bio",
+      "Consumer & Marketplace"
+    ],
+    "tags": [
+      "Healthcare",
+      "Commerce & Consumer Brands",
+      "B2C",
+      "B2B2C"
+    ],
+    "industry": "Health & Bio",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "country": "India",
+    "locationRaw": "India, Bengaluru",
+    "remoteFriendly": false,
+    "accelerator": "Blume Ventures",
+    "batch": "Blume Ventures",
+    "batchYear": null,
+    "stage": null,
+    "teamSize": null,
+    "isHiring": null,
+    "topCompany": false,
+    "signals": [
+      "Blume Ventures-backed"
+    ],
+    "curationNote": "Blume Ventures · Bengaluru",
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/ultrahuman",
+      "indexUrl": "https://blume.vc/startups",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
     "id": "antler-uncharted-ai",
-    "slug": "uncharted-ai",
+    "slug": "antler-uncharted-ai",
     "name": "Uncharted AI",
     "website": "https://uncharted-ai.com/",
     "domain": "uncharted-ai.com",
@@ -6381,8 +9276,49 @@
     }
   },
   {
+    "id": "blume-unocoin",
+    "slug": "blume-unocoin",
+    "name": "Unocoin",
+    "website": "https://www.unocoin.com/",
+    "domain": "unocoin.com",
+    "oneLiner": "Unocoin makes it easy for people to buy, sell, store, use and accept crypto assets.",
+    "description": "Unocoin makes it easy for people to buy, sell, store, use and accept crypto assets.",
+    "sectors": [
+      "Fintech",
+      "Consumer & Marketplace"
+    ],
+    "tags": [
+      "FinTech",
+      "Consumer Services",
+      "B2C"
+    ],
+    "industry": "Fintech",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "country": "India",
+    "locationRaw": "India, Bengaluru",
+    "remoteFriendly": false,
+    "accelerator": "Blume Ventures",
+    "batch": "Blume Ventures",
+    "batchYear": null,
+    "stage": null,
+    "teamSize": null,
+    "isHiring": null,
+    "topCompany": false,
+    "signals": [
+      "Blume Ventures-backed"
+    ],
+    "curationNote": "Blume Ventures · Bengaluru",
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/unocoin",
+      "indexUrl": "https://blume.vc/startups",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
     "id": "yc-unschool",
-    "slug": "unschool",
+    "slug": "yc-unschool",
     "name": "Unschool",
     "website": "https://www.unschool.in/",
     "domain": "unschool.in",
@@ -6421,8 +9357,53 @@
     }
   },
   {
+    "id": "blume-uolo",
+    "slug": "blume-uolo",
+    "name": "Uolo",
+    "website": "https://www.theuolo.com/",
+    "domain": "theuolo.com",
+    "oneLiner": "40% of India’s 250 million K12 students study in a private school. Uolo partners with these private schools to offer path-breaking programs on…",
+    "description": "40% of India’s 250 million K12 students study in a private school. Uolo partners with these private schools to offer path-breaking programs on English communication, computational thinking, and life skills in an online, social and after-school setting.",
+    "sectors": [
+      "Edtech",
+      "SaaS & B2B",
+      "Consumer & Marketplace"
+    ],
+    "tags": [
+      "EdTech",
+      "SMB & Vertical SaaS",
+      "Consumer Services",
+      "B2B",
+      "B2C",
+      "B2B2C"
+    ],
+    "industry": "Edtech",
+    "city": "Delhi NCR",
+    "state": null,
+    "country": "India",
+    "locationRaw": "India, Delhi NCR",
+    "remoteFriendly": false,
+    "accelerator": "Blume Ventures",
+    "batch": "Blume Ventures",
+    "batchYear": null,
+    "stage": null,
+    "teamSize": null,
+    "isHiring": null,
+    "topCompany": false,
+    "signals": [
+      "Blume Ventures-backed"
+    ],
+    "curationNote": "Blume Ventures · Delhi NCR",
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/uolo",
+      "indexUrl": "https://blume.vc/startups",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
     "id": "yc-urbankisaan",
-    "slug": "urbankisaan",
+    "slug": "yc-urbankisaan",
     "name": "UrbanKisaan",
     "website": "https://www.urbankisaan.com/",
     "domain": "urbankisaan.com",
@@ -6468,7 +9449,7 @@
   },
   {
     "id": "yc-vahan",
-    "slug": "vahan",
+    "slug": "yc-vahan",
     "name": "Vahan",
     "website": "https://vahan.ai/",
     "domain": "vahan.ai",
@@ -6507,8 +9488,89 @@
     }
   },
   {
+    "id": "blume-vecmocon",
+    "slug": "blume-vecmocon",
+    "name": "Vecmocon",
+    "website": "https://www.vecmocon.com/",
+    "domain": "vecmocon.com",
+    "oneLiner": "Best-in-class vehicle and battery OS and components for high-performance EVs.",
+    "description": "Best-in-class vehicle and battery OS and components for high-performance EVs.",
+    "sectors": [
+      "Climate & Energy",
+      "Logistics & Mobility"
+    ],
+    "tags": [
+      "EV & Mobility",
+      "ClimateTech",
+      "B2B"
+    ],
+    "industry": "Climate & Energy",
+    "city": "Delhi NCR",
+    "state": null,
+    "country": "India",
+    "locationRaw": "India, Delhi NCR",
+    "remoteFriendly": false,
+    "accelerator": "Blume Ventures",
+    "batch": "Blume Ventures",
+    "batchYear": null,
+    "stage": null,
+    "teamSize": null,
+    "isHiring": null,
+    "topCompany": false,
+    "signals": [
+      "Blume Ventures-backed"
+    ],
+    "curationNote": "Blume Ventures · Delhi NCR",
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/vecmocon",
+      "indexUrl": "https://blume.vc/startups",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-vectra-pay",
+    "slug": "blume-vectra-pay",
+    "name": "Vectra Pay",
+    "website": "https://www.vectra-pay.com/",
+    "domain": "vectra-pay.com",
+    "oneLiner": "Vectra Pay is building infrastructure to help businesses and financial institutions integrate programmable digital payments powered by the Digital…",
+    "description": "Vectra Pay is building infrastructure to help businesses and financial institutions integrate programmable digital payments powered by the Digital eRupee (CBDC).",
+    "sectors": [
+      "Fintech"
+    ],
+    "tags": [
+      "FinTech",
+      "B2B"
+    ],
+    "industry": "Fintech",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "country": "India",
+    "locationRaw": "India, Mumbai",
+    "remoteFriendly": false,
+    "accelerator": "Blume Ventures",
+    "batch": "Blume Ventures",
+    "batchYear": 2026,
+    "stage": null,
+    "teamSize": null,
+    "isHiring": null,
+    "topCompany": false,
+    "signals": [
+      "Blume Ventures-backed",
+      "Recently funded (2023+)"
+    ],
+    "curationNote": "Blume Ventures · partnered 2026 · Mumbai",
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/vectra-pay",
+      "indexUrl": "https://blume.vc/startups",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
     "id": "yc-veera-health",
-    "slug": "veera-health",
+    "slug": "yc-veera-health",
     "name": "Veera Health",
     "website": "https://www.veerahealth.com/",
     "domain": "veerahealth.com",
@@ -6549,8 +9611,52 @@
     }
   },
   {
+    "id": "blume-virohan",
+    "slug": "blume-virohan",
+    "name": "Virohan",
+    "website": "https://www.virohan.com/",
+    "domain": "virohan.com",
+    "oneLiner": "Virohan is an education technology platform training Allied Healthcare Professionals (who comprises 60% of healthcare workforce) with employment as…",
+    "description": "Virohan is an education technology platform training Allied Healthcare Professionals (who comprises 60% of healthcare workforce) with employment as an outcome.",
+    "sectors": [
+      "Health & Bio",
+      "Edtech",
+      "Consumer & Marketplace"
+    ],
+    "tags": [
+      "EdTech",
+      "Healthcare",
+      "Consumer Services",
+      "B2B",
+      "B2B2C"
+    ],
+    "industry": "Health & Bio",
+    "city": null,
+    "state": null,
+    "country": "India",
+    "locationRaw": "India",
+    "remoteFriendly": false,
+    "accelerator": "Blume Ventures",
+    "batch": "Blume Ventures",
+    "batchYear": null,
+    "stage": null,
+    "teamSize": null,
+    "isHiring": null,
+    "topCompany": false,
+    "signals": [
+      "Blume Ventures-backed"
+    ],
+    "curationNote": "Blume Ventures",
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/virohan",
+      "indexUrl": "https://blume.vc/startups",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
     "id": "yc-volopay",
-    "slug": "volopay",
+    "slug": "yc-volopay",
     "name": "Volopay",
     "website": "https://www.volopay.com/",
     "domain": "volopay.com",
@@ -6591,8 +9697,46 @@
     }
   },
   {
+    "id": "blume-volt14",
+    "slug": "blume-volt14",
+    "name": "Volt14",
+    "website": "https://volt14.com/",
+    "domain": "volt14.com",
+    "oneLiner": "Volt14 is a battery technology startup founded in 2019 by Animesh Kumar Jha. The company develops advanced silicon-based anode materials for…",
+    "description": "Volt14 is a battery technology startup founded in 2019 by Animesh Kumar Jha. The company develops advanced silicon-based anode materials for lithium-ion batteries, enabling higher energy density and improved performance for electric vehicles and electronics, while…",
+    "sectors": [
+      "Hardware & Deep Tech"
+    ],
+    "tags": [
+      "DeepTech"
+    ],
+    "industry": "Hardware & Deep Tech",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "country": "India",
+    "locationRaw": "India, Bengaluru",
+    "remoteFriendly": false,
+    "accelerator": "Blume Ventures",
+    "batch": "Blume Ventures",
+    "batchYear": null,
+    "stage": null,
+    "teamSize": null,
+    "isHiring": null,
+    "topCompany": false,
+    "signals": [
+      "Blume Ventures-backed"
+    ],
+    "curationNote": "Blume Ventures · Bengaluru",
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/volt14",
+      "indexUrl": "https://blume.vc/startups",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
     "id": "yc-voosh",
-    "slug": "voosh",
+    "slug": "yc-voosh",
     "name": "Voosh",
     "website": "https://voosh.ai/",
     "domain": "voosh.ai",
@@ -6631,8 +9775,51 @@
     }
   },
   {
+    "id": "blume-vutto",
+    "slug": "blume-vutto",
+    "name": "Vutto",
+    "website": "https://vutto.in/",
+    "domain": "vutto.in",
+    "oneLiner": "Vutto is disrupting the used two-wheeler market in India. With our full-stack model, we offer a seamless and trustworthy platform for buying and…",
+    "description": "Vutto is disrupting the used two-wheeler market in India. With our full-stack model, we offer a seamless and trustworthy platform for buying and selling of pre-owned two wheelers.",
+    "sectors": [
+      "Consumer & Marketplace",
+      "Climate & Energy",
+      "Logistics & Mobility"
+    ],
+    "tags": [
+      "Commerce & Consumer Brands",
+      "EV & Mobility",
+      "ClimateTech",
+      "B2C"
+    ],
+    "industry": "Consumer & Marketplace",
+    "city": "Delhi NCR",
+    "state": null,
+    "country": "India",
+    "locationRaw": "India, Delhi NCR",
+    "remoteFriendly": false,
+    "accelerator": "Blume Ventures",
+    "batch": "Blume Ventures",
+    "batchYear": null,
+    "stage": null,
+    "teamSize": null,
+    "isHiring": null,
+    "topCompany": false,
+    "signals": [
+      "Blume Ventures-backed"
+    ],
+    "curationNote": "Blume Ventures · Delhi NCR",
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/vutto",
+      "indexUrl": "https://blume.vc/startups",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
     "id": "yc-wareiq",
-    "slug": "wareiq",
+    "slug": "yc-wareiq",
     "name": "WareIQ",
     "website": "https://www.wareiq.com/",
     "domain": "wareiq.com",
@@ -6675,7 +9862,7 @@
   },
   {
     "id": "yc-waybill",
-    "slug": "waybill",
+    "slug": "yc-waybill",
     "name": "Waybill",
     "website": "https://www.waybill.to/",
     "domain": "waybill.to",
@@ -6719,8 +9906,50 @@
     }
   },
   {
+    "id": "blume-webengage",
+    "slug": "blume-webengage",
+    "name": "WebEngage",
+    "website": "https://www.webengage.com/",
+    "domain": "webengage.com",
+    "oneLiner": "WebEngage is a marketing automation suite that helps consumer tech enterprises and SMBs drive greater user engagement as well as retention.…",
+    "description": "WebEngage is a marketing automation suite that helps consumer tech enterprises and SMBs drive greater user engagement as well as retention. The platform enables brands drive more revenue from their existing customers and anonymous users through highly contextual,…",
+    "sectors": [
+      "SaaS & B2B",
+      "Consumer & Marketplace"
+    ],
+    "tags": [
+      "B2B Services",
+      "Commerce Enabler",
+      "Horizontal SaaS",
+      "B2B"
+    ],
+    "industry": "SaaS & B2B",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "country": "India",
+    "locationRaw": "India, Mumbai",
+    "remoteFriendly": false,
+    "accelerator": "Blume Ventures",
+    "batch": "Blume Ventures",
+    "batchYear": null,
+    "stage": null,
+    "teamSize": null,
+    "isHiring": null,
+    "topCompany": false,
+    "signals": [
+      "Blume Ventures-backed"
+    ],
+    "curationNote": "Blume Ventures · Mumbai",
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/webengage",
+      "indexUrl": "https://blume.vc/startups",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
     "id": "yc-weekday",
-    "slug": "weekday",
+    "slug": "yc-weekday",
     "name": "Weekday",
     "website": "https://weekday.works/",
     "domain": "weekday.works",
@@ -6762,7 +9991,7 @@
   },
   {
     "id": "yc-wifi-dabba-inc",
-    "slug": "wifi-dabba-inc",
+    "slug": "yc-wifi-dabba-inc",
     "name": "Wifi Dabba, Inc.",
     "website": "https://dabba.com/",
     "domain": "dabba.com",
@@ -6805,8 +10034,48 @@
     }
   },
   {
+    "id": "blume-wizcommerce",
+    "slug": "blume-wizcommerce",
+    "name": "WizCommerce",
+    "website": "https://www.wizcommerce.com/",
+    "domain": "wizcommerce.com",
+    "oneLiner": "WizCommerce is building a vertical SaaS platform for B2B Commerce - Manufacturers, Wholesalers, and Distributors.",
+    "description": "WizCommerce is building a vertical SaaS platform for B2B Commerce - Manufacturers, Wholesalers, and Distributors.",
+    "sectors": [
+      "SaaS & B2B"
+    ],
+    "tags": [
+      "SMB & Vertical SaaS",
+      "B2B",
+      "B2SMB"
+    ],
+    "industry": "SaaS & B2B",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "country": "India",
+    "locationRaw": "India, Bengaluru",
+    "remoteFriendly": false,
+    "accelerator": "Blume Ventures",
+    "batch": "Blume Ventures",
+    "batchYear": null,
+    "stage": null,
+    "teamSize": null,
+    "isHiring": null,
+    "topCompany": false,
+    "signals": [
+      "Blume Ventures-backed"
+    ],
+    "curationNote": "Blume Ventures · Bengaluru",
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/wizcommerce",
+      "indexUrl": "https://blume.vc/startups",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
     "id": "yc-writesonic",
-    "slug": "writesonic",
+    "slug": "yc-writesonic",
     "name": "Writesonic",
     "website": "https://writesonic.com/",
     "domain": "writesonic.com",
@@ -6849,7 +10118,7 @@
   },
   {
     "id": "yc-xpay",
-    "slug": "xpay",
+    "slug": "yc-xpay",
     "name": "xPay",
     "website": "https://www.xpaycheckout.com/",
     "domain": "xpaycheckout.com",
@@ -6889,7 +10158,7 @@
   },
   {
     "id": "yc-yenmo",
-    "slug": "yenmo",
+    "slug": "yc-yenmo",
     "name": "Yenmo",
     "website": "https://yenmo.in/",
     "domain": "yenmo.in",
@@ -6931,8 +10200,47 @@
     }
   },
   {
+    "id": "blume-zapscale",
+    "slug": "blume-zapscale",
+    "name": "ZapScale",
+    "website": "https://zapscale.com/",
+    "domain": "zapscale.com",
+    "oneLiner": "Zapscale helps B2B SaaS companies set up a customer success platform within a day, with pre-configured 50+ KPIs and 100+ playbooks, business outcome…",
+    "description": "Zapscale helps B2B SaaS companies set up a customer success platform within a day, with pre-configured 50+ KPIs and 100+ playbooks, business outcome tracking that provides the deepest customer health analytics of any platform.",
+    "sectors": [
+      "SaaS & B2B"
+    ],
+    "tags": [
+      "Horizontal SaaS",
+      "B2B"
+    ],
+    "industry": "SaaS & B2B",
+    "city": "Delhi NCR",
+    "state": null,
+    "country": "India",
+    "locationRaw": "India, Delhi NCR",
+    "remoteFriendly": false,
+    "accelerator": "Blume Ventures",
+    "batch": "Blume Ventures",
+    "batchYear": null,
+    "stage": null,
+    "teamSize": null,
+    "isHiring": null,
+    "topCompany": false,
+    "signals": [
+      "Blume Ventures-backed"
+    ],
+    "curationNote": "Blume Ventures · Delhi NCR",
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/zapscale",
+      "indexUrl": "https://blume.vc/startups",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
     "id": "yc-zealth",
-    "slug": "zealth",
+    "slug": "yc-zealth",
     "name": "Zealth",
     "website": "https://zealth-ai.com/",
     "domain": "zealth-ai.com",
@@ -6975,7 +10283,7 @@
   },
   {
     "id": "yc-zeo-route-planner",
-    "slug": "zeo-route-planner",
+    "slug": "yc-zeo-route-planner",
     "name": "Zeo Route Planner",
     "website": "https://zeorouteplanner.com/",
     "domain": "zeorouteplanner.com",
@@ -7020,7 +10328,7 @@
   },
   {
     "id": "yc-zepto",
-    "slug": "zepto",
+    "slug": "yc-zepto",
     "name": "Zepto",
     "website": "https://www.zeptonow.com/",
     "domain": "zeptonow.com",
@@ -7061,7 +10369,7 @@
   },
   {
     "id": "yc-zingbus",
-    "slug": "zingbus",
+    "slug": "yc-zingbus",
     "name": "zingbus",
     "website": "https://www.zingbus.com/",
     "domain": "zingbus.com",
@@ -7102,7 +10410,7 @@
   },
   {
     "id": "yc-zoko",
-    "slug": "zoko",
+    "slug": "yc-zoko",
     "name": "ZOKO",
     "website": "https://www.zoko.io/",
     "domain": "zoko.io",
@@ -7144,8 +10452,89 @@
     }
   },
   {
+    "id": "blume-zopper",
+    "slug": "blume-zopper",
+    "name": "Zopper",
+    "website": "https://www.zopper.com/",
+    "domain": "zopper.com",
+    "oneLiner": "Zopper helps Lifestyle, Digital and Financial Ecosystem companies create and sell bespoke as well as off-the-shelf insurance plans and offers to…",
+    "description": "Zopper helps Lifestyle, Digital and Financial Ecosystem companies create and sell bespoke as well as off-the-shelf insurance plans and offers to their customers e.g., warranty, damage protection, life insurance etc., by providing access to Zopper’s insurance infrastructure…",
+    "sectors": [
+      "Fintech",
+      "SaaS & B2B"
+    ],
+    "tags": [
+      "FinTech",
+      "B2B Services",
+      "B2B",
+      "B2B2C"
+    ],
+    "industry": "Fintech",
+    "city": "Delhi NCR",
+    "state": null,
+    "country": "India",
+    "locationRaw": "India, Delhi NCR",
+    "remoteFriendly": false,
+    "accelerator": "Blume Ventures",
+    "batch": "Blume Ventures",
+    "batchYear": null,
+    "stage": null,
+    "teamSize": null,
+    "isHiring": null,
+    "topCompany": false,
+    "signals": [
+      "Blume Ventures-backed"
+    ],
+    "curationNote": "Blume Ventures · Delhi NCR",
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/zopper",
+      "indexUrl": "https://blume.vc/startups",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "blume-zivy",
+    "slug": "blume-zivy",
+    "name": "Zoven",
+    "website": "https://www.zoven.ai/",
+    "domain": "zoven.ai",
+    "oneLiner": "Zoven is an AI agentic platform that automates risk and compliance management processes for the BFSI segment as they onboard and serve merchants,…",
+    "description": "Zoven is an AI agentic platform that automates risk and compliance management processes for the BFSI segment as they onboard and serve merchants, covering the entire merchant lifecycle.",
+    "sectors": [
+      "Fintech"
+    ],
+    "tags": [
+      "FinTech",
+      "B2B"
+    ],
+    "industry": "Fintech",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "country": "India",
+    "locationRaw": "India, Bengaluru",
+    "remoteFriendly": false,
+    "accelerator": "Blume Ventures",
+    "batch": "Blume Ventures",
+    "batchYear": null,
+    "stage": null,
+    "teamSize": null,
+    "isHiring": null,
+    "topCompany": false,
+    "signals": [
+      "Blume Ventures-backed"
+    ],
+    "curationNote": "Blume Ventures · Bengaluru",
+    "source": {
+      "name": "Blume Ventures public portfolio",
+      "url": "https://blume.vc/zivy",
+      "indexUrl": "https://blume.vc/startups",
+      "fetchedAt": "2026-12-20"
+    }
+  },
+  {
     "id": "yc-zuddl",
-    "slug": "zuddl",
+    "slug": "yc-zuddl",
     "name": "Zuddl",
     "website": "http://www.zuddl.com/",
     "domain": "zuddl.com",

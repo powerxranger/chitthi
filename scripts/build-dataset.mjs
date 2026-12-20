@@ -26,6 +26,7 @@ const ANTLER_CONFIG = path.join(ROOT, 'scripts', 'data', 'antler-india-2026.json
 const TODAY = new Date().toISOString().slice(0, 10);
 const REFRESH = process.argv.includes('--refresh');
 const SKIP_ANTLER = process.argv.includes('--skip-antler');
+const SKIP_BLUME = process.argv.includes('--skip-blume');
 const UA = 'Mozilla/5.0 (compatible; ChitthiDatasetBuilder/1.0; public-data research; polite)';
 
 const delay = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
@@ -52,7 +53,12 @@ async function fetchCached(url, { key, refresh = REFRESH, headers = {}, retries 
         signal: AbortSignal.timeout(timeoutMs),
         headers: { 'user-agent': UA, accept: 'text/html,application/json;q=0.9,*/*;q=0.8', ...headers },
       });
-      if (!res.ok) throw new Error(`HTTP ${res.status} for ${url}`);
+      if (!res.ok) {
+        const err = new Error(`HTTP ${res.status} for ${url}`);
+        err.status = res.status;
+        err.retryAfter = res.headers.get('retry-after');
+        throw err;
+      }
       const text = await res.text();
       await fs.mkdir(path.dirname(file), { recursive: true });
       await fs.writeFile(file, text, 'utf8');
@@ -60,7 +66,13 @@ async function fetchCached(url, { key, refresh = REFRESH, headers = {}, retries 
       return { text, fromCache: false };
     } catch (err) {
       lastErr = err;
-      if (attempt < retries) await delay(700 * (attempt + 1));
+      if (attempt < retries) {
+        const retryAfterSec = Number(err.retryAfter);
+        const waitMs = err.status === 429 || err.status === 503
+          ? Math.max(Number.isFinite(retryAfterSec) && retryAfterSec > 0 ? retryAfterSec * 1000 : 0, 6000 + attempt * 4000)
+          : 700 * (attempt + 1);
+        await delay(waitMs);
+      }
     }
   }
   // Network failed — use a stale cache if one exists, otherwise rethrow.
@@ -190,6 +202,15 @@ const CITY_TO_STATE = {
   jaipur: 'Rajasthan', udaipur: 'Rajasthan', indore: 'Madhya Pradesh', bhopal: 'Madhya Pradesh',
   chandigarh: 'Chandigarh', kochi: 'Kerala', cochin: 'Kerala', thiruvananthapuram: 'Kerala',
   bhubaneswar: 'Odisha', patna: 'Bihar', guwahati: 'Assam', dehradun: 'Uttarakhand', goa: 'Goa',
+  vijayawada: 'Andhra Pradesh', visakhapatnam: 'Andhra Pradesh', kochi: 'Kerala',
+};
+
+const CITY_DISPLAY = {
+  bengaluru: 'Bengaluru', bangalore: 'Bengaluru', mumbai: 'Mumbai', 'new delhi': 'New Delhi', delhi: 'Delhi',
+  'delhi ncr': 'Delhi NCR', gurugram: 'Gurugram', gurgaon: 'Gurugram', noida: 'Noida', chennai: 'Chennai',
+  hyderabad: 'Hyderabad', pune: 'Pune', vijayawada: 'Vijayawada', kolkata: 'Kolkata', ahmedabad: 'Ahmedabad',
+  jaipur: 'Jaipur', chandigarh: 'Chandigarh', coimbatore: 'Coimbatore', kochi: 'Kochi', indore: 'Indore',
+  bhopal: 'Bhopal', lucknow: 'Lucknow', surat: 'Surat', raipur: 'Raipur', goa: 'Goa', mysuru: 'Mysuru',
 };
 
 function titleCaseCity(city) {
@@ -197,6 +218,11 @@ function titleCaseCity(city) {
     .split(/\s+/)
     .map((part) => (part.length <= 2 && part.toLowerCase() !== 'new' ? part.toUpperCase() : part[0].toUpperCase() + part.slice(1).toLowerCase()))
     .join(' ');
+}
+
+function normalizeCityName(raw) {
+  const key = String(raw || '').trim().toLowerCase().replace(/\s+/g, ' ');
+  return CITY_DISPLAY[key] || titleCaseCity(key);
 }
 
 /** Parse YC's "Bengaluru, KA, India; Remote" style location strings. */
@@ -216,9 +242,9 @@ function parseIndiaLocations(rawLocations = '') {
       const byCode = STATE_BY_CODE[only.toUpperCase()];
       const byName = STATE_BY_NAME.get(only.toLowerCase());
       if (byCode || byName) state = byCode || byName;
-      else city = titleCaseCity(only);
+      else city = normalizeCityName(only);
     } else {
-      city = titleCaseCity(parts[0]);
+      city = normalizeCityName(parts[0]);
       const region = parts[1];
       state = STATE_BY_CODE[region.toUpperCase()] || STATE_BY_NAME.get(region.toLowerCase()) || region;
     }
@@ -422,7 +448,7 @@ async function buildYcRows() {
 
     startups.push({
       id: startupId,
-      slug,
+      slug: startupId,
       name: oneLine(company.name),
       website,
       domain,
@@ -578,7 +604,7 @@ async function buildAntlerRows() {
 
     startups.push({
       id: startupId,
-      slug,
+      slug: startupId,
       name,
       website,
       domain,
@@ -642,6 +668,296 @@ async function buildAntlerRows() {
 }
 
 /* ------------------------------------------------------------------ */
+/* Blume Ventures (public portfolio: active, India-located companies)  */
+/* ------------------------------------------------------------------ */
+
+// Blume's own sector labels (from each public company page) mapped to our canonical sectors.
+// Preferred over keyword-guessing descriptions, which produces false positives like "real estate" in unrelated text.
+const BLUME_TAG_SECTORS = {
+  'AI/ ML': ['AI & ML'],
+  'Artificial Intelligence': ['AI & ML'],
+  'FinTech': ['Fintech'],
+  'Healthcare': ['Health & Bio'],
+  'EdTech': ['Edtech'],
+  'Infrastructure SaaS & Dev Tools': ['Developer Tools'],
+  'Horizontal SaaS': ['SaaS & B2B'],
+  'SMB & Vertical SaaS': ['SaaS & B2B'],
+  'B2B Services': ['SaaS & B2B'],
+  'B2B Commerce & Marketplaces': ['SaaS & B2B'],
+  'HRTech': ['SaaS & B2B'],
+  'Commerce & Consumer Brands': ['Consumer & Marketplace'],
+  'Commerce Enabler': ['Consumer & Marketplace'],
+  'Consumer Services': ['Consumer & Marketplace'],
+  'ConsumerTech': ['Consumer & Marketplace'],
+  'Foodtech': ['Consumer & Marketplace'],
+  'Media, Entertainment & Gaming': ['Consumer & Marketplace'],
+  'ClimateTech': ['Climate & Energy'],
+  'EV & Mobility': ['Climate & Energy', 'Logistics & Mobility'],
+  'AgriTech': ['Climate & Energy'],
+  'DeepTech': ['Hardware & Deep Tech'],
+  'B2B Manufacturing': ['Hardware & Deep Tech'],
+  'Logistics': ['Logistics & Mobility'],
+  'Real Estate': ['PropTech & Real Estate'],
+};
+
+function sectorsFromBlumeTags(tags) {
+  const set = new Set();
+  for (const tag of tags) for (const sector of BLUME_TAG_SECTORS[tag] || []) set.add(sector);
+  return SECTOR_ORDER.filter((sector) => set.has(sector)).slice(0, 4);
+}
+
+const WEBSITE_HOST_DENYLIST = /(^|\.)(google\.com|apple\.com|linkedin\.com|facebook\.com|instagram\.com|twitter\.com|x\.com|youtube\.com|blume\.vc)$/i;
+
+/** Parse the Blume /startups listing into cards: slug, description, meta fields. */
+function parseBlumeListing(html) {
+  const starts = [...html.matchAll(/<div\s+id="([a-z0-9-]+)"/g)].filter((m) => !m[1].startsWith('filter-') && m[1] !== 'navigation');
+  const seen = new Set();
+  const cards = [];
+  for (let i = 0; i < starts.length; i++) {
+    const slug = starts[i][1];
+    if (seen.has(slug)) continue;
+    seen.add(slug);
+    const from = starts[i].index;
+    const to = i + 1 < starts.length ? starts[i + 1].index : Math.min(html.length, from + 12000);
+    let chunk = html.slice(from, to);
+    const liEnd = chunk.indexOf('</li>');
+    if (liEnd > 0) chunk = chunk.slice(0, liEnd);
+    const descMatch = chunk.match(/<div[^>]*class="[^"]*richtext[^"]*"[^>]*>([\s\S]*?)<\/div>/i);
+    const description = descMatch ? oneLine(stripHtml(descMatch[1])) : '';
+    const fields = {};
+    for (const m of chunk.matchAll(/<dt[^>]*>([\s\S]*?)<\/dt>\s*<dd[^>]*>([\s\S]*?)<\/dd>/gi)) {
+      const key = oneLine(stripHtml(m[1])).toLowerCase();
+      if (key) fields[key] = oneLine(stripHtml(m[2]));
+    }
+    cards.push({ slug, description, fields });
+  }
+  return cards;
+}
+
+function parseBlumeLocation(rawLocations) {
+  const parts = String(rawLocations || '').split(';').map((s) => s.trim()).filter(Boolean);
+  const india = parts.find((p) => /^India\b/i.test(p));
+  if (!india) return null;
+  const rest = india.replace(/^India\s*,?\s*/i, '').trim();
+  const city = rest ? normalizeCityName(rest) : null;
+  return { city, state: city ? CITY_TO_STATE[city.toLowerCase()] || null : null, locationRaw: india };
+}
+
+/** Parse a Blume company page: title, website link, founders (with public LinkedIn), sector tags. */
+function parseBlumeCompanyPage(html) {
+  const title = oneLine(stripHtml((html.match(/<title[^>]*>([\s\S]*?)<\/title>/i) || [])[1] || '')).replace(/\s*-\s*Blume\s*$/i, '');
+  const webAnchor = html.match(/<a[^>]+href="([^"]+)"[^>]*>(?:(?!<\/a>)[\s\S])*?<span[^>]*>\s*Website\s*<\/span>/i);
+  const website = webAnchor ? decodeEntities(webAnchor[1]).trim() : null;
+  const headingMatch = html.match(/<h2[^>]*>\s*(Founders?|Co-?Founders?)\s*<\/h2>/i);
+  const founders = [];
+  let heading = null;
+  if (headingMatch) {
+    heading = oneLine(stripHtml(headingMatch[1]));
+    const after = html.slice(headingMatch.index + headingMatch[0].length);
+    const ul = after.match(/<ul[^>]*>([\s\S]*?)<\/ul>/i);
+    if (ul) {
+      for (const li of ul[1].matchAll(/<li[^>]*>([\s\S]*?)<\/li>/gi)) {
+        const a = li[1].match(/<a[^>]+href="([^"]+)"[^>]*>([\s\S]*?)<\/a>/i);
+        const name = oneLine(stripHtml(a ? a[2] : li[1]));
+        if (!name) continue;
+        const href = a ? decodeEntities(a[1]).trim() : null;
+        founders.push({ name, linkedinUrl: href && /linkedin\.com\/in\//i.test(href) ? href : null });
+      }
+    }
+  }
+  const sectorTags = [...new Set([...html.matchAll(/href="https:\/\/blume\.vc\/sectors\/[^"]+"[^>]*>([\s\S]*?)<\/a>/gi)].map((m) => oneLine(stripHtml(m[1]))).filter(Boolean))];
+  const categoryTags = [...new Set([...html.matchAll(/href="https:\/\/blume\.vc\/startups\/(?:model|stage|fund):[^"]+"[^>]*>([\s\S]*?)<\/a>/gi)].map((m) => oneLine(stripHtml(m[1]))).filter(Boolean))];
+  return { title, website, founders, heading, sectorTags, categoryTags };
+}
+
+const SITE_CACHE_FILE = path.join(CACHE_DIR, 'site-checks.json');
+let siteCache = null;
+
+async function loadSiteCache() {
+  if (!siteCache) {
+    try {
+      siteCache = JSON.parse(await fs.readFile(SITE_CACHE_FILE, 'utf8'));
+    } catch {
+      siteCache = {};
+    }
+  }
+  return siteCache;
+}
+
+async function isSiteAlive(url) {
+  const cache = await loadSiteCache();
+  if (!REFRESH && cache[url] && typeof cache[url].alive === 'boolean') return cache[url];
+  let entry;
+  try {
+    const res = await fetch(url, {
+      redirect: 'follow',
+      signal: AbortSignal.timeout(9000),
+      headers: { 'user-agent': UA, accept: 'text/html,application/xhtml+xml,*/*;q=0.8' },
+    });
+    const status = res.status;
+    const alive = status >= 200 && status < 500 && status !== 404 && status !== 410;
+    try {
+      await res.body?.cancel();
+    } catch {
+      /* ignore */
+    }
+    entry = { alive, status, checkedAt: TODAY };
+  } catch (err) {
+    entry = { alive: false, status: null, error: String(err.message || err).slice(0, 120), checkedAt: TODAY };
+  }
+  cache[url] = entry;
+  return entry;
+}
+
+async function saveSiteCache() {
+  if (!siteCache) return;
+  await fs.mkdir(path.dirname(SITE_CACHE_FILE), { recursive: true });
+  await fs.writeFile(SITE_CACHE_FILE, JSON.stringify(siteCache, null, 2), 'utf8');
+}
+
+async function mapWithConcurrency(items, limit, fn) {
+  const results = new Array(items.length);
+  let next = 0;
+  async function worker() {
+    while (next < items.length) {
+      const index = next++;
+      results[index] = await fn(items[index], index);
+    }
+  }
+  await Promise.all(Array.from({ length: Math.min(limit, items.length) }, worker));
+  return results;
+}
+
+async function buildBlumeRows() {
+  console.log('Fetching Blume Ventures public portfolio…');
+  const { text: listingHtml } = await fetchCached('https://blume.vc/startups', { key: 'blume/startups.html', timeoutMs: 45000 });
+  const cards = parseBlumeListing(listingHtml);
+  const activeIndia = cards.filter((c) => /^active$/i.test(c.fields['investment status'] || '') && parseBlumeLocation(c.fields['locations'] || ''));
+  console.log(`  Blume active India candidates: ${activeIndia.length}`);
+  const dropped = [];
+  const prepared = [];
+
+  for (const card of activeIndia) {
+    const pageUrl = `https://blume.vc/${card.slug}`;
+    let html;
+    try {
+      ({ text: html } = await fetchCached(pageUrl, { key: `blume/companies/${card.slug}.html`, delayMs: 1100, retries: 4, timeoutMs: 30000 }));
+    } catch (err) {
+      dropped.push({ slug: card.slug, reason: `company page fetch failed: ${err.message}` });
+      continue;
+    }
+    if (/Access denied|Just a moment/i.test(html.slice(0, 3000))) {
+      dropped.push({ slug: card.slug, reason: 'company page returned a bot challenge' });
+      continue;
+    }
+    const detail = parseBlumeCompanyPage(html);
+    if (!card.description) {
+      dropped.push({ slug: card.slug, name: detail.title || card.slug, reason: 'no description on listing' });
+      continue;
+    }
+    if (!detail.founders.length) {
+      dropped.push({ slug: card.slug, name: detail.title || card.slug, reason: 'no founders listed on company page' });
+      continue;
+    }
+    if (!detail.website) {
+      dropped.push({ slug: card.slug, name: detail.title || card.slug, reason: 'no company website link' });
+      continue;
+    }
+    const parsedSite = parseUrl(detail.website);
+    if (!parsedSite.website || !parsedSite.domain || !/^https?:\/\//i.test(detail.website) || WEBSITE_HOST_DENYLIST.test(parsedSite.domain)) {
+      dropped.push({ slug: card.slug, name: detail.title || card.slug, reason: `website is not a company site (${detail.website})` });
+      continue;
+    }
+    prepared.push({ card, detail, pageUrl, website: parsedSite.website, domain: parsedSite.domain, loc: parseBlumeLocation(card.fields['locations'] || '') });
+  }
+
+  // A company marked "Active" by an investor can still have gone dark; require its website to respond.
+  const aliveFlags = await mapWithConcurrency(prepared, 4, (item) => isSiteAlive(item.website));
+  await saveSiteCache();
+
+  const startups = [];
+  const founders = [];
+  const seenFounderIds = new Set();
+  for (let i = 0; i < prepared.length; i++) {
+    const item = prepared[i];
+    if (!aliveFlags[i].alive) {
+      dropped.push({ slug: item.card.slug, name: item.detail.title || item.card.slug, reason: `website unreachable (${aliveFlags[i].status ?? aliveFlags[i].error})` });
+      continue;
+    }
+    const { card, detail, pageUrl, website, domain, loc } = item;
+    const name = detail.title || card.slug;
+    const description = card.description;
+    const partneredYear = Number(card.fields['partnered in']) || null;
+    const ownTags = [...detail.sectorTags, ...detail.categoryTags];
+    let sectors = sectorsFromBlumeTags(ownTags);
+    if (!sectors.length) {
+      sectors = inferSectors({ text: [description, name].join(' | '), industry: '' }).filter((sector) => sector !== 'Other');
+    }
+    if (!sectors.length) {
+      dropped.push({ slug: card.slug, name, reason: 'could not classify sector from public description' });
+      continue;
+    }
+    const startupId = `blume-${card.slug}`;
+    const signals = ['Blume Ventures-backed'];
+    if (partneredYear && partneredYear >= 2023) signals.push('Recently funded (2023+)');
+    startups.push({
+      id: startupId,
+      slug: startupId,
+      name,
+      website,
+      domain,
+      oneLiner: truncateAtSentence(description, 150),
+      description,
+      sectors,
+      tags: [...new Set(ownTags)].slice(0, 10),
+      industry: sectors[0] || null,
+      city: loc.city,
+      state: loc.state,
+      country: 'India',
+      locationRaw: loc.locationRaw,
+      remoteFriendly: false,
+      accelerator: 'Blume Ventures',
+      batch: 'Blume Ventures',
+      batchYear: partneredYear,
+      stage: null,
+      teamSize: null,
+      isHiring: null,
+      topCompany: false,
+      signals,
+      curationNote: ['Blume Ventures', partneredYear ? `partnered ${partneredYear}` : null, loc.city].filter(Boolean).join(' · '),
+      source: {
+        name: 'Blume Ventures public portfolio',
+        url: pageUrl,
+        indexUrl: 'https://blume.vc/startups',
+        fetchedAt: TODAY,
+      },
+    });
+    for (const f of detail.founders) {
+      let founderId = `${startupId}--${slugify(f.name)}`;
+      let n = 2;
+      while (seenFounderIds.has(founderId)) founderId = `${startupId}--${slugify(f.name)}-${n++}`;
+      seenFounderIds.add(founderId);
+      const role = detail.heading && /co-?founder/i.test(detail.heading) ? 'Co-founder' : 'Founder';
+      founders.push({
+        id: founderId,
+        startupId,
+        name: f.name,
+        firstName: firstNameOf(f.name),
+        role,
+        roleKind: 'Founder',
+        bio: null,
+        linkedinUrl: normalizeLinkedIn(f.linkedinUrl),
+        twitterUrl: null,
+        isActive: true,
+        source: { name: 'Blume Ventures public portfolio', url: pageUrl, fetchedAt: TODAY },
+      });
+    }
+  }
+  console.log(`  Blume rows: ${startups.length} startups, ${founders.length} founders, dropped ${dropped.length}`);
+  return { startups, founders, dropped, candidates: activeIndia.length };
+}
+
+/* ------------------------------------------------------------------ */
 /* Main                                                               */
 /* ------------------------------------------------------------------ */
 
@@ -653,9 +969,13 @@ async function main() {
     console.log('Fetching Antler India public profiles…');
     antler = await buildAntlerRows();
   }
+  let blume = { startups: [], founders: [], dropped: [], candidates: 0 };
+  if (!SKIP_BLUME) {
+    blume = await buildBlumeRows();
+  }
 
-  const startups = [...yc.startups, ...antler.startups].sort((a, b) => a.name.localeCompare(b.name, 'en'));
-  const founders = [...yc.founders, ...antler.founders].sort((a, b) => (a.startupId === b.startupId ? a.name.localeCompare(b.name, 'en') : a.startupId.localeCompare(b.startupId, 'en')));
+  const startups = [...yc.startups, ...antler.startups, ...blume.startups].sort((a, b) => a.name.localeCompare(b.name, 'en'));
+  const founders = [...yc.founders, ...antler.founders, ...blume.founders].sort((a, b) => (a.startupId === b.startupId ? a.name.localeCompare(b.name, 'en') : a.startupId.localeCompare(b.startupId, 'en')));
 
   // Sanity: ids unique, every founder belongs to a startup, every startup has a founder.
   const startupIds = new Set(startups.map((s) => s.id));
@@ -708,6 +1028,12 @@ async function main() {
         config: 'scripts/data/antler-india-2026.json',
         licenseNote: 'Publicly accessible blog profiles; founder names/roles parsed from each post, supplementary attributes recorded in config.',
       },
+      {
+        name: 'Blume Ventures — public portfolio',
+        indexUrl: 'https://blume.vc/startups',
+        companyUrlPattern: 'https://blume.vc/{slug}',
+        licenseNote: 'Publicly listed portfolio companies; active India-located companies with founders and website listed on the company page. Website liveness checked before inclusion.',
+      },
     ],
     selection: {
       yc: {
@@ -718,6 +1044,11 @@ async function main() {
       antler: {
         rule: 'Recent Antler India portfolio companies profiled on the public Antler India blog, with founders named in the profile or config; used as a recency supplement, not scraped at scale',
         dropped: antler.dropped,
+      },
+      blume: {
+        rule: 'Blume Ventures portfolio listing marked Investment Status Active, located in India, with at least one founder and a company website on the blume.vc company page, and a website that responds (2xx-4xx other than 404/410)',
+        candidates: blume.candidates,
+        dropped: blume.dropped,
       },
     },
   };
@@ -736,6 +1067,7 @@ async function main() {
   console.log('  founder bio coverage:', `${meta.counts.foundersWithBio}/${founders.length}`, '| LinkedIn:', `${meta.counts.foundersWithLinkedIn}/${founders.length}`);
   if (yc.dropped.length) console.log('  YC dropped:', yc.dropped.map((d) => `${d.name} (${d.reason})`).join('; '));
   if (antler.dropped.length) console.log('  Antler dropped:', antler.dropped.map((d) => `${d.slug || d.name} (${d.reason})`).join('; '));
+  if (blume.dropped.length) console.log('  Blume dropped:', blume.dropped.map((d) => `${d.slug || d.name} (${d.reason})`).join('; '));
 }
 
 main().catch((err) => {
