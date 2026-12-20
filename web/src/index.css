@@ -1,0 +1,156 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-display: 'Fraunces Variable', 'Fraunces', Georgia, 'Times New Roman', serif;
+  --font-sans: 'DM Sans Variable', 'DM Sans', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  --color-paper: #f6f1e7;
+  --color-paper-2: #fbf8f2;
+  --color-paper-3: #efe8db;
+  --color-ink: #1f1d19;
+  --color-ink-soft: #625b4f;
+  --color-ink-faint: #8e8575;
+  --color-line: #e3dacb;
+  --color-line-strong: #cfc4b0;
+  --color-rust: #c4471f;
+  --color-rust-dark: #a53a17;
+  --color-rust-soft: #f7e3d9;
+  --color-forest: #1e4b3a;
+  --color-forest-soft: #dfeae2;
+  --color-amber: #8a5a12;
+  --color-amber-soft: #f4e6cd;
+  --color-danger: #a8291c;
+  --color-danger-soft: #f8e1dc;
+
+  --shadow-card: 0 1px 0 rgba(31, 29, 25, 0.04), 0 14px 34px -22px rgba(31, 29, 25, 0.28);
+  --shadow-lift: 0 2px 0 rgba(31, 29, 25, 0.04), 0 24px 48px -26px rgba(31, 29, 25, 0.4);
+
+  --animate-rise: rise 0.45s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  --animate-fade: fade 0.25s ease both;
+  --animate-pulse-soft: pulse-soft 1.8s ease-in-out infinite;
+
+  @keyframes rise {
+    from {
+      opacity: 0;
+      transform: translateY(10px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  @keyframes fade {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+  @keyframes pulse-soft {
+    0%,
+    100% {
+      opacity: 0.55;
+    }
+    50% {
+      opacity: 1;
+    }
+  }
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    min-height: 100vh;
+    background-color: var(--color-paper);
+    background-image:
+      radial-gradient(1100px 620px at 88% -12%, rgba(196, 71, 31, 0.085), transparent 62%),
+      radial-gradient(900px 520px at -12% 18%, rgba(30, 75, 58, 0.075), transparent 58%);
+    background-attachment: fixed;
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  ::selection {
+    background: var(--color-rust);
+    color: var(--color-paper-2);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-rust);
+    outline-offset: 3px;
+    border-radius: 6px;
+  }
+
+  button,
+  input,
+  textarea,
+  select {
+    font: inherit;
+  }
+
+  button:not(:disabled),
+  [role='button'],
+  a,
+  select:not(:disabled) {
+    cursor: pointer;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+@layer components {
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-full px-5 py-2.5 text-sm font-semibold leading-none transition duration-200 disabled:cursor-not-allowed disabled:opacity-50;
+  }
+  .btn-primary {
+    @apply bg-rust text-paper-2 shadow-[0_10px_24px_-14px_rgba(196,71,31,0.9)] hover:bg-rust-dark active:translate-y-px;
+  }
+  .btn-secondary {
+    @apply border border-ink/20 bg-paper-2/70 text-ink hover:border-ink/50 hover:bg-paper-2 active:translate-y-px;
+  }
+  .btn-ghost {
+    @apply text-ink-soft hover:bg-ink/[0.05] hover:text-ink;
+  }
+  .btn-danger-ghost {
+    @apply text-danger hover:bg-danger/10;
+  }
+  .card {
+    @apply rounded-2xl border border-line bg-paper-2 shadow-card;
+  }
+  .eyebrow {
+    @apply text-[11px] font-semibold uppercase tracking-[0.2em] text-rust;
+  }
+  .field-label {
+    @apply mb-1.5 block text-[12px] font-semibold uppercase tracking-[0.12em] text-ink-soft;
+  }
+  .field-input {
+    @apply w-full rounded-xl border border-line bg-paper-2 px-3.5 py-2.5 text-[15px] text-ink placeholder:text-ink-faint/80 transition focus:border-rust focus:outline-none focus:ring-2 focus:ring-rust/20;
+  }
+  .field-input-invalid {
+    @apply border-danger/60 focus:border-danger focus:ring-danger/15;
+  }
+  .chip {
+    @apply inline-flex items-center gap-1.5 rounded-full border border-line bg-paper px-3 py-1 text-xs font-medium text-ink-soft;
+  }
+  .nav-link {
+    @apply text-sm text-ink-soft underline decoration-line-strong underline-offset-4 transition hover:text-ink hover:decoration-ink;
+  }
+  .skeleton {
+    @apply animate-pulse-soft rounded-lg bg-ink/[0.07];
+  }
+}
