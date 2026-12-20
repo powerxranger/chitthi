@@ -1,0 +1,8 @@
+# Keep checkpoint diffs readable: GitHub collapses these generated files in PR review.
+api/package-lock.json linguist-generated=true
+web/package-lock.json linguist-generated=true
+data/startups.json linguist-generated=true
+data/founders.json linguist-generated=true
+data/meta.json linguist-generated=true
+data/founder-email-report.json linguist-generated=true
+api/tests/fixtures/sample-cv.pdf binary
