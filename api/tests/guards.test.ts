@@ -2,10 +2,12 @@ import { describe, expect, it } from 'vitest';
 import {
   DAILY_TEST_SEND_LIMIT,
   allowedNextStatuses,
+  canManualStatusChange,
   canSendToday,
   canTransitionStatus,
   checkTestSendRecipient,
   isValidEmail,
+  manualStatusError,
   normalizeHttpUrl,
   normalizeLinkedInUrl,
   statusTransitionError,
@@ -100,6 +102,21 @@ describe('outreach status transitions', () => {
     }
     expect(statusTransitionError('draft', 'replied')).toMatch(/test copy/i);
     expect(statusTransitionError('replied', 'draft')).toMatch(/draft/i);
+  });
+
+  it('never lets a manual edit mark a founder as test sent', () => {
+    expect(canManualStatusChange('draft', 'test_sent')).toBe(false);
+    expect(canManualStatusChange('draft', 'replied')).toBe(false);
+    expect(canManualStatusChange('draft', 'no_reply')).toBe(false);
+    expect(canManualStatusChange('draft', 'draft')).toBe(true);
+    expect(canManualStatusChange('test_sent', 'replied')).toBe(true);
+    expect(canManualStatusChange('test_sent', 'no_reply')).toBe(true);
+    expect(canManualStatusChange('test_sent', 'draft')).toBe(false);
+    expect(canManualStatusChange('replied', 'no_reply')).toBe(true);
+    expect(canManualStatusChange('no_reply', 'replied')).toBe(true);
+    expect(manualStatusError('draft', 'test_sent')).toMatch(/automatically/i);
+    expect(manualStatusError('test_sent', 'replied')).toBeNull();
+    expect(manualStatusError('draft', 'replied')).toMatch(/test copy first/i);
   });
 
   it('treats saving the same status as a no-op', () => {
