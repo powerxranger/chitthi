@@ -1,0 +1,104 @@
+{
+  "generatedAt": "2026-12-20T12:49:25.044Z",
+  "fetchedDate": "2026-12-20",
+  "counts": {
+    "startups": 169,
+    "founders": 318,
+    "bySource": {
+      "Y Combinator public company directory": 156,
+      "Antler India — portfolio company profiles (public blog)": 13
+    },
+    "startupsBySector": {
+      "SaaS & B2B": 90,
+      "Consumer & Marketplace": 64,
+      "AI & ML": 61,
+      "Fintech": 55,
+      "Health & Bio": 23,
+      "Hardware & Deep Tech": 22,
+      "Edtech": 21,
+      "Developer Tools": 18,
+      "Logistics & Mobility": 15,
+      "Climate & Energy": 8,
+      "PropTech & Real Estate": 8
+    },
+    "startupsByCity": {
+      "Bengaluru": 97,
+      "Gurugram": 17,
+      "Not stated": 15,
+      "Hyderabad": 12,
+      "Mumbai": 8,
+      "New Delhi": 8,
+      "Delhi": 5,
+      "Chennai": 2,
+      "Chandigarh": 1,
+      "Kolkata": 1,
+      "Noida": 1,
+      "Raipur": 1,
+      "Surat": 1
+    },
+    "startupsByStage": {
+      "Early": 143,
+      "Growth": 26
+    },
+    "startupsByAccelerator": {
+      "Y Combinator": 156,
+      "Antler India": 13
+    },
+    "foundersWithBio": 251,
+    "foundersWithLinkedIn": 289,
+    "startupsHiring": 44,
+    "startupsWithWebsite": 169
+  },
+  "sources": [
+    {
+      "name": "Y Combinator public company directory (index via yc-oss mirror)",
+      "indexUrl": "https://yc-oss.github.io/api/companies/all.json",
+      "companyUrlPattern": "https://www.ycombinator.com/companies/{slug}",
+      "licenseNote": "Publicly accessible company and founder information; read politely with delay and caching."
+    },
+    {
+      "name": "Antler India — public portfolio company profiles",
+      "indexUrl": "https://india.antler.co/blog",
+      "config": "scripts/data/antler-india-2026.json",
+      "licenseNote": "Publicly accessible blog profiles; founder names/roles parsed from each post, supplementary attributes recorded in config."
+    }
+  ],
+  "selection": {
+    "yc": {
+      "rule": "all_locations contains India AND status is Active AND nonprofit is false AND website present AND at least one active founder is listed on the public YC company page",
+      "excluded": {
+        "totalInIndex": 6423,
+        "indiaLocated": 228,
+        "excludedNotActive": 65,
+        "excludedNonprofit": 2,
+        "excludedNoWebsiteOrSlug": 1
+      },
+      "dropped": [
+        {
+          "name": "ZiffyHomes",
+          "slug": "ziffyhomes",
+          "reason": "no active founders listed"
+        },
+        {
+          "name": "Swadesh",
+          "slug": "swadesh",
+          "reason": "no active founders listed"
+        },
+        {
+          "name": "Betterhalf",
+          "slug": "betterhalf",
+          "reason": "no founder data on page"
+        },
+        {
+          "name": "Kalam Labs",
+          "slug": "kalam-labs",
+          "reason": "no active founders listed"
+        }
+      ]
+    },
+    "antler": {
+      "rule": "Recent Antler India portfolio companies profiled on the public Antler India blog, with founders named in the profile or config; used as a recency supplement, not scraped at scale",
+      "dropped": []
+    }
+  }
+}

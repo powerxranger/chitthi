@@ -1,0 +1,19 @@
+{
+  "name": "chitthi-api",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Chitthi API — matching, grounded email drafts, test-send-only outreach tracking.",
+  "engines": {
+    "node": ">=20.12"
+  },
+  "scripts": {
+    "db:migrate": "node scripts/migrate.mjs",
+    "db:seed": "node scripts/seed.mjs",
+    "db:setup": "node scripts/migrate.mjs && node scripts/seed.mjs"
+  },
+  "dependencies": {
+    "chitthi": "file:..",
+    "pg": "^8.16.3"
+  }
+}

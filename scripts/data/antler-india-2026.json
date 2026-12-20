@@ -1,0 +1,111 @@
+{
+  "sourceName": "Antler India — portfolio company profiles (public blog)",
+  "sourceBase": "https://india.antler.co/blog/",
+  "batch": "Antler India 2026",
+  "batchYear": 2026,
+  "note": "This file records the curated, verified attributes for Antler India portfolio companies profiled on the public Antler India blog. Company narrative, founder names and roles are parsed from each linked post; website, sectors, city and stage are recorded here from the company's own site / the article, because the blog post does not carry them in structured form.",
+  "companies": {
+    "bazaar-now": {
+      "website": "https://bazaarnow.in/",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "sectors": ["Consumer & Marketplace", "Logistics & Mobility"],
+      "stage": "Early"
+    },
+    "green-aero": {
+      "website": "https://www.greenaero.in/",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "sectors": ["Hardware & Deep Tech", "Climate & Energy"],
+      "stage": "Early"
+    },
+    "aspera-industries": {
+      "website": "https://asperaindustries.com/",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "sectors": ["Hardware & Deep Tech"],
+      "stage": "Early"
+    },
+    "armory": {
+      "website": "https://armory.in/",
+      "city": "Gurugram",
+      "state": "Haryana",
+      "sectors": ["Hardware & Deep Tech"],
+      "stage": "Early"
+    },
+    "mandrake-bio": {
+      "website": "https://mandrake.bio/",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "sectors": ["Health & Bio", "AI & ML"],
+      "stage": "Early"
+    },
+    "uncharted-ai": {
+      "website": "https://uncharted-ai.com/",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "sectors": ["Hardware & Deep Tech", "AI & ML"],
+      "stage": "Early"
+    },
+    "navo": {
+      "website": "https://navofashion.in/",
+      "city": null,
+      "state": null,
+      "locationRaw": "India",
+      "sectors": ["Consumer & Marketplace", "SaaS & B2B", "AI & ML"],
+      "stage": "Early"
+    },
+    "dodo-payments": {
+      "website": "https://dodopayments.com/",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "sectors": ["Fintech"],
+      "stage": "Early"
+    },
+    "navana-ai": {
+      "website": "https://navana.ai/",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "sectors": ["AI & ML", "SaaS & B2B"],
+      "stage": "Early"
+    },
+    "houseeazy": {
+      "website": "https://houseeazy.com/",
+      "city": null,
+      "state": null,
+      "locationRaw": "India",
+      "sectors": ["PropTech & Real Estate"],
+      "stage": "Growth"
+    },
+    "freshcon": {
+      "website": "https://freshconindia.com/",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "sectors": ["Consumer & Marketplace"],
+      "stage": "Early"
+    },
+    "dusq": {
+      "website": "https://dusq.com/",
+      "city": null,
+      "state": null,
+      "locationRaw": "India",
+      "sectors": ["Health & Bio", "Hardware & Deep Tech"],
+      "stage": "Early",
+      "founders": [
+        { "name": "Dr. Siddhant Bhargava", "role": "Co-founder & CEO" },
+        { "name": "Shalmali Kadu", "role": "Co-founder" },
+        { "name": "Mitansh Khurana", "role": "Co-founder" }
+      ]
+    },
+    "aina": {
+      "website": "https://aina.com/",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "sectors": ["Hardware & Deep Tech", "AI & ML"],
+      "stage": "Early",
+      "founders": [
+        { "name": "Apoorv Shankar", "role": "Founder" }
+      ]
+    }
+  }
+}
