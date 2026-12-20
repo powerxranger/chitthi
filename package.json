@@ -11,6 +11,9 @@
     "db:migrate": "npm --prefix api run db:migrate",
     "db:seed": "npm --prefix api run db:seed",
     "db:setup": "npm --prefix api run db:setup",
+    "web:dev": "npm --prefix web run dev",
+    "web:build": "npm --prefix web run build",
+    "web:typecheck": "npm --prefix web run typecheck",
     "test": "npm --prefix api test"
   }
 }
