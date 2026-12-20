@@ -1,0 +1,53 @@
+{
+  "generatedAt": "2026-12-20T13:37:25.252Z",
+  "method": {
+    "discovery": "Derive work-email candidates from each founder's public name and company domain using six common patterns; first@ is the primary candidate.",
+    "dns": "MX lookup via Cloudflare DNS-over-HTTPS (https://cloudflare-dns.com/dns-query); a domain must publish an MX record before a candidate is emitted.",
+    "verification": "Mailbox verification is an SMTP RCPT handshake (no message is sent). scripts/founder-emails.mjs supports pingutil (free tier: 300 checks/day) when PINGUTIL_API_KEY is set. Without a key, candidates stay labelled mx_ok / low confidence and are never shown as verified.",
+    "noEmailSent": true
+  },
+  "totals": {
+    "startups": 251,
+    "founders": 488,
+    "domainsChecked": 251,
+    "domainsWithMx": 245,
+    "domainsWithoutMx": 6,
+    "domainsErrored": 0,
+    "mxLookupErrorsThisRun": 0,
+    "foundersWithCandidate": 475,
+    "founderCoveragePct": 97.3,
+    "foundersWithoutDomain": 0,
+    "foundersWithoutUsableName": 0
+  },
+  "candidateStatus": {
+    "mx_ok": 475,
+    "not_found": 13
+  },
+  "candidatePatternPolicy": {
+    "displayedCandidate": "first@ (primary)",
+    "patternsInOrder": [
+      "first@",
+      "first.last@",
+      "firstlast@",
+      "first_last@",
+      "f.last@",
+      "firstl@"
+    ],
+    "note": "The primary shown in the app is a guess; alternate patterns are derivable from the same public name and should be tried when verification rejects it."
+  },
+  "confidenceDistribution": {
+    "low": 475
+  },
+  "verification": {
+    "attempted": 0,
+    "valid": 0,
+    "invalid": 0,
+    "riskyOrUnknown": 0,
+    "skippedReason": "Verification step not requested; candidates are labelled mx_ok (pattern guess)."
+  },
+  "caveats": [
+    "A pattern guess on a domain with MX is a candidate, not a confirmed inbox. Common patterns vary by company; some companies use role addresses or nicknames.",
+    "Verification (SMTP RCPT handshake) can reject role/catch-all behaviour; catch-all domains cannot be confirmed this way alone.",
+    "Nothing in this pipeline sends email. The tool only test-sends to the user's own saved address."
+  ]
+}

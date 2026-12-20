@@ -7,6 +7,7 @@
   "scripts": {
     "data:build": "node scripts/build-dataset.mjs",
     "data:validate": "node scripts/validate-dataset.mjs",
+    "data:emails": "node scripts/founder-emails.mjs",
     "db:migrate": "npm --prefix api run db:migrate",
     "db:seed": "npm --prefix api run db:seed",
     "db:setup": "npm --prefix api run db:setup",

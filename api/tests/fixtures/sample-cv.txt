@@ -1,0 +1,24 @@
+ANANYA IYER
+Bengaluru, India | ananya.iyer@example.com | +91 98765 43210
+github.com/ananya-iyer | linkedin.com/in/ananya-iyer | https://ananya.dev
+
+SUMMARY
+Final-year Computer Science student at BITS Pilani who builds LLM applications for fintech workflows.
+
+EDUCATION
+BITS Pilani — B.Tech in Computer Science | 2023 – 2027 | CGPA: 8.7/10
+Pilani, Rajasthan
+
+EXPERIENCE
+Software Engineering Intern | Finlite | May 2026 – Jul 2026
+• Built a UPI settlement reconciliation dashboard in Python and PostgreSQL, replacing a manual spreadsheet process.
+• Wrote FastAPI endpoints and React views used daily by the finance team.
+
+Teaching Assistant, Data Structures | BITS Pilani | Jan 2026 – May 2026
+• Ran weekly labs and doubt sessions for 40 second-year students.
+
+SKILLS
+Python, TypeScript, React, FastAPI, PostgreSQL, LLMs, RAG, LangChain, Docker, AWS, Tailwind CSS
+
+INTERESTS
+Fintech, Open source, AI agents, Cricket, Design

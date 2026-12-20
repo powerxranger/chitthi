@@ -1,0 +1,68 @@
+{
+  "fullName": "Ananya Iyer",
+  "headline": "Final-year CS student at BITS Pilani · building with LLMs",
+  "email": null,
+  "location": "Bengaluru",
+  "hometown": "Bengaluru",
+  "college": "BITS Pilani",
+  "major": "Computer Science",
+  "graduationYear": 2027,
+  "links": {
+    "github": null,
+    "linkedin": null,
+    "portfolio": null
+  },
+  "experience": [
+    {
+      "company": "Finlite",
+      "role": "Software Engineering Intern",
+      "period": "May 2026 – Jul 2026",
+      "summary": "Built a UPI settlement reconciliation dashboard in Python and PostgreSQL that replaced a manual spreadsheet process."
+    },
+    {
+      "company": "BITS Pilani",
+      "role": "Teaching Assistant, Data Structures",
+      "period": "Jan 2026 – May 2026",
+      "summary": "Ran weekly labs and doubt sessions for 40 second-year students."
+    }
+  ],
+  "skills": [
+    "Python",
+    "TypeScript",
+    "React",
+    "FastAPI",
+    "PostgreSQL",
+    "LLMs",
+    "RAG",
+    "LangChain",
+    "AI agents",
+    "Docker",
+    "AWS",
+    "Tailwind CSS"
+  ],
+  "interests": ["Fintech", "Open source", "AI agents", "Cricket", "Design"],
+  "lookingFor": "Founding engineer or SDE internship at an early-stage Indian startup",
+  "preferredSectors": ["AI & ML", "Fintech", "Developer Tools", "SaaS & B2B"],
+  "preferredCities": ["Bengaluru", "Remote"],
+  "answers": {
+    "whatSpendTimeOn": "Building small LLM tools for Indian fintech workflows, contributing to open-source developer tools, and following cricket."
+  },
+  "factsMeta": {
+    "fullName": "sample",
+    "headline": "sample",
+    "location": "sample",
+    "hometown": "sample",
+    "college": "sample",
+    "major": "sample",
+    "graduationYear": "sample",
+    "experience": "sample",
+    "skills": "sample",
+    "interests": "sample",
+    "lookingFor": "sample",
+    "preferredSectors": "sample",
+    "preferredCities": "sample",
+    "answers": "sample"
+  },
+  "cvFilename": null,
+  "isSample": true
+}

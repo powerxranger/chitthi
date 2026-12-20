@@ -10,10 +10,23 @@
   "scripts": {
     "db:migrate": "node scripts/migrate.mjs",
     "db:seed": "node scripts/seed.mjs",
-    "db:setup": "node scripts/migrate.mjs && node scripts/seed.mjs"
+    "db:setup": "node scripts/migrate.mjs && node scripts/seed.mjs",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc -p tsconfig.build.json",
+    "test": "vitest run",
+    "test:watch": "vitest"
   },
   "dependencies": {
-    "chitthi": "file:..",
-    "pg": "^8.16.3"
+    "mammoth": "^1.13.1",
+    "pg": "^8.16.3",
+    "unpdf": "^3.1.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/pg": "^8.23.1",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
   }
 }
