@@ -11,5 +11,7 @@ Thumbs.db
 screenshots/
 test-results/
 playwright-report/
+.vercel/
+.deploy*
 # Derived founder-email candidates (contain personal-ish work addresses; regenerate with `npm run data:emails`)
 data/founder-emails.json
