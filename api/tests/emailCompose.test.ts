@@ -29,7 +29,7 @@ describe('grounded email drafting', () => {
     expect(email.subject.length).toBeLessThanOrEqual(78);
     expect(email.body.startsWith('Hi Riya,')).toBe(true);
     expect(email.body).toContain('Ananya Iyer');
-    expect(email.body).toContain('final-year CS student at BITS Pilani');
+    expect(email.body).toContain('Final-year CS student at BITS Pilani');
     expect(email.body).toContain('Testco');
     expect(email.body).toContain('AI agents for payments teams');
     expect(email.body).toContain('looking for a founding engineer or SDE internship');
@@ -128,6 +128,83 @@ describe('grounded email drafting', () => {
     // Tone changes wording, not facts.
     expect(warm.body).toContain('Ananya Iyer');
     expect(warm.body).toContain('Testco');
+  });
+
+  it('labels every sign-off link and keeps the headline capitalization', () => {
+    const { profile, founder, startup, match } = setup(
+      {
+        headline: 'Information Technology at Example Institute of Technology · Class of 2026',
+        links: {
+          github: 'https://github.com/example-user',
+          linkedin: 'https://www.linkedin.com/in/example-user',
+          portfolio: 'https://example-user.dev/',
+        },
+      },
+      'Built logistics software at Acme.',
+    );
+    const email = composeEmail({ profile, founder, startup, match, tone: 'concise', variant: 0 });
+    expect(draftProblems(email)).toEqual([]);
+    expect(email.body).toContain('Information Technology at Example Institute of Technology, Class of 2026.');
+    expect(email.body).not.toContain('information Technology');
+    expect(email.body).toContain('GitHub: https://github.com/example-user');
+    expect(email.body).toContain('LinkedIn: https://www.linkedin.com/in/example-user');
+    expect(email.body).toContain('Portfolio: https://example-user.dev/');
+  });
+
+  it('turns startup one-liners into grammatical openings without repeating the startup name', () => {
+    const named = setup(
+      {},
+      'Built logistics software at Acme.',
+      { name: 'Testco', oneLiner: 'Testco is India’s property intelligence platform,…' },
+    );
+    const appositive = composeEmail({ ...named, tone: 'concise', variant: 0 });
+    expect(draftProblems(appositive)).toEqual([]);
+    expect(appositive.body).toContain('Testco — India’s property intelligence platform —');
+    expect(appositive.body).not.toMatch(/Testco — Testco/);
+    expect(appositive.body).not.toContain('…');
+    expect(appositive.grounded.find((fact) => fact.id === 'startup.oneLiner')?.text).toBe('India’s property intelligence platform');
+
+    const verb = setup(
+      {},
+      'Built logistics software at Acme.',
+      { name: 'Testco', oneLiner: 'Testco helps finance teams reconcile payments.' },
+    );
+    const clause = composeEmail({ ...verb, tone: 'concise', variant: 0 });
+    expect(draftProblems(clause)).toEqual([]);
+    expect(clause.body).toContain('Testco, which helps finance teams reconcile payments.');
+    expect(clause.body).not.toContain('Testco — Testco');
+
+    const warm = composeEmail({ ...named, tone: 'warm', variant: 1 });
+    expect(warm.body).toContain('contribute to Testco');
+  });
+
+  it('uses a clean ask and keeps the warm tone grammatical for a graduate profile', () => {
+    const { profile, founder, startup, match } = setup(
+      {
+        fullName: 'Aarav Sharma',
+        headline: 'Information Technology at Example Institute of Technology · Class of 2026',
+        lookingFor: 'SWE and AI Engineer roles',
+        links: {
+          github: 'https://github.com/example-user',
+          linkedin: 'https://www.linkedin.com/in/example-user',
+          portfolio: 'https://example-user.dev/',
+        },
+      },
+      'Built fintech tools at Acme.',
+      { name: 'Testco', oneLiner: 'Testco is India’s property intelligence platform,…' },
+    );
+    const concise = composeEmail({ profile, founder, startup, match, tone: 'concise', variant: 0 });
+    expect(concise.body).toContain('I came across Testco — India’s property intelligence platform — and it stood out');
+    expect(concise.body).toContain('where I could help Testco');
+    const warm = composeEmail({ profile, founder, startup, match, tone: 'warm', variant: 1 });
+    expect(warm.body).toContain('Testco — India’s property intelligence platform — caught my eye');
+    expect(warm.body).toContain('where I could contribute to Testco');
+    for (const body of [concise.body, warm.body]) {
+      expect(body).not.toContain('information Technology');
+      expect(body).not.toContain('…');
+      expect(body).not.toMatch(/Testco — Testco/);
+      expect(body).toContain('Portfolio: https://example-user.dev/');
+    }
   });
 
   it('keeps the subject within limits even with a very long startup name', () => {

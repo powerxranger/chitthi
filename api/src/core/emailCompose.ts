@@ -1,4 +1,4 @@
-import { joinList, lowerFirst, stripTrailingPunctuation, wordCount } from './text.js';
+import { escapeRegExp, joinList, lowerFirst, stripTrailingPunctuation, wordCount } from './text.js';
 import type { FounderMatch } from './matching.js';
 import type { Founder, Profile, Startup, Tone } from './types.js';
 
@@ -99,8 +99,63 @@ function linksLine(profile: Profile): string | null {
   const parts: string[] = [];
   if (links.github) parts.push(`GitHub: ${links.github}`);
   if (links.linkedin) parts.push(`LinkedIn: ${links.linkedin}`);
-  if (links.portfolio) parts.push(links.portfolio);
+  if (links.portfolio) parts.push(`Portfolio: ${links.portfolio}`);
   return parts.length ? parts.join(' · ') : null;
+}
+
+/** Trim display-only CV/dataset artifacts (trailing ellipsis, doubled punctuation) from a one-liner. */
+export function cleanStartupSummary(raw: string): string {
+  return raw
+    .replace(/\s+/g, ' ')
+    .replace(/\s*(?:…|\.{3})\s*$/g, '')
+    .replace(/[,;:\s]+$/g, '')
+    .replace(/[.!?]+$/g, '')
+    .trim();
+}
+
+type StartupLead = { kind: 'appositive' | 'clause'; text: string };
+
+/**
+ * Turn a startup's one-liner into something that reads correctly after "I came across <name>".
+ * Handles "Name is <noun phrase>" ("Landeed is India's…" -> "India's…"), "Name helps/builds…"
+ * ("AppX helps creators…" -> "which helps creators…"), and descriptors that don't start with the name.
+ */
+export function describeStartup(startupName: string, rawOneLiner: string): StartupLead | null {
+  const cleaned = cleanStartupSummary(rawOneLiner || '');
+  if (!cleaned) return null;
+  const nameLead = cleaned.match(new RegExp(`^${escapeRegExp(startupName)}(?:['’]s)?[,:–—-]?\\s+(.+)$`, 'i'));
+  if (!nameLead) return { kind: 'appositive', text: cleaned };
+  let rest = nameLead[1].trim();
+  const copula = rest.match(/^(?:is|are|was|were)\s+(.+)$/i);
+  if (copula) return { kind: 'appositive', text: copula[1].trim() };
+  rest = rest.replace(/^[-–—:]\s*/, '').trim();
+  if (/^(?:helps?|builds?|makes?|offers?|provides?|secures?|manufactures?|creates?|enables?|connects?|develops?|designs?|operates?|runs?|sells?|transforms?|powers?|delivers?|simplifies?|streamlines?|automates?|brings?|gives?|lets?|keeps?|turns?|uses?|works?)\b/i.test(rest)) {
+    return { kind: 'clause', text: rest };
+  }
+  return { kind: 'appositive', text: rest };
+}
+
+function startupOpening(
+  startupName: string,
+  lead: StartupLead | null,
+  mode: { matched: string[]; sector: string | null; variant: number },
+): string {
+  const even = mode.variant % 2 === 0;
+  const matched = mode.matched.length > 0 ? joinList(mode.matched) : null;
+  if (!lead) {
+    if (matched) return even ? `I came across ${startupName}, and it stood out: my work with ${matched} sits close to that problem.` : `${startupName} caught my eye because it overlaps with what I've been building with ${matched}.`;
+    if (mode.sector) return even ? `I came across ${startupName}, and it stood out: ${mode.sector} is exactly the space I want to build in.` : `${startupName} caught my eye because ${mode.sector} is the space I want to build in.`;
+    return even ? `I came across ${startupName} and wanted to reach out.` : `${startupName} caught my eye, and I wanted to reach out.`;
+  }
+  if (lead.kind === 'clause') {
+    if (matched) return even ? `I came across ${startupName}, which ${lead.text}. It stood out because my work with ${matched} sits close to that problem.` : `${startupName}, which ${lead.text}, caught my eye because it overlaps with what I've been building with ${matched}.`;
+    if (mode.sector) return even ? `I came across ${startupName}, which ${lead.text}. It stood out because ${mode.sector} is exactly the space I want to build in.` : `${startupName}, which ${lead.text}, caught my eye because ${mode.sector} is the space I want to build in.`;
+    return even ? `I came across ${startupName}, which ${lead.text}. It seemed worth reaching out.` : `${startupName}, which ${lead.text}, caught my eye, and I wanted to reach out.`;
+  }
+  // Appositive descriptor: "Name — noun phrase — ..."
+  if (matched) return even ? `I came across ${startupName} — ${lead.text} — and it stood out: my work with ${matched} sits close to that problem.` : `${startupName} — ${lead.text} — caught my eye because it overlaps with what I've been building with ${matched}.`;
+  if (mode.sector) return even ? `I came across ${startupName} — ${lead.text} — and it stood out: ${mode.sector} is exactly the space I want to build in.` : `${startupName} — ${lead.text} — caught my eye because ${mode.sector} is the space I want to build in.`;
+  return even ? `I came across ${startupName} — ${lead.text} — and wanted to reach out.` : `${startupName} — ${lead.text} — caught my eye, and I wanted to reach out.`;
 }
 
 /**
@@ -127,9 +182,10 @@ export function composeEmail(input: ComposeInput): ComposedEmail {
   const fullName = fact('profile.fullName', profile.fullName, 'profile', 'fullName');
   const firstName = founder.firstName || founder.name.split(/\s+/)[0];
   const startupName = fact('startup.name', startup.name, 'startup', 'name');
-  const oneLiner = stripTrailingPunctuation(fact('startup.oneLiner', startup.oneLiner, 'startup', 'oneLiner'));
+  const startupLead = describeStartup(startupName, startup.oneLiner || '');
+  if (startupLead) fact('startup.oneLiner', startupLead.text, 'startup', 'oneLiner');
   const headlineRaw = profile.headline?.trim() || headlineFromProfile(profile);
-  const headlineInline = headlineRaw ? lowerFirst(emailify(headlineRaw)) : '';
+  const headlineInline = headlineRaw ? emailify(headlineRaw) : '';
   const headline = headlineInline
     ? fact(profile.headline?.trim() ? 'profile.headline' : 'profile.headlineDerived', headlineInline, 'profile', profile.headline?.trim() ? 'headline' : 'college/major/graduationYear')
     : '';
@@ -156,16 +212,12 @@ export function composeEmail(input: ComposeInput): ComposedEmail {
   }
   let whyThem: string;
   if (domainReason && matchedForEmail.length > 0) {
-    if (variant % 2 === 0) {
-      whyThem = `I came across ${startupName} — ${oneLiner} — and it stood out: my work with ${joinList(matchedForEmail)} sits close to that problem.`;
-    } else {
-      whyThem = `${startupName}'s work — ${oneLiner} — caught my eye because it overlaps with what I've been building with ${joinList(matchedForEmail)}.`;
-    }
+    whyThem = startupOpening(startupName, startupLead, { matched: matchedForEmail, sector: null, variant });
   } else if (sectorReason?.evidence[0]) {
     fact('profile.preferredSector', sectorReason.evidence[0], 'profile', 'preferredSectors');
-    whyThem = `I came across ${startupName} — ${oneLiner} — and it stood out: ${sectorReason.evidence[0]} is exactly the space I want to build in.`;
+    whyThem = startupOpening(startupName, startupLead, { matched: [], sector: sectorReason.evidence[0], variant });
   } else {
-    whyThem = `I came across ${startupName} — ${oneLiner} — and wanted to reach out.`;
+    whyThem = startupOpening(startupName, startupLead, { matched: [], sector: null, variant });
   }
   paragraphs.push(`${greeting}\n${intro} ${whyThem}`);
 
@@ -225,16 +277,13 @@ export function composeEmail(input: ComposeInput): ComposedEmail {
   const lookingFor = profile.lookingFor?.trim()
     ? fact('profile.lookingFor', stripTrailingPunctuation(profile.lookingFor.trim()), 'profile', 'lookingFor')
     : '';
-  let ask: string;
-  if (warm) {
-    ask = lookingFor
-      ? `I'm looking for ${lowerFirst(lookingFor)}. Would you be open to a 15-minute call next week to talk about where I could help at ${startupName}? If someone else on the team is the right person, I'd appreciate a pointer.`
-      : `I'd love to hear whether ${startupName} is open to a conversation about where I could contribute. If someone else on the team is the right person, I'd appreciate a pointer.`;
-  } else if (lookingFor) {
-    ask = `I'm looking for ${lowerFirst(lookingFor)}. Would you be open to a 15-minute call next week to talk about where I could help ${startupName}?`;
-  } else {
-    ask = `Would you be open to a short call next week to talk about where I could help ${startupName}?`;
-  }
+  const ask = warm
+    ? (lookingFor
+      ? `I'm looking for ${lowerFirst(lookingFor)}. Would you be open to a 15-minute call next week to talk about where I could contribute to ${startupName}? If someone else on the team is the right person, I'd appreciate a pointer.`
+      : `I'd love to hear whether ${startupName} is open to a conversation about where I could contribute. If someone else on the team is the right person, I'd appreciate a pointer.`)
+    : (lookingFor
+      ? `I'm looking for ${lowerFirst(lookingFor)}. Would you be open to a 15-minute call next week to talk about where I could help ${startupName}?`
+      : `Would you be open to a short call next week to talk about where I could help ${startupName}?`);
   paragraphs.push(ask);
 
   const links = linksLine(profile);

@@ -1,5 +1,5 @@
 import type { Config } from './config.js';
-import { draftProblems, maxBodyWords, type ComposedEmail } from './core/emailCompose.js';
+import { cleanStartupSummary, draftProblems, maxBodyWords, type ComposedEmail } from './core/emailCompose.js';
 import type { FounderMatch } from './core/matching.js';
 import { escapeRegExp, wordCount } from './core/text.js';
 import type { Founder, Profile, Startup, Tone } from './core/types.js';
@@ -112,10 +112,15 @@ export function validatePolished(candidate: unknown, request: PolishRequest): Po
     if (!knownDigits.has(digits)) return null;
   }
 
-  // New links are not allowed; keep only links the template already contained.
-  const templateUrls = new Set((request.draft.body.match(/https?:\/\/\S+/g) || []).map((url) => url.replace(/[).,;]+$/, '')));
-  for (const url of body.match(/https?:\/\/[^\s]+/g) || []) {
-    if (!templateUrls.has(url.replace(/[).,;]+$/, ''))) return null;
+  // Links are kept exactly as the template had them: no new URLs, no dropped URLs, labels intact.
+  const cleanUrl = (url: string) => url.replace(/[).,;]+$/, '');
+  const templateUrls = new Set((request.draft.body.match(/https?:\/\/\S+/g) || []).map(cleanUrl));
+  const polishedUrls = new Set((body.match(/https?:\/\/\S+/g) || []).map(cleanUrl));
+  for (const url of [...templateUrls, ...polishedUrls]) {
+    if (!templateUrls.has(url) || !polishedUrls.has(url)) return null;
+  }
+  for (const label of ['GitHub:', 'LinkedIn:', 'Portfolio:']) {
+    if (request.draft.body.includes(label) && !body.includes(label)) return null;
   }
 
   return { subject, body };
@@ -141,7 +146,7 @@ function buildAllowedFacts(request: PolishRequest): Record<string, unknown> {
     founder: { name: founder.name, firstName: founder.firstName, role: founder.role, bio: founder.bio || null },
     startup: {
       name: startup.name,
-      oneLiner: startup.oneLiner,
+      oneLiner: cleanStartupSummary(startup.oneLiner),
       sectors: startup.sectors,
       city: startup.city || null,
       batch: startup.batch || null,
@@ -153,72 +158,77 @@ function buildAllowedFacts(request: PolishRequest): Record<string, unknown> {
 }
 
 const SYSTEM_PROMPT = `You are an editor polishing a short cold outreach email written by a student or early-career builder to a startup founder in India.
-Rewrite the draft so it reads naturally and warmly, keeping the writer's voice. Hard rules:
+Rewrite the draft so it reads naturally, warmly and confidently, keeping the writer's voice. Sound like a real person writing one specific founder, not a template: short sentences, natural contractions, no corporate filler, no repeated startup name, no stacked em-dashes, no exclamation marks.
+Hard rules:
 - Use ONLY facts present in the supplied JSON (profile, founder, startup, matchReasons, draftToPolish). Never invent or imply an employer, school, mutual connection, shared interest, metric, number, achievement or link that is not in the JSON.
-- Do not add any new numbers or links.
+- Do not add any new numbers or links, and do not drop existing links.
+- Keep the sign-off exactly as supplied in draftToPolish, including the "Best," line, the writer's full name, and all links with their labels: "GitHub: ...", "LinkedIn: ...", "Portfolio: ...". Keep them plain text.
 - Keep the greeting as "Hi <firstName>," or "Hello <firstName>," on its own line.
+- Keep the writer's name, degree/headline wording, founder first name and startup name spelled correctly (keep the original capitalization of proper nouns like "Information Technology").
 - Keep it plain text: no markdown, no placeholders, no bullet points, no subject line inside the body.
-- Keep the body between 65 and the tone's word budget (concise: 110 words, warm: 135 words).
-- Keep the subject on one line, at most 78 characters, and keep the founder and company names spelled correctly.
+- Keep the body (including greeting and sign-off) between 65 and the tone's word budget (concise: 110 words, warm: 135 words).
+- Keep the subject on one line, at most 78 characters, specific and natural.
 - Return ONLY valid JSON: {"subject": "...", "body": "..."}`;
 
-/** DeepSeek-backed polisher. Returns null (fallback to template) when no key is configured or anything fails. */
+/** DeepSeek-backed polisher. Returns null (fallback to template) when no key is configured or both attempts fail. */
 export function createDeepSeekPolisher(config: Config, fetchImpl: typeof fetch = fetch): Polisher {
   const apiKey = config.deepseekApiKey;
   if (!apiKey) return async () => null;
   return async (request) => {
-    try {
-      const payload = buildAllowedFacts(request);
-      const res = await fetchImpl(`${config.deepseekBaseUrl}/chat/completions`, {
-        method: 'POST',
-        headers: { authorization: `Bearer ${apiKey}`, 'content-type': 'application/json' },
-        body: JSON.stringify({
-          model: config.deepseekModel,
-          temperature: 0.5,
-          max_tokens: 800,
-          // Short rewrite task: skip V4.1 Flash's default thinking mode so JSON is fast, cheap and never truncated.
-          thinking: { type: 'disabled' },
-          response_format: { type: 'json_object' },
-          messages: [
-            { role: 'system', content: SYSTEM_PROMPT },
-            { role: 'user', content: JSON.stringify(payload) },
-          ],
-        }),
-        signal: AbortSignal.timeout(15_000),
-      });
-      if (!res.ok) {
-        console.warn(`[polish] DeepSeek HTTP ${res.status}; using template draft.`);
-        return null;
-      }
-      const json = (await res.json()) as {
-        choices?: { message?: { content?: string } }[];
-        usage?: {
-          prompt_tokens?: number;
-          completion_tokens?: number;
-          total_tokens?: number;
-          prompt_cache_hit_tokens?: number;
-          prompt_cache_miss_tokens?: number;
-        };
-      };
-      const content = json.choices?.[0]?.message?.content;
-      if (typeof content !== 'string' || !content.trim()) return null;
-      let parsed: unknown;
+    const payload = buildAllowedFacts(request);
+    for (let attempt = 0; attempt < 2; attempt += 1) {
       try {
-        parsed = JSON.parse(content);
-      } catch {
-        console.warn('[polish] DeepSeek returned non-JSON; using template draft.');
-        return null;
+        const res = await fetchImpl(`${config.deepseekBaseUrl}/chat/completions`, {
+          method: 'POST',
+          headers: { authorization: `Bearer ${apiKey}`, 'content-type': 'application/json' },
+          body: JSON.stringify({
+            model: config.deepseekModel,
+            temperature: attempt === 0 ? 0.5 : 0.25,
+            max_tokens: 800,
+            // Short rewrite task: skip V4.1 Flash's default thinking mode so JSON is fast, cheap and never truncated.
+            thinking: { type: 'disabled' },
+            response_format: { type: 'json_object' },
+            messages: [
+              { role: 'system', content: SYSTEM_PROMPT },
+              { role: 'user', content: JSON.stringify(payload) },
+            ],
+          }),
+          signal: AbortSignal.timeout(15_000),
+        });
+        if (!res.ok) {
+          console.warn(`[polish] DeepSeek HTTP ${res.status} (attempt ${attempt + 1}); ${attempt === 0 ? 'retrying' : 'using template draft'}.`);
+          continue;
+        }
+        const json = (await res.json()) as {
+          choices?: { message?: { content?: string } }[];
+          usage?: {
+            prompt_tokens?: number;
+            completion_tokens?: number;
+            total_tokens?: number;
+            prompt_cache_hit_tokens?: number;
+            prompt_cache_miss_tokens?: number;
+          };
+        };
+        const content = json.choices?.[0]?.message?.content;
+        if (typeof content !== 'string' || !content.trim()) continue;
+        let parsed: unknown;
+        try {
+          parsed = JSON.parse(content);
+        } catch {
+          console.warn(`[polish] DeepSeek returned non-JSON (attempt ${attempt + 1}); ${attempt === 0 ? 'retrying' : 'using template draft'}.`);
+          continue;
+        }
+        const valid = validatePolished(parsed, request);
+        if (!valid) {
+          console.warn(`[polish] DeepSeek draft failed grounding checks (attempt ${attempt + 1}); ${attempt === 0 ? 'retrying' : 'using template draft'}.`);
+          continue;
+        }
+        const usage = sanitizeUsage(json.usage);
+        return usage ? { ...valid, usage } : valid;
+      } catch (err) {
+        console.warn(`[polish] DeepSeek failed (${(err as Error).message}) on attempt ${attempt + 1}.`);
       }
-      const valid = validatePolished(parsed, request);
-      if (!valid) {
-        console.warn('[polish] DeepSeek draft failed grounding checks; using template draft.');
-        return null;
-      }
-      const usage = sanitizeUsage(json.usage);
-      return usage ? { ...valid, usage } : valid;
-    } catch (err) {
-      console.warn(`[polish] DeepSeek failed (${(err as Error).message}); using template draft.`);
-      return null;
     }
+    return null;
   };
 }
