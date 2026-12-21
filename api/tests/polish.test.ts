@@ -113,6 +113,7 @@ describe('DeepSeek polisher adapter', () => {
     expect(headers.authorization).toBe('Bearer test-key-123');
     const sent = JSON.parse(String(calls[0].init.body));
     expect(sent.model).toBe('deepseek-flash');
+    expect(sent.thinking).toEqual({ type: 'disabled' });
     expect(sent.response_format).toEqual({ type: 'json_object' });
     expect(sent.messages[0].role).toBe('system');
     expect(sent.messages[0].content).toMatch(/Use ONLY facts/i);

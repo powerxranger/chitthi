@@ -157,6 +157,8 @@ export function createDeepSeekPolisher(config: Config, fetchImpl: typeof fetch =
           model: config.deepseekModel,
           temperature: 0.5,
           max_tokens: 800,
+          // Short rewrite task: skip V4.1 Flash's default thinking mode so JSON is fast, cheap and never truncated.
+          thinking: { type: 'disabled' },
           response_format: { type: 'json_object' },
           messages: [
             { role: 'system', content: SYSTEM_PROMPT },
