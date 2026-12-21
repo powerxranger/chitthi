@@ -6,3 +6,4 @@ data/founders.json linguist-generated=true
 data/meta.json linguist-generated=true
 data/founder-email-report.json linguist-generated=true
 api/tests/fixtures/sample-cv.pdf binary
+api/tests/fixtures/generic-cv.pdf binary

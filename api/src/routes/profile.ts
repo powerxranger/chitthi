@@ -1,6 +1,6 @@
 import type { FastifyInstance } from 'fastify';
 import type { AppContext } from '../context.js';
-import { CvError, extractCvText, parseCv, profilePatchFromCv } from '../core/cv.js';
+import { CvError, extractCvLinks, extractCvText, parseCv, profilePatchFromCv } from '../core/cv.js';
 import { deleteSessionDraftsAndOutreach, getProfile, logEvent, saveProfile } from '../db.js';
 import { ApiError } from '../errors.js';
 import { requireSession } from '../session.js';
@@ -41,8 +41,10 @@ export function registerProfileRoutes(app: FastifyInstance, ctx: AppContext) {
       isSample: existing?.isSample ?? false,
       cvFilename: existing?.cvFilename ?? null,
     });
+    // Saving facts that came from an uploaded CV means this is the user's own profile, not the sample persona.
+    const usedCvFacts = Object.values(profile.factsMeta ?? {}).includes('cv');
     const saved = await saveProfile(ctx.pool, sessionId, profile, {
-      isSample: profile.isSample ?? false,
+      isSample: Boolean(existing?.isSample) && !usedCvFacts,
       cvFilename: profile.cvFilename ?? null,
     });
     await logEvent(ctx.pool, sessionId, 'profile.updated');
@@ -78,7 +80,8 @@ export function registerProfileRoutes(app: FastifyInstance, ctx: AppContext) {
     if (truncated) throw new ApiError(413, 'cv_too_large', 'That file is larger than 5 MB. Upload a shorter CV or add your profile manually.');
     try {
       const text = await extractCvText(filename, buffer);
-      const parsed = parseCv(text);
+      const links = await extractCvLinks(filename, buffer);
+      const parsed = parseCv(text, links);
       const { patch, facts } = profilePatchFromCv(parsed);
       await logEvent(ctx.pool, sessionId, 'cv.parsed', { filename, facts });
       return { filename, patch, facts };

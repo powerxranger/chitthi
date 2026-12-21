@@ -58,7 +58,7 @@ const experienceSchema = z.object({
   company: z.string({ message: 'Add the company or organisation.' }).trim().min(1, { message: 'Add the company or organisation.' }).max(80, { message: 'Keep the company name under 80 characters.' }),
   role: z.string({ message: 'Add your role.' }).trim().min(1, { message: 'Add your role.' }).max(80, { message: 'Keep the role under 80 characters.' }),
   period: optionalText(60),
-  summary: optionalText(400),
+  summary: optionalText(1200),
 });
 
 const answersSchema = z.object({

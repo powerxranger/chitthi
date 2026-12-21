@@ -128,16 +128,12 @@ const FACT_FIELD_MAP: Record<string, keyof FormState> = {
   links: 'links',
 };
 
-/** Merge CV-extracted facts into the editable form; fields the CV didn't mention are left untouched. */
-export function applyCvPatch(form: FormState, patch: Partial<Profile>, facts: string[]): FormState {
-  const next: FormState = {
-    ...form,
-    links: { ...form.links },
-    experience: [...form.experience],
-    skills: [...form.skills],
-    interests: [...form.interests],
-    factsMeta: { ...form.factsMeta },
-  };
+/**
+ * Apply CV facts to the form. Uploading a CV replaces the whole profile draft with what the CV says
+ * (clearing sample/previous values the CV doesn't mention) so stale fields never leak into a new profile.
+ */
+export function applyCvPatch(patch: Partial<Profile>, facts: string[]): FormState {
+  const next = emptyForm();
   if (patch.fullName) next.fullName = patch.fullName;
   if (patch.headline) next.headline = patch.headline;
   if (patch.email) next.email = patch.email;

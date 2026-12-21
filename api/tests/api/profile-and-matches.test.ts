@@ -71,6 +71,28 @@ describe('background profile, CV upload and persistence', () => {
     expect(again.json().profile.isSample).toBe(true);
   });
 
+  it('clears the sample flag when saving facts parsed from the user\u2019s own CV', async () => {
+    const sessionId = newSessionId();
+    await app.inject({ method: 'POST', url: '/api/profile/sample', headers: auth(sessionId) });
+    const payload = baseProfile({
+      fullName: 'Aarav Sharma',
+      email: 'aarav@example.com',
+      headline: 'Information Technology at Example Institute of Technology · Class of 2026',
+      location: 'Pune',
+      college: 'Example Institute of Technology',
+      major: 'Information Technology',
+      graduationYear: 2026,
+      links: { github: 'github.com/example-user', linkedin: 'linkedin.com/in/aarav-sharma', portfolio: 'https://aarav.example.app' },
+      factsMeta: { fullName: 'cv', skills: 'cv', experience: 'cv', links: 'cv' },
+    });
+    const saved = await app.inject({ method: 'PUT', url: '/api/profile', headers: auth(sessionId), payload });
+    expect(saved.statusCode).toBe(200);
+    const profile = saved.json().profile;
+    expect(profile.fullName).toBe('Aarav Sharma');
+    expect(profile.isSample).toBe(false);
+    expect(profile.location).toBe('Pune');
+  });
+
   it('validates profile input with friendly messages and field names', async () => {
     const sessionId = newSessionId();
     const cases: [Record<string, unknown>, RegExp, string][] = [
