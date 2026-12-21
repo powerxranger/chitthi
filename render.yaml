@@ -1,0 +1,30 @@
+# Render Blueprint for the Chitthi API (free plan).
+# Deploy via Render Dashboard → New → Blueprint, then fill the sync:false env vars.
+services:
+  - type: web
+    name: chitthi-api
+    runtime: node
+    plan: free
+    region: singapore
+    rootDir: api
+    buildCommand: npm ci && npm run build
+    startCommand: npm start
+    healthCheckPath: /health
+    autoDeploy: true
+    envVars:
+      - key: NODE_VERSION
+        value: 22.13.1
+      - key: DATABASE_URL
+        sync: false
+      - key: ALLOWED_ORIGINS
+        sync: false
+      - key: MAIL_MODE
+        value: auto
+      - key: RESEND_API_KEY
+        sync: false
+      - key: RESEND_FROM
+        value: Chitthi <onboarding@resend.dev>
+      - key: DEEPSEEK_API_KEY
+        sync: false
+      - key: DEEPSEEK_MODEL
+        value: deepseek-flash

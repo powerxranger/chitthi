@@ -187,7 +187,17 @@ export interface DraftDto {
 
 export interface DraftResponse {
   draft: DraftDto;
-  polish: { available: boolean; applied: boolean };
+  polish: {
+    available: boolean;
+    applied: boolean;
+    usage?: {
+      promptTokens: number;
+      completionTokens: number;
+      totalTokens: number;
+      cacheHitTokens?: number;
+      cacheMissTokens?: number;
+    };
+  };
 }
 
 export interface OutreachRecord {

@@ -14,9 +14,38 @@ export interface PolishRequest {
   variant: number;
 }
 
+export interface PolishUsage {
+  promptTokens: number;
+  completionTokens: number;
+  totalTokens: number;
+  cacheHitTokens?: number;
+  cacheMissTokens?: number;
+}
+
 export interface PolishedText {
   subject: string;
   body: string;
+  /** Provider token usage, when the AI provider reports it. */
+  usage?: PolishUsage;
+}
+
+/** Validate provider usage numbers before they reach an API response. */
+export function sanitizeUsage(raw: unknown): PolishUsage | null {
+  if (!raw || typeof raw !== 'object') return null;
+  const value = raw as Record<string, unknown>;
+  const num = (key: string): number | undefined => (typeof value[key] === 'number' && Number.isFinite(value[key]) ? (value[key] as number) : undefined);
+  const promptTokens = num('promptTokens') ?? num('prompt_tokens');
+  const completionTokens = num('completionTokens') ?? num('completion_tokens');
+  if (promptTokens === undefined || completionTokens === undefined) return null;
+  const cacheHitTokens = num('cacheHitTokens') ?? num('prompt_cache_hit_tokens');
+  const cacheMissTokens = num('cacheMissTokens') ?? num('prompt_cache_miss_tokens');
+  return {
+    promptTokens,
+    completionTokens,
+    totalTokens: num('totalTokens') ?? num('total_tokens') ?? promptTokens + completionTokens,
+    ...(cacheHitTokens !== undefined ? { cacheHitTokens } : {}),
+    ...(cacheMissTokens !== undefined ? { cacheMissTokens } : {}),
+  };
 }
 
 /** Returns polished text, or null to fall back to the deterministic template. Never throws. */
@@ -147,6 +176,8 @@ export function createDeepSeekPolisher(config: Config, fetchImpl: typeof fetch =
           model: config.deepseekModel,
           temperature: 0.5,
           max_tokens: 800,
+          // Short rewrite task: skip V4.1 Flash's default thinking mode so JSON is fast, cheap and never truncated.
+          thinking: { type: 'disabled' },
           response_format: { type: 'json_object' },
           messages: [
             { role: 'system', content: SYSTEM_PROMPT },
@@ -159,7 +190,16 @@ export function createDeepSeekPolisher(config: Config, fetchImpl: typeof fetch =
         console.warn(`[polish] DeepSeek HTTP ${res.status}; using template draft.`);
         return null;
       }
-      const json = (await res.json()) as { choices?: { message?: { content?: string } }[] };
+      const json = (await res.json()) as {
+        choices?: { message?: { content?: string } }[];
+        usage?: {
+          prompt_tokens?: number;
+          completion_tokens?: number;
+          total_tokens?: number;
+          prompt_cache_hit_tokens?: number;
+          prompt_cache_miss_tokens?: number;
+        };
+      };
       const content = json.choices?.[0]?.message?.content;
       if (typeof content !== 'string' || !content.trim()) return null;
       let parsed: unknown;
@@ -170,8 +210,12 @@ export function createDeepSeekPolisher(config: Config, fetchImpl: typeof fetch =
         return null;
       }
       const valid = validatePolished(parsed, request);
-      if (!valid) console.warn('[polish] DeepSeek draft failed grounding checks; using template draft.');
-      return valid;
+      if (!valid) {
+        console.warn('[polish] DeepSeek draft failed grounding checks; using template draft.');
+        return null;
+      }
+      const usage = sanitizeUsage(json.usage);
+      return usage ? { ...valid, usage } : valid;
     } catch (err) {
       console.warn(`[polish] DeepSeek failed (${(err as Error).message}); using template draft.`);
       return null;

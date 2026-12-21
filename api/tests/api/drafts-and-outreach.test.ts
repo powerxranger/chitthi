@@ -348,6 +348,7 @@ describe('optional AI polish routes', () => {
   const validPolished = (request: PolishRequest): PolishedText => ({
     subject: `Polished: ${request.founder.firstName}`,
     body: request.draft.body.replace(/^Hi /, 'Hello '),
+    usage: { promptTokens: 720, completionTokens: 96, totalTokens: 816, cacheHitTokens: 64, cacheMissTokens: 656 },
   });
 
   it('uses the polisher when available, records the generator, and can be skipped per request', async () => {
@@ -364,7 +365,11 @@ describe('optional AI polish routes', () => {
       expect(meta.features.aiPolish).toBe(true);
 
       const polished = (await createDraft(target, sessionId, matches[0].founderId)).json();
-      expect(polished.polish).toEqual({ available: true, applied: true });
+      expect(polished.polish).toEqual({
+        available: true,
+        applied: true,
+        usage: { promptTokens: 720, completionTokens: 96, totalTokens: 816, cacheHitTokens: 64, cacheMissTokens: 656 },
+      });
       expect(polished.draft.generator).toBe('deepseek');
       expect(polished.draft.subject).toBe(`Polished: ${matches[0].founder.firstName}`);
       expect(polished.draft.body.startsWith('Hello ')).toBe(true);
