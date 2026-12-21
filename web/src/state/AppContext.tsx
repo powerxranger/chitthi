@@ -3,7 +3,7 @@ import { ApiRequestError, api, errorMessage } from '../lib/api';
 import type { MetaResponse, Profile } from '../lib/types';
 
 /** Render's free web service answers 502 while waking (and CORS-less 502/network failures look like status 0). */
-const WAKE_RETRY_DELAYS_MS = [1000, 2000, 3000, 4000, 5000, 5000, 5000, 5000, 5000, 5000, 5000, 5000];
+const WAKE_RETRY_DELAYS_MS = [1000, 2000, 3000, 4000, ...Array<number>(16).fill(5000)];
 
 function isWakeError(error: unknown): boolean {
   return error instanceof ApiRequestError && (error.status === 0 || error.status === 502 || error.status === 503 || error.status === 504);
