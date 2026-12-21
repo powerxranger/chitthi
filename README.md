@@ -64,7 +64,7 @@ Optional env values are documented in `api/.env.example` and `web/.env.example`:
 ### Tests
 
 ```bash
-npm --prefix api test             # 78 unit + Postgres integration tests (creates chitthi_test)
+npm --prefix api test             # 83 unit + Postgres integration tests (creates chitthi_test)
 npm --prefix web run typecheck && npm --prefix web run build
 npm run smoke                     # deployed smoke test; SMOKE_* env vars below
 ```

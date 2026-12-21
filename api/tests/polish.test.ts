@@ -66,6 +66,26 @@ describe('polished draft validation', () => {
     const result = validatePolished({ subject: 'Quick note', body: 'Hi Riya,\n\nAnanya Iyer admires Testco.\n\nBest,\nAnanya Iyer' }, request);
     expect(result).toBeNull();
   });
+
+  it('requires the sign-off links and labels from the template to survive polishing', () => {
+    const profile = makeProfile({
+      links: {
+        github: 'https://github.com/example-user',
+        linkedin: 'https://www.linkedin.com/in/example-user',
+        portfolio: 'https://example-user.dev/',
+      },
+    });
+    const founder = makeFounder();
+    const startup = makeStartup();
+    const match = scoreMatch(profile, founder, startup);
+    const draft = composeEmail({ profile, founder, startup, match, tone: 'concise', variant: 0 });
+    const request: PolishRequest = { draft, profile, founder, startup, match, tone: 'concise', variant: 0 };
+    const polishedBody = draft.body.replace(/^Hi /, 'Hello ');
+    expect(validatePolished({ subject: 'Quick note', body: polishedBody }, request)).not.toBeNull();
+    expect(validatePolished({ subject: 'Quick note', body: polishedBody.replace('Portfolio: ', '') }, request)).toBeNull();
+    expect(validatePolished({ subject: 'Quick note', body: polishedBody.replace('GitHub: ', '') }, request)).toBeNull();
+    expect(validatePolished({ subject: 'Quick note', body: polishedBody.replace('https://example-user.dev/', '') }, request)).toBeNull();
+  });
 });
 
 describe('DeepSeek polisher adapter', () => {
@@ -123,6 +143,28 @@ describe('DeepSeek polisher adapter', () => {
     expect(payload.startup.name).toBe('Testco');
     expect(payload.founder.bio).toBe(request.founder.bio);
     expect(JSON.stringify(payload)).not.toContain('test-key-123');
+  });
+
+  it('retries once at lower temperature if the first polished draft fails validation', async () => {
+    const request = buildRequest();
+    const bodies: string[] = [];
+    const fakeFetch = (async (_url: string | URL | Request, init?: RequestInit) => {
+      bodies.push(String(init?.body || ''));
+      const good = bodies.length === 2;
+      return {
+        ok: true,
+        status: 200,
+        json: async () => ({
+          choices: [{ message: { content: JSON.stringify(good ? validPolished(request) : { subject: 'x', body: 'too short' }) } }],
+        }),
+      } as unknown as Response;
+    }) as unknown as typeof fetch;
+    const result = await createDeepSeekPolisher(configWithKey('test-key-123'), fakeFetch)(request);
+    expect(result).not.toBeNull();
+    expect(result?.subject).toBe('Quick question for Riya');
+    expect(bodies).toHaveLength(2);
+    expect(JSON.parse(bodies[0]).temperature).toBe(0.5);
+    expect(JSON.parse(bodies[1]).temperature).toBe(0.25);
   });
 
   it('returns null (for template fallback) on HTTP errors, malformed JSON, failed validation and network errors', async () => {
