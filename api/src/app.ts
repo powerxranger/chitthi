@@ -1,7 +1,7 @@
 import cors from '@fastify/cors';
 import multipart from '@fastify/multipart';
 import Fastify, { type FastifyInstance } from 'fastify';
-import { loadConfig, type Config } from './config.js';
+import { isAllowedOrigin, loadConfig, type Config } from './config.js';
 import type { AppContext } from './context.js';
 import { MAX_CV_BYTES } from './core/cv.js';
 import type { Profile } from './core/types.js';
@@ -36,11 +36,7 @@ export async function buildApp(options: BuildAppOptions = {}): Promise<FastifyIn
   const app = Fastify({ logger: options.logger ?? false, bodyLimit: 512 * 1024, trustProxy: true });
 
   await app.register(cors, {
-    origin: (origin, callback) => {
-      if (!origin) return callback(null, true);
-      if (config.allowedOrigins.includes('*') || config.allowedOrigins.includes(origin)) return callback(null, true);
-      return callback(null, false);
-    },
+    origin: (origin, callback) => callback(null, isAllowedOrigin(origin, config.allowedOrigins)),
     methods: ['GET', 'POST', 'PUT', 'PATCH', 'OPTIONS'],
     allowedHeaders: ['content-type', 'x-client-id'],
     maxAge: 86_400,

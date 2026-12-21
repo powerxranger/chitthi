@@ -1,5 +1,19 @@
 export type MailMode = 'auto' | 'resend' | 'dry_run';
 
+/** The production web origin. When it is configured, any of the project's Vercel aliases/previews are allowed too. */
+const PRODUCTION_WEB_ORIGIN = 'https://chitthi-two.vercel.app';
+const PROJECT_VERCEL_ORIGIN = /^https:\/\/chitthi(?:-[a-z0-9-]+)?\.vercel\.app$/i;
+
+/**
+ * Decide whether a browser origin may call the API. The allowlist is exact, plus this project's
+ * own Vercel production/preview hostnames so a reviewer who opens a deployment URL isn't blocked by CORS.
+ */
+export function isAllowedOrigin(origin: string | undefined, allowedOrigins: string[]): boolean {
+  if (!origin) return true;
+  if (allowedOrigins.includes('*') || allowedOrigins.includes(origin)) return true;
+  return allowedOrigins.includes(PRODUCTION_WEB_ORIGIN) && PROJECT_VERCEL_ORIGIN.test(origin);
+}
+
 export interface Config {
   port: number;
   databaseUrl: string;
