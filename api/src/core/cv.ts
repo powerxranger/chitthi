@@ -57,6 +57,7 @@ export interface ParsedCv {
   fullName: string | null;
   email: string | null;
   links: ProfileLinks;
+  location: string | null;
   college: string | null;
   major: string | null;
   graduationYear: number | null;
@@ -64,6 +65,28 @@ export interface ParsedCv {
   interests: string[];
   experience: ExperienceEntry[];
   headline: string | null;
+}
+
+/**
+ * Read hyperlink annotations from a PDF (the visible text often says "LinkedIn" or "GitHub" while the
+ * URL lives in the annotation). DOCX/TXT/MD links are already present in the extracted text.
+ */
+export async function extractCvLinks(filename: string, buffer: Buffer): Promise<string[]> {
+  const ext = (filename.toLowerCase().split('.').pop() || '').trim();
+  if (ext !== 'pdf' || !buffer?.length) return [];
+  try {
+    const { getDocumentProxy, extractLinks } = await import('unpdf');
+    const pdf = await getDocumentProxy(new Uint8Array(buffer));
+    try {
+      const result = await extractLinks(pdf);
+      const links = (result.links || []).flat().filter((url): url is string => typeof url === 'string' && /^https?:\/\//i.test(url));
+      return [...new Set(links)];
+    } finally {
+      await (pdf as { destroy?: () => Promise<void> }).destroy?.().catch(() => {});
+    }
+  } catch {
+    return [];
+  }
 }
 
 type SectionName = 'summary' | 'education' | 'experience' | 'skills' | 'interests' | 'projects' | 'other';
@@ -151,23 +174,89 @@ function findFullName(lines: string[]): string | null {
   return null;
 }
 
-function findLinks(text: string): ProfileLinks {
+const RESERVED_GITHUB_OWNERS = new Set([
+  'about', 'collections', 'customer-stories', 'enterprise', 'events', 'explore', 'features', 'login',
+  'marketplace', 'new', 'notifications', 'orgs', 'organizations', 'pricing', 'pulls', 'issues',
+  'search', 'security', 'settings', 'signup', 'sponsors', 'stars', 'topics', 'trending', 'watching',
+]);
+
+/** github.com/<owner> or github.com/<owner>/<repo> -> the owner's profile URL. */
+function githubProfileFromUrl(raw: string): string | null {
+  try {
+    const url = new URL(raw);
+    const host = url.hostname.toLowerCase().replace(/^www\./, '');
+    if (host !== 'github.com') return null;
+    const owner = url.pathname.split('/').filter(Boolean)[0];
+    if (!owner || !/^[A-Za-z0-9](?:[A-Za-z0-9-]{0,37}[A-Za-z0-9])?$/.test(owner)) return null;
+    if (RESERVED_GITHUB_OWNERS.has(owner.toLowerCase())) return null;
+    return `https://github.com/${owner}`;
+  } catch {
+    return null;
+  }
+}
+
+const NON_PORTFOLIO_HOSTS = /(?:^|\.)(?:github\.com|linkedin\.com|leetcode\.com|youtube\.com|youtu\.be|twitter\.com|x\.com|instagram\.com|facebook\.com)$/i;
+
+/**
+ * Collect GitHub, LinkedIn and portfolio links from CV text plus PDF link annotations.
+ * A GitHub project link (github.com/user/repo) still tells us the profile owner.
+ */
+function findLinks(text: string, extraLinks: string[] = []): ProfileLinks {
   const links: ProfileLinks = {};
-  const github = text.match(/(?:https?:\/\/)?(?:www\.)?github\.com\/([A-Za-z0-9](?:[A-Za-z0-9-]{0,38}))/i);
-  if (github) links.github = `https://github.com/${github[1]}`;
-  const linkedin = text.match(/(?:https?:\/\/)?(?:[a-z]{2,3}\.)?linkedin\.com\/in\/([A-Za-z0-9_%-]{2,80})/i);
-  if (linkedin) links.linkedin = `https://www.linkedin.com/in/${linkedin[1].replace(/\/$/, '')}`;
-  const urls = text.match(/(?:https?:\/\/|www\.)[^\s,;)]+/gi) || [];
-  for (const raw of urls) {
-    const cleaned = raw.replace(/[.,;)]+$/, '');
-    if (/github\.com|linkedin\.com/i.test(cleaned)) continue;
+  const add = (raw: string) => {
+    const cleaned = raw.trim().replace(/[.,;)\]]+$/, '');
+    if (!cleaned || /^(?:mailto|tel|sms|javascript):/i.test(cleaned)) return;
     const normalized = normalizeHttpUrl(cleaned);
-    if (normalized) {
+    if (!normalized) return;
+    let url: URL;
+    try {
+      url = new URL(normalized);
+    } catch {
+      return;
+    }
+    const host = url.hostname.toLowerCase().replace(/^www\./, '');
+    if (host === 'github.com') {
+      if (!links.github) {
+        const profile = githubProfileFromUrl(url.toString());
+        if (profile) links.github = profile;
+      }
+      return;
+    }
+    if ((host === 'linkedin.com' || host.endsWith('.linkedin.com')) && /^\/in\/[^/]+/i.test(url.pathname)) {
+      if (!links.linkedin) {
+        const handle = url.pathname.split('/').filter(Boolean)[1];
+        if (handle) links.linkedin = `https://www.linkedin.com/in/${decodeURIComponent(handle)}`;
+      }
+      return;
+    }
+    if (!links.portfolio && !NON_PORTFOLIO_HOSTS.test(host)) {
       links.portfolio = normalized;
-      break;
+    }
+  };
+
+  // Annotation URLs first (contact header order), then URLs written in the visible text.
+  for (const raw of extraLinks) add(raw);
+  const textUrls = text.match(/(?:https?:\/\/|www\.)[^\s,;)\]]+|(?:github|linkedin)\.com\/[^\s,;)\]]+/gi) || [];
+  for (const raw of textUrls) add(raw);
+  return links;
+}
+
+/** Pull a city from the contact header (e.g. "Bengaluru, India | ...") or the education line. */
+function findLocation(lines: string[], sections: Partial<Record<SectionName, string[]>>): string | null {
+  const place = /^([A-Z][A-Za-z.'-]+(?:\s+[A-Z][A-Za-z.'-]+)?),\s*[A-Z][A-Za-z.'-]+(?:\s+[A-Z][A-Za-z.'-]+)?(?:\s*,\s*[A-Z][A-Za-z.'-]+(?:\s+[A-Z][A-Za-z.'-]+)?)?$/;
+  for (const line of lines.slice(0, 8)) {
+    for (const part of line.split(/\s*[|•·]\s*/)) {
+      const match = part.trim().match(place);
+      if (match) return match[1].replace(/\s+/g, ' ').trim();
     }
   }
-  return links;
+  const region = '(?:India|Delhi|Haryana|Karnataka|Maharashtra|Rajasthan|Tamil Nadu|Telangana|Uttar Pradesh|Gujarat|West Bengal|Kerala|Punjab|Madhya Pradesh|Odisha|Assam|Bihar)';
+  const inEducation = new RegExp(`(?:^|\\s)([A-Z][A-Za-z.'-]+),\\s*${region}\\b`);
+  for (const line of sections.education || []) {
+    const match = line.match(inEducation);
+    if (match) return match[1];
+  }
+  return null;
 }
 
 const DEGREE_RE = /\b(?:B\.?Tech|BTech|B\.E\.|B\.S\.|BSc|B\.Sc|Bachelor(?:'s)?(?: of [A-Za-z &]+)?|BBA|B\.Com|B\.A\.|M\.?Tech|MTech|M\.E\.|Master(?:'s)?(?: of [A-Za-z &]+)?|MSc|M\.Sc|MBA|MCA|Diploma)\b/i;
@@ -270,11 +359,11 @@ function parseSkills(text: string, sectionLines: string[] | undefined): string[]
       if (token.length < 2 || token.length > 32) continue;
       if (token.split(/\s+/).length > 5) continue;
       const mapped = extractSkills(token);
-      if (mapped.length > 0) fromSection.push(mapped[0]);
+      if (mapped.length > 0) fromSection.push(...mapped);
       else if (!/^(and|or|etc|others)$/i.test(token)) fromSection.push(token);
     }
   }
-  return uniqueStrings([...fromSection, ...fromText]).slice(0, 24);
+  return uniqueStrings([...fromSection, ...fromText]).slice(0, 25);
 }
 
 function parseInterests(sectionLines: string[] | undefined): string[] {
@@ -292,7 +381,7 @@ function parseInterests(sectionLines: string[] | undefined): string[] {
 }
 
 const PERIOD_RE = /((?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec)[a-z]*\.?\s+)?(?:19|20)\d{2}\s*(?:[–—−-]|to)\s*(?:(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec)[a-z]*\.?\s+)?(?:(?:19|20)\d{2}|Present|Current)/i;
-const ROLE_RE = /\b(software (?:engineering|development|engineer)(?: intern)?|software engineer(?:\s+intern)?|sde(?: intern)?|frontend (?:developer|engineer)(?: intern)?|front-end (?:developer|engineer)(?: intern)?|backend (?:developer|engineer)(?: intern)?|back-end (?:developer|engineer)(?: intern)?|full[- ]stack (?:developer|engineer)(?: intern)?|data (?:science|analyst|engineering) intern|data analyst|data scientist|machine learning (?:intern|engineer)|ml engineer|ai engineer|product (?:management|design) intern|product manager|product designer|ui\/ux designer|ux designer|graphic designer|research intern|business analyst|marketing intern|growth intern|operations intern|teaching assistant(?:,\s*[a-z][a-z &]{2,40})?|founder|co-founder|intern)\b/i;
+const ROLE_RE = /\b(software (?:engineering|development|engineer)(?: intern)?|software engineer(?:\s+intern)?|software development engineer(?:\s+intern)?|sde(?: intern)?|frontend (?:developer|engineer)(?: intern)?|front-end (?:developer|engineer)(?: intern)?|backend (?:developer|engineer)(?: intern)?|back-end (?:developer|engineer)(?: intern)?|full[- ]stack (?:developer|engineer)(?: intern)?|(?:web|mobile|ios|android|devops|cloud|security|qa|test|platform|application|systems?|network|database|site reliability|technical|engineering|data|ai|ml|machine learning)\s+(?:developer|engineer|scientist|analyst|architect|consultant|specialist|lead|assistant|intern)(?:\s+(?:intern|engineer|developer))?|data (?:science|analyst|engineering) intern|data analyst|data scientist|machine learning (?:intern|engineer)|ml engineer|ai engineer|product (?:management|design) intern|product manager|product designer|(?:ui\/ux|ux|ui|graphic|visual|interaction|brand) designer(?:\s+intern)?|research intern|business analyst|(?:marketing|growth|operations|sales|business|program|project|community|content|finance)\s+(?:intern|manager|analyst|associate|executive|specialist)|teaching assistant(?:,\s*[a-z][a-z &]{2,40})?|founder|co-founder|cofounder|intern)\b/i;
 const INTERN_RE = /\bintern(?:ship)?\b/i;
 
 function cleanCompany(raw: string): string {
@@ -305,6 +394,36 @@ function cleanCompany(raw: string): string {
     .trim();
 }
 
+/** Read a company from a header line such as "Acme | tags | location" or "Acme, Bengaluru". */
+function companyFromHeader(raw: string): string {
+  const text = raw.replace(/^[•*\-–—\s|·]+/, '').trim();
+  if (!text) return '';
+  const firstSegment = text.split(/\s*[|•·]\s*/).map((part) => part.trim()).find(Boolean) || '';
+  const parts = firstSegment.split(/\s*,\s*/).filter(Boolean);
+  let candidate = firstSegment;
+  if (parts.length >= 2) {
+    const second = parts[1];
+    const legalSuffix = /^(?:inc|llc|ltd|limited|corp|corporation|co|company|pvt|private|plc|gmbh)\.?$/i.test(second);
+    const placeLike = /^[A-Z][A-Za-z.'-]+(?:\s+[A-Z][A-Za-z.'-]+)?(?:\s*\(.*\))?$/.test(second);
+    if (!legalSuffix && placeLike) candidate = parts[0];
+  }
+  return cleanCompany(candidate);
+}
+
+function normalizeRole(raw: string): string {
+  return raw
+    .split(/\s+/)
+    .filter(Boolean)
+    .map((word) => (/^[A-Z0-9]{2,}$/.test(word) ? word : word[0].toUpperCase() + word.slice(1).toLowerCase()))
+    .join(' ');
+}
+
+/**
+ * Pull experience entries from the Experience section. Handles the common layouts:
+ *   Role | Company | Period        •    Company (tag/location line) above Role + Period
+ *   Role / Company / Period on separate lines (in either order)
+ * Bullets may wrap across extracted PDF lines.
+ */
 function parseExperience(sections: Partial<Record<SectionName, string[]>>, allLines: string[]): ExperienceEntry[] {
   let block = sections.experience || [];
   if (block.length === 0) {
@@ -312,75 +431,117 @@ function parseExperience(sections: Partial<Record<SectionName, string[]>>, allLi
     block = allLines.filter((line) => PERIOD_RE.test(line) && ROLE_RE.test(line)).slice(0, 6);
   }
   const entries: ExperienceEntry[] = [];
-  for (let i = 0; i < block.length && entries.length < 4; i++) {
+  for (let i = 0; i < block.length && entries.length < 5; i++) {
     const line = block[i];
     const periodMatch = line.match(PERIOD_RE);
     if (!periodMatch) continue;
-    const roleMatch = line.match(ROLE_RE);
-    let role = roleMatch ? roleMatch[0].replace(/\s+/g, ' ').trim() : '';
-    if (!role) continue;
-    // Normalize common role casing to title case words, keeping acronyms like SDE.
-    role = role
-      .split(/\s+/)
-      .map((w) => (/^[A-Z]{2,}$/.test(w) ? w : w[0].toUpperCase() + w.slice(1).toLowerCase()))
-      .join(' ');
     const period = periodMatch[0].replace(/\s+/g, ' ').trim();
-    let remainder = cleanCompany(
-      line
-        .replace(periodMatch[0], ' ')
-        .replace(roleMatch![0], ' ')
-        .replace(/\b(?:internship|intern)\b/gi, roleMatch![0].toLowerCase().includes('intern') ? ' ' : ' '),
-    );
-    let company = remainder;
-    const separators = /(?:\s+[–—|]\s+|\s+at\s+|\s+@\s+|,\s+)/i;
-    if (company.length > 48 || !company) {
-      const prev = i > 0 ? block[i - 1] : null;
-      if (prev && !PERIOD_RE.test(prev) && prev.length <= 70) company = cleanCompany(prev);
+    const withoutPeriod = line.replace(periodMatch[0], ' ');
+
+    // Role is usually on the date line; in some layouts it sits one or two header lines above.
+    let roleMatch = withoutPeriod.match(ROLE_RE);
+    let roleLineIndex = i;
+    if (!roleMatch) {
+      for (let back = 1; back <= 2 && i - back >= 0; back++) {
+        const previous = block[i - back];
+        if (PERIOD_RE.test(previous) || /^[•*\-–—]/.test(previous)) break;
+        const match = previous.match(ROLE_RE);
+        if (match) {
+          roleMatch = match;
+          roleLineIndex = i - back;
+          break;
+        }
+      }
+    }
+    if (!roleMatch) continue;
+    const role = normalizeRole(roleMatch[0].replace(/\s+/g, ' ').trim());
+    if (!role) continue;
+
+    // Company can share the role line, sit between role and period, or sit above the role line.
+    const roleLine = block[roleLineIndex];
+    const roleLineWithout = roleLine
+      .replace(PERIOD_RE, ' ')
+      .replace(roleMatch[0], ' ')
+      .replace(/\b(?:internship|intern)\b/gi, roleMatch[0].toLowerCase().includes('intern') ? ' ' : ' ');
+    let company = companyFromHeader(roleLineWithout);
+    if (!company || company.length > 60) {
+      company = '';
+      for (let j = roleLineIndex + 1; j < i && !company; j++) {
+        const candidateLine = block[j];
+        if (/^[•*\-–—]/.test(candidateLine) || PERIOD_RE.test(candidateLine)) continue;
+        company = companyFromHeader(candidateLine);
+      }
+      if (!company) {
+        for (let j = roleLineIndex - 1; j >= Math.max(0, roleLineIndex - 2) && !company; j--) {
+          const candidateLine = block[j];
+          if (/^[•*\-–—]/.test(candidateLine) || PERIOD_RE.test(candidateLine)) continue;
+          company = companyFromHeader(candidateLine);
+        }
+      }
     }
     if (!company) continue;
-    // If the line was "Role, Company, Location, Period", keep the most name-like segment.
-    const segments = company
-      .split(/\s*[|•·]\s*|\s*[–—]\s*/)
-      .map((segment) => cleanCompany(segment))
-      .filter(Boolean);
-    if (segments.length > 1) company = segments[0];
-    // Strip a trailing location-ish segment after a comma if the first part still reads as a company.
+
+    // Bullets wrap across extracted lines; join wrapped lines until the next role/period entry.
     const summaryLines: string[] = [];
     for (let j = i + 1; j < block.length; j++) {
-      if (PERIOD_RE.test(block[j])) break;
-      if (!/^[•*\-–—]/.test(block[j]) && summaryLines.length > 0) break;
-      summaryLines.push(block[j].replace(/^[•*\-–—]\s*/, ''));
+      const rawLine = block[j];
+      if (PERIOD_RE.test(rawLine)) break;
+      const isBullet = /^[•*\-–—]/.test(rawLine);
+      if (!isBullet && summaryLines.length > 0) {
+        const previous = summaryLines[summaryLines.length - 1];
+        const startsLower = /^[a-z0-9(]/.test(rawLine);
+        const previousOpen = /[,;:\-–—]$/.test(previous) || !/[.!?)]$/.test(previous);
+        if (!startsLower && !previousOpen) {
+          // Some PDFs drop list glyphs, so an uppercase line can still be another bullet. Treat it as the
+          // next entry's header only when a new role/period line follows within the next few lines.
+          const nextLines = [1, 2, 3].map((offset) => block[j + offset] || '');
+          const periodSoon = nextLines.some((next) => PERIOD_RE.test(next));
+          if (periodSoon) break;
+        }
+      }
+      summaryLines.push(rawLine.replace(/^[•*\-–—]\s*/, ''));
     }
-    const summary = summaryLines.join(' ').replace(/\s+/g, ' ').trim();
+    const rawSummary = summaryLines.join(' ').replace(/\s+/g, ' ').trim();
+    const summary = rawSummary.length > 1000 ? `${rawSummary.slice(0, 997).replace(/\s+\S*$/, '')}…` : rawSummary;
     entries.push({
       company: cleanName(company).slice(0, 60),
       role,
       period,
-      summary: summary ? summary.slice(0, 280) : null,
+      summary: summary || null,
     });
   }
   return entries;
 }
 
+function deriveHeadline(education: { college: string | null; major: string | null; graduationYear: number | null }): string | null {
+  const study = education.major && education.college
+    ? `${education.major} at ${education.college}`
+    : education.major || education.college;
+  if (!study) return null;
+  return education.graduationYear ? `${study} · Class of ${education.graduationYear}` : study;
+}
+
 /** Heuristic CV parser. Everything it returns is shown as editable "What we read" facts. */
-export function parseCv(text: string): ParsedCv {
+export function parseCv(text: string, extraLinks: string[] = []): ParsedCv {
   const normalized = text.replace(/\r\n?/g, '\n');
   const lines = normalized.split('\n').map((line) => line.replace(/\s+/g, ' ').trim()).filter(Boolean);
   const sections = splitSections(lines);
   const emailMatch = normalized.match(/[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}/i);
   const education = parseEducation(sections.education && sections.education.length > 0 ? [...sections.education, ...lines] : lines);
   const summary = sections.summary?.join(' ').replace(/\s+/g, ' ').trim() || null;
+  const headline = summary && summary.length <= 140 ? summary : deriveHeadline(education);
   return {
     fullName: findFullName(lines),
     email: emailMatch ? emailMatch[0] : null,
-    links: findLinks(normalized),
+    links: findLinks(normalized, extraLinks),
+    location: findLocation(lines, sections),
     college: education.college,
     major: education.major,
     graduationYear: education.graduationYear,
     skills: parseSkills(normalized, sections.skills),
     interests: parseInterests(sections.interests),
     experience: parseExperience(sections, lines),
-    headline: summary && summary.length <= 140 ? summary : null,
+    headline,
   };
 }
 
@@ -391,6 +552,7 @@ export function profilePatchFromCv(parsed: ParsedCv): { patch: Partial<Profile>;
   if (parsed.fullName) { patch.fullName = parsed.fullName; facts.push('fullName'); }
   if (parsed.email) { patch.email = parsed.email; facts.push('email'); }
   if (parsed.headline) { patch.headline = parsed.headline; facts.push('headline'); }
+  if (parsed.location) { patch.location = parsed.location; facts.push('location'); }
   if (parsed.college) { patch.college = parsed.college; facts.push('college'); }
   if (parsed.major) { patch.major = parsed.major; facts.push('major'); }
   if (parsed.graduationYear) { patch.graduationYear = parsed.graduationYear; facts.push('graduationYear'); }

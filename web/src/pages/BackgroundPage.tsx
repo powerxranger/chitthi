@@ -78,6 +78,7 @@ function ExtractedFacts({
               {p.fullName ? <FactLine label="Name" value={p.fullName} /> : null}
               {p.headline ? <FactLine label="Headline" value={p.headline} /> : null}
               {p.email ? <FactLine label="Email" value={p.email} /> : null}
+              {p.location ? <FactLine label="Location" value={p.location} /> : null}
             </FactBlock>
           ) : null}
           {education ? (
@@ -260,10 +261,12 @@ export function BackgroundPage() {
     try {
       const response = await api.uploadCv(file);
       setCvRead(response);
-      setForm((prev) => applyCvPatch(prev, response.patch, response.facts));
+      setForm(applyCvPatch(response.patch, response.facts));
+      // The form is now the user's own CV, not the fictional sample persona.
+      if (profile?.isSample) setProfile({ ...profile, isSample: false });
       setErrors({});
       setFormError(null);
-      if (profile) toast.push('CV read. Review the facts below, then save.', 'success');
+      toast.push('CV read. Review the facts below, then save.', 'success');
     } catch (error) {
       setUploadError(errorMessage(error));
     } finally {

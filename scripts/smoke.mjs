@@ -312,8 +312,15 @@ async function main() {
   form.append('file', new Blob([pdf], { type: 'application/pdf' }), 'sample-cv.pdf');
   const cv = await rawRequest('POST', '/api/profile/cv', { payload: form, headers: { 'x-client-id': sessionB }, timeout: 60_000 });
   check(
-    cv.status === 200 && cv.data?.patch?.fullName === 'Ananya Iyer' && cv.data.patch?.college === 'BITS Pilani' && Array.isArray(cv.data.patch?.skills) && cv.data.patch.skills.includes('Python'),
-    'CV upload parses a PDF into editable facts',
+    cv.status === 200 &&
+      cv.data?.patch?.fullName === 'Ananya Iyer' &&
+      cv.data.patch?.college === 'BITS Pilani' &&
+      Array.isArray(cv.data.patch?.skills) &&
+      cv.data.patch.skills.includes('Python') &&
+      cv.data.patch?.experience?.[0]?.company === 'Finlite' &&
+      Boolean(cv.data.patch?.links?.github) &&
+      Boolean(cv.data.patch?.headline),
+    'CV upload parses a PDF into editable facts, experience and links',
   );
 
   const totalSeconds = Math.round((Date.now() - startedAt) / 1000);
