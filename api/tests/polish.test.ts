@@ -25,7 +25,7 @@ function configWithKey(key: string | null) {
     MAIL_MODE: 'dry_run',
     DEEPSEEK_API_KEY: key || '',
     DEEPSEEK_BASE_URL: 'https://deepseek.example/',
-    DEEPSEEK_MODEL: 'deepseek-chat',
+    DEEPSEEK_MODEL: 'deepseek-flash',
   } as NodeJS.ProcessEnv);
 }
 
@@ -88,13 +88,23 @@ describe('DeepSeek polisher adapter', () => {
       return {
         ok: true,
         status: 200,
-        json: async () => ({ choices: [{ message: { content: JSON.stringify(validPolished(request)) } }] }),
+        json: async () => ({
+          choices: [{ message: { content: JSON.stringify(validPolished(request)) } }],
+          usage: { prompt_tokens: 912, completion_tokens: 84, total_tokens: 996, prompt_cache_hit_tokens: 128, prompt_cache_miss_tokens: 784 },
+        }),
       } as unknown as Response;
     }) as unknown as typeof fetch;
     const polisher = createDeepSeekPolisher(configWithKey('test-key-123'), fakeFetch);
     const result = await polisher(request);
     expect(result).not.toBeNull();
     expect(result?.subject).toBe('Quick question for Riya');
+    expect(result?.usage).toEqual({
+      promptTokens: 912,
+      completionTokens: 84,
+      totalTokens: 996,
+      cacheHitTokens: 128,
+      cacheMissTokens: 784,
+    });
 
     expect(calls).toHaveLength(1);
     expect(calls[0].url).toBe('https://deepseek.example/chat/completions');
@@ -102,7 +112,7 @@ describe('DeepSeek polisher adapter', () => {
     const headers = calls[0].init.headers as Record<string, string>;
     expect(headers.authorization).toBe('Bearer test-key-123');
     const sent = JSON.parse(String(calls[0].init.body));
-    expect(sent.model).toBe('deepseek-chat');
+    expect(sent.model).toBe('deepseek-flash');
     expect(sent.response_format).toEqual({ type: 'json_object' });
     expect(sent.messages[0].role).toBe('system');
     expect(sent.messages[0].content).toMatch(/Use ONLY facts/i);

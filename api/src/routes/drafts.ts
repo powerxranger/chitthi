@@ -6,7 +6,7 @@ import type { Tone } from '../core/types.js';
 import { getFounderWithStartup, getProfile, logEvent } from '../db.js';
 import { draftDto } from '../dto.js';
 import { ApiError } from '../errors.js';
-import { validatePolished } from '../polish.js';
+import { validatePolished, type PolishUsage } from '../polish.js';
 import { requireSession } from '../session.js';
 import { UUID_RE, draftGenerateSchema, draftPatchSchema, founderIdSchema, validationApiError } from '../validation.js';
 
@@ -43,6 +43,7 @@ export function registerDraftRoutes(app: FastifyInstance, ctx: AppContext) {
     let subject = template.subject;
     let body = template.body;
     let generator: 'template' | 'deepseek' = 'template';
+    let polishUsage: PolishUsage | null = null;
     if (parsed.data.polish !== false && ctx.polishAvailable) {
       try {
         const polishRequest = { draft: template, profile, founder, startup, match, tone, variant };
@@ -53,6 +54,7 @@ export function registerDraftRoutes(app: FastifyInstance, ctx: AppContext) {
           subject = polished.subject;
           body = polished.body;
           generator = 'deepseek';
+          polishUsage = polished.usage ?? null;
         }
       } catch (err) {
         console.warn(`[polish] unexpected error, using template draft: ${(err as Error).message}`);
@@ -82,7 +84,11 @@ export function registerDraftRoutes(app: FastifyInstance, ctx: AppContext) {
     await logEvent(ctx.pool, sessionId, 'draft.generated', { founderId, tone, generator });
     return {
       draft: await draftPayload(ctx, saved.rows[0]),
-      polish: { available: ctx.polishAvailable, applied: generator === 'deepseek' },
+      polish: {
+        available: ctx.polishAvailable,
+        applied: generator === 'deepseek',
+        ...(polishUsage ? { usage: polishUsage } : {}),
+      },
     };
   });
 

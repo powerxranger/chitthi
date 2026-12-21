@@ -206,11 +206,16 @@ async function main() {
     draftResponse.status === 200 && Boolean(draft?.id) && draft.subject.length > 3 && draft.body.includes('Smoke Test Reviewer') && draft.grounded.length > 2,
     'grounded draft is generated',
   );
+  if (meta.features.aiPolish) {
+    check(draft.generator === 'deepseek' && draftResponse.data.polish?.applied === true, 'live AI polish ran and was applied');
+    check(Number(draftResponse.data.polish?.usage?.totalTokens) > 0, 'AI polish reports token usage');
+  } else {
+    check(draft.generator === 'template' && draftResponse.data.polish?.applied === false, 'draft uses the grounded template while AI polish is not configured');
+  }
   check(
     draft.grounded.every((g) => ['profile', 'founder', 'startup'].includes(g.source) && typeof g.text === 'string' && g.text.length > 0),
     'every draft fact is attributed to profile, founder or startup',
   );
-  check(['template', 'deepseek'].includes(draft.generator), `draft generator is recorded (${draft.generator})`);
   const editedBody = `${draft.body}\n\nP.S. Smoke test edit.`;
   const patched = await api('PATCH', `/api/drafts/${draft.id}`, { clientId: sessionA, body: { subject: 'Smoke test subject line', body: editedBody } });
   check(

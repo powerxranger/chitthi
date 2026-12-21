@@ -14,9 +14,19 @@ export interface PolishRequest {
   variant: number;
 }
 
+export interface PolishUsage {
+  promptTokens: number;
+  completionTokens: number;
+  totalTokens: number;
+  cacheHitTokens?: number;
+  cacheMissTokens?: number;
+}
+
 export interface PolishedText {
   subject: string;
   body: string;
+  /** Provider token usage, when the AI provider reports it. */
+  usage?: PolishUsage;
 }
 
 /** Returns polished text, or null to fall back to the deterministic template. Never throws. */
@@ -159,7 +169,16 @@ export function createDeepSeekPolisher(config: Config, fetchImpl: typeof fetch =
         console.warn(`[polish] DeepSeek HTTP ${res.status}; using template draft.`);
         return null;
       }
-      const json = (await res.json()) as { choices?: { message?: { content?: string } }[] };
+      const json = (await res.json()) as {
+        choices?: { message?: { content?: string } }[];
+        usage?: {
+          prompt_tokens?: number;
+          completion_tokens?: number;
+          total_tokens?: number;
+          prompt_cache_hit_tokens?: number;
+          prompt_cache_miss_tokens?: number;
+        };
+      };
       const content = json.choices?.[0]?.message?.content;
       if (typeof content !== 'string' || !content.trim()) return null;
       let parsed: unknown;
@@ -170,8 +189,22 @@ export function createDeepSeekPolisher(config: Config, fetchImpl: typeof fetch =
         return null;
       }
       const valid = validatePolished(parsed, request);
-      if (!valid) console.warn('[polish] DeepSeek draft failed grounding checks; using template draft.');
-      return valid;
+      if (!valid) {
+        console.warn('[polish] DeepSeek draft failed grounding checks; using template draft.');
+        return null;
+      }
+      const rawUsage = json.usage;
+      if (!rawUsage) return valid;
+      const promptTokens = Number(rawUsage.prompt_tokens) || 0;
+      const completionTokens = Number(rawUsage.completion_tokens) || 0;
+      const usage: PolishUsage = {
+        promptTokens,
+        completionTokens,
+        totalTokens: Number(rawUsage.total_tokens) || promptTokens + completionTokens,
+        ...(typeof rawUsage.prompt_cache_hit_tokens === 'number' ? { cacheHitTokens: rawUsage.prompt_cache_hit_tokens } : {}),
+        ...(typeof rawUsage.prompt_cache_miss_tokens === 'number' ? { cacheMissTokens: rawUsage.prompt_cache_miss_tokens } : {}),
+      };
+      return { ...valid, usage };
     } catch (err) {
       console.warn(`[polish] DeepSeek failed (${(err as Error).message}); using template draft.`);
       return null;

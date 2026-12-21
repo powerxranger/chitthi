@@ -39,7 +39,7 @@ export function loadConfig(env: NodeJS.ProcessEnv = process.env): Config {
     resendApiKey,
     resendFrom: envString(env, 'RESEND_FROM') || 'Chitthi <onboarding@resend.dev>',
     deepseekApiKey: envString(env, 'DEEPSEEK_API_KEY'),
-    deepseekModel: envString(env, 'DEEPSEEK_MODEL') || 'deepseek-chat',
+    deepseekModel: envString(env, 'DEEPSEEK_MODEL') || 'deepseek-flash',
     deepseekBaseUrl: (envString(env, 'DEEPSEEK_BASE_URL') || 'https://api.deepseek.com').replace(/\/+$/, ''),
   };
 }

@@ -15,7 +15,7 @@ describe('config loading', () => {
     expect(config.allowedOrigins).toEqual(['http://localhost:5173', 'http://127.0.0.1:5173']);
     expect(config.resendFrom).toBe('Chitthi <onboarding@resend.dev>');
     expect(config.deepseekBaseUrl).toBe('https://api.deepseek.com');
-    expect(config.deepseekModel).toBe('deepseek-chat');
+    expect(config.deepseekModel).toBe('deepseek-flash');
     expect(config.deepseekApiKey).toBeNull();
   });
 
