@@ -6,7 +6,7 @@ import type { Tone } from '../core/types.js';
 import { getFounderWithStartup, getProfile, logEvent } from '../db.js';
 import { draftDto } from '../dto.js';
 import { ApiError } from '../errors.js';
-import { validatePolished, type PolishUsage } from '../polish.js';
+import { sanitizeUsage, validatePolished, type PolishUsage } from '../polish.js';
 import { requireSession } from '../session.js';
 import { UUID_RE, draftGenerateSchema, draftPatchSchema, founderIdSchema, validationApiError } from '../validation.js';
 
@@ -54,7 +54,8 @@ export function registerDraftRoutes(app: FastifyInstance, ctx: AppContext) {
           subject = polished.subject;
           body = polished.body;
           generator = 'deepseek';
-          polishUsage = polished.usage ?? null;
+          // validatePolished returns only subject/body; carry provider usage across from the polisher result.
+          polishUsage = sanitizeUsage((candidate as { usage?: unknown }).usage);
         }
       } catch (err) {
         console.warn(`[polish] unexpected error, using template draft: ${(err as Error).message}`);
