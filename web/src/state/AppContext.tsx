@@ -1,6 +1,13 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useState, type ReactNode } from 'react';
-import { api, errorMessage } from '../lib/api';
+import { ApiRequestError, api, errorMessage } from '../lib/api';
 import type { MetaResponse, Profile } from '../lib/types';
+
+/** Render's free web service answers 502 while waking (and CORS-less 502/network failures look like status 0). */
+const WAKE_RETRY_DELAYS_MS = [1000, 2000, 3000, 4000, 5000, 5000, 5000, 5000, 5000, 5000, 5000, 5000];
+
+function isWakeError(error: unknown): boolean {
+  return error instanceof ApiRequestError && (error.status === 0 || error.status === 502 || error.status === 503 || error.status === 504);
+}
 
 interface AppContextValue {
   profile: Profile | null;
@@ -22,23 +29,40 @@ export function AppProvider({ children }: { children: ReactNode }) {
 
   useEffect(() => {
     let cancelled = false;
+    let timer: number | undefined;
     setLoading(true);
     setLoadError(null);
-    Promise.all([api.getProfile(), api.getMeta()])
-      .then(([profileResponse, metaResponse]) => {
-        if (cancelled) return;
-        setProfile(profileResponse.profile);
-        setMeta(metaResponse);
-      })
-      .catch((error: unknown) => {
-        if (cancelled) return;
-        setLoadError(errorMessage(error));
-      })
-      .finally(() => {
-        if (!cancelled) setLoading(false);
-      });
+
+    const load = async () => {
+      let lastError: unknown;
+      for (let attemptIndex = 0; attemptIndex <= WAKE_RETRY_DELAYS_MS.length; attemptIndex += 1) {
+        try {
+          const [profileResponse, metaResponse] = await Promise.all([api.getProfile(), api.getMeta()]);
+          if (cancelled) return;
+          setProfile(profileResponse.profile);
+          setMeta(metaResponse);
+          setLoading(false);
+          return;
+        } catch (error) {
+          lastError = error;
+          if (cancelled) return;
+          if (!isWakeError(error) || attemptIndex === WAKE_RETRY_DELAYS_MS.length) break;
+          await new Promise<void>((resolve) => {
+            timer = window.setTimeout(resolve, WAKE_RETRY_DELAYS_MS[attemptIndex]);
+          });
+          if (cancelled) return;
+        }
+      }
+      if (!cancelled) {
+        setLoadError(errorMessage(lastError));
+        setLoading(false);
+      }
+    };
+
+    void load();
     return () => {
       cancelled = true;
+      if (timer !== undefined) window.clearTimeout(timer);
     };
   }, [attempt]);
 

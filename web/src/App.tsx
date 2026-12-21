@@ -45,7 +45,7 @@ function Splash({ error, onRetry }: { error: string | null; onRetry: () => void 
           </div>
           {slow ? (
             <p className="mt-3 max-w-sm text-[13px] leading-relaxed text-ink-faint">
-              Still waking up the server — the first load can take a few seconds. Thanks for waiting.
+              Still waking up the free server — the first load can take up to a minute. Thanks for waiting.
             </p>
           ) : null}
         </>
